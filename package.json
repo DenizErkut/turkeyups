@@ -1,0 +1,14 @@
+{
+  "name": "turkeyups",
+  "version": "1.0.0",
+  "private": true,
+  "description": "turkeyups.com — Arapça (varsayılan) / Fransızca statik kurumsal site; gizli /tr/ kontrol sürümü",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node build/build.mjs",
+    "check": "node build/check.mjs",
+    "test": "node --test build/site.test.mjs",
+    "serve": "node build/serve.mjs"
+  }
+}

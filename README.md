@@ -1,0 +1,38 @@
+# TURKEY UPS — turkeyups.com
+
+OGS Power'ın TURKEY UPS sitesi. Statik HTML; Arapça (varsayılan, RTL) ve Fransızca herkese açık, Türkçe sürüm (`/tr/`) yalnızca ekibin metin kontrolü içindir.
+
+## Komutlar
+
+```bash
+npm run build   # build/ → site/ üretir (117 sayfa = 39 sayfa × 3 dil)
+npm run check   # çeviri, bağlantı, SEO ve gizlilik denetimleri
+npm test        # build + denetimler (node:test)
+npm run serve   # http://localhost:4173 yerel önizleme
+```
+
+`site/` klasörü commit'lenir; Vercel build çalıştırmaz, `site/` dizinini olduğu gibi sunar (`vercel.json`).
+
+## Yapı
+
+| Yol | İçerik |
+|---|---|
+| `build/config.mjs` | Marka, telefon, e-posta, adres, alan adı, diller |
+| `build/dict.mjs` | Arayüz metinleri; her kayıt `[ar, fr, tr]` |
+| `build/specdict.mjs` | Ürün özellik ve teknik tablo etiketleri/değerleri |
+| `build/products.mjs` | 26 ürün (veri sayfalarından) |
+| `build/art.mjs` | Yer tutucu vektör ürün görselleri (OGS görseli kullanılmaz) |
+| `build/build.mjs` | Şablonlar ve üretici |
+| `assets/` | `styles.css`, `app.js` |
+
+Metin değiştirince `npm run build && npm run check` çalıştırıp `site/` ile birlikte commit'le.
+
+## Gizli Türkçe sürüm (`/tr/`)
+
+- Her sayfada `noindex,nofollow,noarchive` meta etiketi ve `X-Robots-Tag` başlığı (`vercel.json`) var.
+- Herkese açık sayfalardan bağlantı yok; sitemap ve robots.txt'de geçmez; hreflang yok.
+- **Şifre korumalı değildir**, yalnızca listelenmemiştir: adresi bilen açabilir. Gerçek koruma Vercel'in ücretli özelliğini gerektirir.
+
+## Teklif formu
+
+Sunucu tarafı yok; form mesajı hazırlar, WhatsApp (`+90 537 780 01 76`) veya e-posta ile gönderir. Hiçbir veri saklanmaz.

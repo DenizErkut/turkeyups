@@ -1,0 +1,35 @@
+// Tek yerden değiştirilebilen site ayarları.
+// Not: Telefon / adres / e-posta OGS Power'ın yayındaki sitesi ve kataloğundan alınmıştır.
+export const CONFIG = {
+  domain: 'https://turkeyups.com',
+  brand: 'TURKEY UPS',
+  brandSub: 'by OGS Power',
+  legalName: 'OGS POWER LTD. ŞTİ.',
+  yearsExperience: 25, // katalog / Hakkımızda: 25 yıl (anasayfa alt bloğu 30 yıl diyor, tutarsız)
+  countries: 50, // "50+ ülke"
+  phone: '+90 216 706 32 25',
+  fax: '+90 216 706 32 26',
+  mobile: '+90 537 780 01 76',
+  whatsapp: '905377800176',
+  emailInfo: 'info@ogspower.com',
+  emailExport: 'export@ogspower.com',
+  addressLines: {
+    ar: ['يلكن بلازا، حي كورتكوي، شارع أنقرة رقم 289/21', 'بلوك B، الطابق 2، بنديك، إسطنبول، تركيا'],
+    fr: ['Yelken Plaza, Kurtköy Mah., Ankara Cad. No:289/21', 'Bloc B, 2e étage, Pendik, Istanbul, Turquie'],
+    tr: ['Yelken Plaza, Kurtköy Mah., Ankara Cad. No:289/21', 'B Blok Kat:2, Pendik, İstanbul, Türkiye'],
+  },
+  social: [
+    { name: 'Instagram', url: 'https://www.instagram.com/ogspower', handle: '@ogspower' },
+    { name: 'X', url: 'https://x.com/OgsPower', handle: '@OgsPower' },
+  ],
+  publicLangs: ['ar', 'fr'], // herkese açık diller (ilk = varsayılan)
+  hiddenLangs: ['tr'], // yalnızca /tr/ adresinden, indekslenmez
+  geo: { lat: 40.8963, lon: 29.2297 }, // Pendik/Kurtköy yaklaşık
+};
+
+export const LANG_META = {
+  ar: { dir: 'rtl', name: 'العربية', short: 'AR', locale: 'ar_SA', hreflang: 'ar' },
+  fr: { dir: 'ltr', name: 'Français', short: 'FR', locale: 'fr_FR', hreflang: 'fr' },
+  tr: { dir: 'ltr', name: 'Türkçe', short: 'TR', locale: 'tr_TR', hreflang: 'tr' },
+};
+export const ALL_LANGS = ['ar', 'fr', 'tr'];

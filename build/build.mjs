@@ -1,0 +1,384 @@
+// Statik site üretici: dict/products → site/{ar,fr,tr}/…  (çıktı depoya da işlenir; Vercel build adımı gerekmez)
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+import { fileURLToPath } from 'node:url';
+import { CONFIG, LANG_META, ALL_LANGS } from './config.mjs';
+import { UI, CATS, CAT_ORDER, SERVICES, CERTS, REFS, IDX } from './dict.mjs';
+import { F, S, V } from './specdict.mjs';
+import { PRODUCTS, FEATURED } from './products.mjs';
+import { art, logoSvg, sprite, factorySvg, icon, faviconSvg } from './art.mjs';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const OUT = path.join(ROOT, 'site');
+
+// ───────── yardımcılar ─────────
+const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const PARAMS = () => ({ years: CONFIG.yearsExperience, countries: CONFIG.countries, brand: CONFIG.brand, legal: CONFIG.legalName, email: CONFIG.emailInfo });
+function fill(str, p) { return str.replace(/\{(\w+)\}/g, (m, k) => (p[k] !== undefined ? p[k] : m)); }
+const u = (key, lang, extra = {}) => {
+  const row = UI[key];
+  if (!row) throw new Error('UI anahtarı yok: ' + key);
+  return fill(row[IDX[lang]], { ...PARAMS(), ...extra });
+};
+const isHidden = (lang) => CONFIG.hiddenLangs.includes(lang);
+const dirOf = (lang) => LANG_META[lang].dir;
+const arrow = (lang) => (dirOf(lang) === 'rtl' ? '←' : '→');
+const url = (lang, p = '') => `/${lang}${p}`; // p: '' | '/about/' ...
+const abs = (lang, p = '') => CONFIG.domain + url(lang, p || '/');
+const prodUrl = (lang, slug) => url(lang, `/product/${slug}/`);
+const catUrl = (lang, cat) => url(lang, `/products/${cat}/`);
+const byCat = (cat) => PRODUCTS.filter((p) => p.cat === cat);
+const prodName = (p) => p.name;
+const prodKind = (p, lang) => p.kind[IDX[lang]];
+const featText = (f, lang) => {
+  const [key, v] = Array.isArray(f) ? f : [f];
+  const row = F[key];
+  if (!row) throw new Error('Özellik anahtarı yok: ' + key);
+  return fill(row[IDX[lang]], { v });
+};
+const waLink = (text) => `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(text)}`;
+const WA_HELLO = {
+  gen: ['السلام عليكم، أرغب في الحصول على عرض سعر.', 'Bonjour, je souhaite recevoir un devis.', 'Merhaba, fiyat teklifi almak istiyorum.'],
+  prod: ['السلام عليكم، أرغب في الحصول على عرض سعر للمنتج: {name}', 'Bonjour, je souhaite un devis pour le produit : {name}', 'Merhaba, şu ürün için fiyat teklifi almak istiyorum: {name}'],
+  sheet: ['السلام عليكم، أرجو إرسال الورقة الفنية (PDF) للمنتج: {name}', 'Bonjour, pourriez-vous m\'envoyer la fiche technique (PDF) du produit : {name} ?', 'Merhaba, şu ürünün teknik föyünü (PDF) rica ediyorum: {name}'],
+};
+const wa = (lang, kind = 'gen', name = '') => waLink(fill(WA_HELLO[kind][IDX[lang]], { name }));
+const telHref = (n) => 'tel:' + n.replace(/[^+\d]/g, '');
+
+// ───────── teknik tablo ─────────
+// Arapça (RTL) hücrelerde sayı/birim/karşılaştırma işaretlerini LTR izole et:
+// aksi halde ≤ ≥ < > aynalanır ve "145–295" aralığı ters görünür.
+const NUM_RE = /(?:[≤≥<>±]\s?)?\d[\d.,]*(?:\s?[–\-/×]\s?\d[\d.,]*)*\s?(?:%|[A-Za-z]{1,4}\b)?/g;
+export function bidi(raw, lang) {
+  if (lang !== 'ar') return esc(raw);
+  let out = '';
+  let last = 0;
+  for (const m of raw.matchAll(NUM_RE)) {
+    const core = m[0].trimEnd();
+    out += esc(raw.slice(last, m.index)) + `<bdi dir="ltr">${esc(core)}</bdi>` + m[0].slice(core.length);
+    last = m.index + m[0].length;
+  }
+  return out + esc(raw.slice(last));
+}
+function cellVal(v, lang) {
+  if (v == null) return '';
+  if (typeof v === 'string') return bidi(v, lang);
+  if (v.t) {
+    const row = V[v.t];
+    if (!row) throw new Error('Değer anahtarı yok: ' + v.t);
+    return bidi(fill(row[IDX[lang]], { v: v.v }), lang);
+  }
+  throw new Error('Geçersiz değer: ' + JSON.stringify(v));
+}
+const label = (k, lang) => {
+  if (!S[k]) throw new Error('Etiket anahtarı yok: ' + k);
+  return esc(S[k][IDX[lang]]);
+};
+
+function specTable(p, lang) {
+  const cap = esc(u('prod.specs', lang));
+  if (p.matrix) {
+    const { head, rows } = p.matrix;
+    return `<div class="tablewrap" tabindex="0" role="region" aria-label="${cap}"><table class="spec matrix"><thead><tr>${head.map((h) => `<th scope="col">${label(h, lang)}</th>`).join('')}</tr></thead><tbody>${rows
+      .map((r) => `<tr>${r.map((c, i) => (i === 0 ? `<th scope="row">${cellVal(c, lang)}</th>` : `<td>${cellVal(c, lang)}</td>`)).join('')}</tr>`)
+      .join('')}</tbody></table></div>`;
+  }
+  if (!p.table) return '';
+  const { cols, rows, colPrefix = '' } = p.table;
+  if (!cols) {
+    return `<div class="tablewrap" tabindex="0" role="region" aria-label="${cap}"><table class="spec"><tbody>${rows.map(([k, v]) => `<tr><th scope="row">${label(k, lang)}</th><td>${cellVal(v, lang)}</td></tr>`).join('')}</tbody></table></div>`;
+  }
+  const head = `<thead><tr><th scope="col">${esc(S.model[IDX[lang]])}</th>${cols.map((c) => `<th scope="col">${esc(colPrefix + c)}</th>`).join('')}</tr></thead>`;
+  const body = rows
+    .map(([k, v]) => {
+      let cells;
+      if (Array.isArray(v)) {
+        cells = v.map((it) => (typeof it === 'object' && it.s ? `<td colspan="${it.s}">${cellVal(it.x, lang)}</td>` : `<td>${cellVal(it, lang)}</td>`)).join('');
+      } else cells = `<td colspan="${cols.length}" class="span">${cellVal(v, lang)}</td>`;
+      return `<tr><th scope="row">${label(k, lang)}</th>${cells}</tr>`;
+    })
+    .join('');
+  return `<div class="tablewrap" tabindex="0" role="region" aria-label="${cap}"><table class="spec">${head}<tbody>${body}</tbody></table></div><p class="hint scrollhint">${esc(u('prod.spec.scroll', lang))}</p>`;
+}
+
+// ───────── parçalar ─────────
+function langSwitch(lang, p) {
+  const langs = isHidden(lang) ? ALL_LANGS : CONFIG.publicLangs;
+  return `<div class="langs" role="group" aria-label="${esc(u('lang.switch', lang))}">${langs
+    .map((l) => `<a href="${url(l, p)}" hreflang="${l}" lang="${l}"${l === lang ? ' aria-current="true" class="on"' : ''}>${LANG_META[l].short}</a>`)
+    .join('')}</div>`;
+}
+
+function header(lang, p) {
+  const cats = CAT_ORDER.map((c) => `<a href="${catUrl(lang, c)}">${esc(CATS[c].name[IDX[lang]])}</a>`).join('');
+  const link = (href, key, match) => `<a href="${url(lang, href)}"${p === match ? ' aria-current="page"' : ''}>${esc(u(key, lang))}</a>`;
+  return `<a class="skip" href="#main">${esc(u('nav.skip', lang))}</a>
+<header class="top"><div class="wrap bar">
+<a class="brand" href="${url(lang, '/')}" aria-label="${esc(CONFIG.brand)}">${logoSvg()}<span class="bn">${esc(CONFIG.brand)}<small>${esc(CONFIG.brandSub)}</small></span></a>
+<nav id="nav" class="nav" aria-label="${esc(u('nav.menu', lang))}">
+${link('/', 'nav.home', '/')}${link('/about/', 'nav.about', '/about/')}
+<div class="dd"><a href="${url(lang, '/products/')}"${p.startsWith('/product') ? ' aria-current="page"' : ''}>${esc(u('nav.products', lang))} <span class="caret" aria-hidden="true">▾</span></a><div class="ddmenu">${cats}</div></div>
+${link('/services/', 'nav.services', '/services/')}${link('/catalog/', 'nav.catalog', '/catalog/')}${link('/contact/', 'nav.contact', '/contact/')}
+</nav>
+<div class="tools">${langSwitch(lang, p)}<a class="topcta" href="${wa(lang)}" target="_blank" rel="noopener">${esc(u('cta.price', lang))} <b>${arrow(lang) === '←' ? '↖' : '↗'}</b></a></div>
+<button class="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="${esc(u('nav.menu', lang))}"><span></span><span></span><span></span></button>
+</div></header>`;
+}
+
+function footer(lang) {
+  const cats = CAT_ORDER.map((c) => `<li><a href="${catUrl(lang, c)}">${esc(CATS[c].name[IDX[lang]])}</a></li>`).join('');
+  const nav = [['/', 'nav.home'], ['/about/', 'nav.about'], ['/products/', 'nav.products'], ['/services/', 'nav.services'], ['/catalog/', 'nav.catalog'], ['/contact/', 'nav.contact'], ['/privacy/', 'footer.privacy']]
+    .map(([h, k]) => `<li><a href="${url(lang, h)}">${esc(u(k, lang))}</a></li>`)
+    .join('');
+  const social = CONFIG.social.map((s) => `<a href="${s.url}" target="_blank" rel="noopener me">${esc(s.name)} <span dir="ltr">${esc(s.handle)}</span></a>`).join('');
+  return `<footer class="foot"><div class="wrap">
+<div class="foot-grid">
+<div class="foot-brand"><a class="brand light" href="${url(lang, '/')}">${logoSvg()}<span class="bn">${esc(CONFIG.brand)}<small>${esc(CONFIG.brandSub)}</small></span></a><p>${esc(u('footer.about', lang))}</p></div>
+<div><h3>${esc(u('footer.cats', lang))}</h3><ul>${cats}</ul></div>
+<div><h3>${esc(u('footer.menu', lang))}</h3><ul>${nav}</ul></div>
+<div><h3>${esc(u('nav.contact', lang))}</h3><ul class="plain">
+<li><a href="${telHref(CONFIG.phone)}" dir="ltr">${esc(CONFIG.phone)}</a></li>
+<li><a href="${telHref(CONFIG.mobile)}" dir="ltr">${esc(CONFIG.mobile)}</a></li>
+<li><a href="mailto:${CONFIG.emailInfo}" dir="ltr">${esc(CONFIG.emailInfo)}</a></li>
+<li><a href="mailto:${CONFIG.emailExport}" dir="ltr">${esc(CONFIG.emailExport)}</a></li></ul></div>
+</div>
+<div class="foot-bottom"><span>© ${new Date().getFullYear()} ${esc(CONFIG.legalName)} · ${esc(u('footer.rights', lang))}</span><span class="soc">${social}</span><a href="#top">${esc(u('footer.top', lang))} ↑</a></div>
+</div></footer>
+<a class="fab" href="${wa(lang)}" target="_blank" rel="noopener" aria-label="${esc(u('cta.price', lang))} — WhatsApp"><span class="fab-t">${esc(u('cta.price', lang))}</span><span class="fab-i">${icon('wa')}</span></a>`;
+}
+
+const eyebrow = (txt, dark = false) => `<div class="eyebrow${dark ? ' dark' : ''}"><i></i>${txt}</div>`;
+const btn = (href, txt, lang, cls = '', ext = false) => `<a class="btn ${cls}" href="${href}"${ext ? ' target="_blank" rel="noopener"' : ''}>${esc(txt)} <span aria-hidden="true">${lang && dirOf(lang) === 'rtl' ? '↖' : '↗'}</span></a>`;
+const pageHead = (title, lead, lang, crumbs) => `<section class="pagehead"><div class="wrap"><nav class="crumbs" aria-label="breadcrumb">${crumbs.map(([h, t]) => (h ? `<a href="${h}">${esc(t)}</a>` : `<span aria-current="page">${esc(t)}</span>`)).join('<i>/</i>')}</nav><h1>${title}</h1>${lead ? `<p class="lead">${lead}</p>` : ''}</div></section>`;
+const crumbHome = (lang) => [url(lang, '/'), u('nav.home', lang)];
+
+function prodCard(p, lang) {
+  return `<article class="card prod"><a class="cardlink" href="${prodUrl(lang, p.slug)}" aria-label="${esc(prodName(p))}"></a>
+<div class="card-art">${art(p)}</div>
+<div class="card-body"><span class="tag">${esc(CATS[p.cat].short[IDX[lang]])}</span><h3>${esc(prodName(p))}</h3><p class="kind">${esc(prodKind(p, lang))}</p>${p.range ? `<p class="range" dir="ltr">${esc(p.range)}</p>` : ''}<span class="more">${esc(u('cta.more', lang))} ${arrow(lang)}</span></div></article>`;
+}
+
+function quoteForm(lang, selected = '') {
+  const opts = PRODUCTS.map((p) => `<option value="${esc(p.name + ' ' + p.range)}"${selected === p.slug ? ' selected' : ''}>${esc(p.name + (p.range ? ' — ' + p.range : ''))}</option>`).join('');
+  return `<form class="quote" id="quote" data-wa="${CONFIG.whatsapp}" data-mail="${CONFIG.emailInfo}" data-prefix="${esc(u('form.msgprefix', lang))}" data-required="${esc(u('form.required', lang))}" data-labels='${esc(JSON.stringify({ name: u('form.name', lang), email: u('form.email', lang), phone: u('form.phone', lang), product: u('form.subject', lang) }))}' action="mailto:${CONFIG.emailInfo}" method="post" enctype="text/plain">
+<div class="form-head"><b>${esc(u('form.title', lang))}</b></div>
+<label>${esc(u('form.name', lang))}<input name="name" required autocomplete="name" placeholder="${esc(u('form.name.ph', lang))}"></label>
+<div class="form-row"><label>${esc(u('form.email', lang))}<input type="email" name="email" autocomplete="email" dir="ltr" placeholder="name@company.com"></label>
+<label>${esc(u('form.phone', lang))}<input name="phone" autocomplete="tel" dir="ltr" placeholder="+"></label></div>
+<label>${esc(u('form.subject', lang))}<select name="product"><option value="">${esc(u('form.subject.ph', lang))}</option>${opts}<option value="${esc(u('form.other', lang))}">${esc(u('form.other', lang))}</option></select></label>
+<label>${esc(u('form.message', lang))}<textarea name="message" rows="4" required placeholder="${esc(u('form.message.ph', lang))}"></textarea></label>
+<button class="btn submit" type="submit">${esc(u('form.send', lang))} <span aria-hidden="true">${dirOf(lang) === 'rtl' ? '↖' : '↗'}</span></button>
+<button class="linkbtn" type="button" data-mailto>${esc(u('form.sendmail', lang))}</button>
+<p class="hint">${esc(u('form.note', lang))}</p><div class="notice" role="alert" aria-live="polite"></div></form>`;
+}
+
+function contactBlock(lang) {
+  const addr = CONFIG.addressLines[lang].map(esc).join('<br>');
+  const social = CONFIG.social.map((s) => `<a href="${s.url}" target="_blank" rel="noopener me">${esc(s.name)} <span dir="ltr">${esc(s.handle)}</span></a>`).join(' · ');
+  const item = (k, v) => `<div class="contact-item"><span>${esc(u(k, lang))}</span><b>${v}</b></div>`;
+  return `${item('contact.tel', `<a href="${telHref(CONFIG.phone)}" dir="ltr">${esc(CONFIG.phone)}</a>`)}
+${item('contact.mobile', `<a href="${telHref(CONFIG.mobile)}" dir="ltr">${esc(CONFIG.mobile)}</a> · <a href="${wa(lang)}" target="_blank" rel="noopener">${esc(u('cta.whatsapp', lang))}</a>`)}
+${item('contact.fax', `<span dir="ltr">${esc(CONFIG.fax)}</span>`)}
+${item('contact.email', `<a href="mailto:${CONFIG.emailInfo}" dir="ltr">${esc(CONFIG.emailInfo)}</a><br><a href="mailto:${CONFIG.emailExport}" dir="ltr">${esc(CONFIG.emailExport)}</a>`)}
+${item('contact.address', `<address>${esc(CONFIG.legalName)}<br>${addr}</address>`)}
+${item('contact.hours', esc(u('contact.hours.v', lang)))}
+${item('contact.social', social)}`;
+}
+
+// ───────── sayfalar ─────────
+function homePage(lang) {
+  const ar = arrow(lang);
+  const cats = CAT_ORDER.map((c) => {
+    const list = byCat(c);
+    return `<a class="catcard" href="${catUrl(lang, c)}"><div class="catart">${art(list[0])}</div><div class="catinfo"><h3>${esc(CATS[c].name[IDX[lang]])}</h3><p>${esc(CATS[c].desc[IDX[lang]])}</p><span class="more">${list.length} ${esc(u('products.series', lang))} ${ar}</span></div></a>`;
+  }).join('');
+  const featured = FEATURED.map((s) => prodCard(PRODUCTS.find((p) => p.slug === s), lang)).join('');
+  const after = [1, 2, 3, 4, 5, 6].map((i) => `<li>${icon('check')}<span>${esc(u('after.' + i, lang))}</span></li>`).join('');
+  const why = [1, 2, 3, 4, 5, 6, 7, 8, 9].map((i) => `<div class="why"><span class="n">0${i}</span><h3>${esc(u('why.' + i, lang))}</h3><p>${esc(u('why.' + i + 'd', lang))}</p></div>`).join('');
+  const certs = CERTS.map((c) => `<li>${esc(c)}</li>`).join('');
+  const refs = REFS.map((r) => `<b>${esc(r)}</b>`).join('');
+  const tests = [1, 2, 3].map((i) => `<figure class="test"><blockquote>${esc(u('test.' + i, lang))}</blockquote><figcaption>${esc(u('test.' + i + 'a', lang))}</figcaption></figure>`).join('');
+  const body = `
+<section class="hero" id="top"><div class="hero-bg"></div><div class="wrap hero-grid">
+<div class="hero-copy">${eyebrow(esc(u('hero.eyebrow', lang)))}<h1>${u('hero.h1', lang)}</h1><p>${esc(u('hero.p', lang))}</p>
+<div class="actions">${btn(url(lang, '/products/'), u('cta.discover', lang), lang)}<a class="textlink" href="${url(lang, '/about/')}">${esc(u('cta.knowus', lang))} <span>${ar}</span></a></div>
+<div class="proof"><div><strong>${bidi(u('hero.proof1', lang), lang)}</strong><small>${esc(u('hero.proof1s', lang))}</small></div><div class="proofline"></div><div><strong>${bidi(u('hero.proof2', lang), lang)}</strong><small>${esc(u('hero.proof2s', lang))}</small></div></div></div>
+<div class="hero-visual" aria-hidden="true"><div class="orbit o1"></div><div class="orbit o2"></div><div class="glow"></div><div class="hero-art">${art({ slug: 'alfa-3000-10-160', cat: 'ups' }, true)}</div>
+<div class="float-card c1"><span class="pulse">↗</span><div><small>${esc(u('hero.card1s', lang))}</small><b>${esc(u('hero.card1b', lang))}</b></div></div>
+<div class="float-card c2"><span class="pulse">ϟ</span><div><small>${esc(u('hero.card2s', lang))}</small><b>${esc(u('hero.card2b', lang))}</b></div></div></div>
+</div><div class="wrap hero-foot"><span>${esc(u('hero.foot1', lang))}</span><span>${esc(u('hero.foot2', lang))} ↓</span></div></section>
+<section class="ticker" aria-hidden="true"><span>${esc(u('ticker.a', lang))}</span><i>✳</i><span>${esc(u('ticker.b', lang))}</span><i>✳</i><span>${esc(u('ticker.a', lang))}</span><i>✳</i><span>${esc(u('ticker.b', lang))}</span></section>
+<section class="section"><div class="wrap"><div class="section-head"><div>${eyebrow(esc(u('sec.range.eyebrow', lang)), true)}<h2>${u('sec.range.h', lang)}</h2></div><p>${esc(u('sec.range.p', lang))}</p></div>
+<div class="cat-grid">${cats}</div></div></section>
+<section class="section tint"><div class="wrap"><div class="section-head"><div>${eyebrow(esc(u('sec.featured.eyebrow', lang)), true)}<h2>${u('sec.featured.h', lang)}</h2></div>${btn(url(lang, '/products/'), u('cta.all', lang), lang, 'dark')}</div>
+<div class="prod-grid">${featured}</div></div></section>
+<section class="band"><div class="wrap band-grid"><div>${eyebrow(esc(u('sec.after.eyebrow', lang)))}<p class="guar">${esc(u('sec.after.guarantee', lang))}</p><h2>${u('sec.after.h', lang)}</h2>${btn(url(lang, '/contact/'), u('cta.contactnow', lang), lang)}</div><ul class="checks">${after}</ul></div></section>
+<section class="stats"><div class="wrap stats-grid"><div><b>${CONFIG.yearsExperience}<span>+</span></b><small>${esc(u('sec.stats.years', lang))}</small></div><div><b>${CONFIG.countries}<span>+</span></b><small>${esc(u('sec.stats.countries', lang))}</small></div><div><b>${PRODUCTS.length}</b><small>${esc(u('sec.stats.series', lang))}</small></div><div><b dir="ltr">24/7</b><small>${esc(u('sec.stats.support', lang))}</small></div></div></section>
+<section class="section about-s"><div class="wrap about-grid"><div class="about-image"><div class="image-label"><b>${CONFIG.yearsExperience}</b><span>${u('sec.about.badge', lang)}</span></div>${factorySvg()}<small>${esc(u('sec.about.img', lang))}</small></div>
+<div class="about-copy">${eyebrow(esc(u('sec.about.eyebrow', lang)), true)}<h2>${u('sec.about.h', lang)}</h2><p>${esc(u('sec.about.p', lang))}</p><h3 class="mini">${esc(u('sec.certs', lang))}</h3><ul class="certs">${certs}</ul>${btn(url(lang, '/about/'), u('cta.knowus', lang), lang, 'dark')}</div></div></section>
+<section class="section tint"><div class="wrap"><div class="section-head"><div>${eyebrow(esc(u('sec.why.eyebrow', lang)), true)}<h2>${u('sec.why.h', lang)}</h2></div>${btn(url(lang, '/contact/'), u('cta.contactnow', lang), lang, 'dark')}</div><div class="why-grid">${why}</div></div></section>
+<section class="section refs"><div class="wrap"><div class="section-head"><div>${eyebrow(esc(u('sec.refs.eyebrow', lang)), true)}<h2>${u('sec.refs.h', lang)}</h2></div><p>${esc(u('sec.refs.p', lang))}</p></div><div class="logos">${refs}</div><p class="hint">${esc(u('sec.refs.note', lang))}</p>
+<h3 class="mini">${esc(u('sec.test.h', lang))}</h3><div class="tests">${tests}</div></div></section>
+<section class="contact" id="contact"><div class="wrap contact-grid"><div class="contact-left">${eyebrow(esc(u('contact.eyebrow', lang)))}<h2>${u('contact.h', lang)}</h2><p>${esc(u('contact.p', lang))}</p>${contactBlock(lang)}</div>${quoteForm(lang)}</div></section>`;
+  return { title: u('meta.home.title', lang), desc: u('meta.home.desc', lang), body, schema: orgSchema(lang), ogimage: true };
+}
+
+function aboutPage(lang) {
+  const certs = CERTS.map((c) => `<li>${esc(c)}</li>`).join('');
+  const body = `${pageHead(esc(u('about.h1', lang)), esc(u('about.lead', lang)), lang, [crumbHome(lang), [null, u('about.h1', lang)]])}
+<section class="section"><div class="wrap prose-grid"><div class="prose"><p class="lead2">${esc(u('about.p1', lang))}</p><p>${esc(u('about.p2', lang))}</p><p>${esc(u('about.p3', lang))}</p>
+<h2>${esc(u('about.exp.h', lang))}</h2><p>${esc(u('about.exp.p', lang))}</p>
+<h2>${esc(u('about.vision.h', lang))}</h2><p>${esc(u('about.vision', lang))}</p>
+<h2>${esc(u('about.quality.h', lang))}</h2><p>${esc(u('about.quality', lang))}</p>
+<h2>${esc(u('about.ops.h', lang))}</h2><p>${esc(u('about.ops', lang))}</p></div>
+<aside class="side"><div class="sidecard"><h3>${esc(CONFIG.legalName)}</h3><p>${CONFIG.addressLines[lang].map(esc).join('<br>')}</p><p><a href="${telHref(CONFIG.phone)}" dir="ltr">${esc(CONFIG.phone)}</a></p></div>
+<div class="sidecard"><h3>${esc(u('about.cert.h', lang))}</h3><ul class="certs">${certs}</ul></div>
+<div class="sidecard dark"><div class="statline"><b>${CONFIG.yearsExperience}+</b><span>${esc(u('sec.stats.years', lang))}</span></div><div class="statline"><b>${CONFIG.countries}+</b><span>${esc(u('sec.stats.countries', lang))}</span></div>${btn(url(lang, '/contact/'), u('cta.quote', lang), lang)}</div></aside></div></section>`;
+  return { title: `${u('about.h1', lang)} | ${CONFIG.brand}`, desc: u('about.p1', lang).slice(0, 155), body };
+}
+
+function productsPage(lang) {
+  const secs = CAT_ORDER.map((c) => `<section class="section ${CAT_ORDER.indexOf(c) % 2 ? 'tint' : ''}" id="${c}"><div class="wrap"><div class="section-head"><div><h2>${esc(CATS[c].name[IDX[lang]])}</h2></div><p>${esc(CATS[c].desc[IDX[lang]])}</p></div><div class="prod-grid">${byCat(c).map((p) => prodCard(p, lang)).join('')}</div></div></section>`).join('');
+  return { title: `${u('products.h1', lang)} | ${CONFIG.brand}`, desc: u('products.lead', lang), body: pageHead(esc(u('products.h1', lang)), esc(u('products.lead', lang)), lang, [crumbHome(lang), [null, u('products.h1', lang)]]) + secs };
+}
+
+function categoryPage(lang, c) {
+  const name = CATS[c].name[IDX[lang]];
+  const body = `${pageHead(esc(name), esc(CATS[c].desc[IDX[lang]]), lang, [crumbHome(lang), [url(lang, '/products/'), u('products.h1', lang)], [null, name]])}
+<section class="section"><div class="wrap"><div class="prod-grid">${byCat(c).map((p) => prodCard(p, lang)).join('')}</div></div></section>`;
+  return { title: `${name} | ${CONFIG.brand}`, desc: CATS[c].desc[IDX[lang]], body };
+}
+
+function productPage(lang, p) {
+  const cat = CATS[p.cat].name[IDX[lang]];
+  const feats = p.feats.map((f) => `<li>${icon('check')}<span>${esc(featText(f, lang))}</span></li>`).join('');
+  const rel = byCat(p.cat).filter((x) => x.slug !== p.slug).slice(0, 3).map((x) => prodCard(x, lang)).join('');
+  const kind = prodKind(p, lang);
+  const body = `${pageHead(esc(p.name), esc(kind), lang, [crumbHome(lang), [url(lang, '/products/'), u('products.h1', lang)], [catUrl(lang, p.cat), cat], [null, p.name]])}
+<section class="section"><div class="wrap prod-hero"><div class="prod-art">${art(p, true)}</div>
+<div class="prod-sum"><dl class="facts"><div><dt>${esc(u('prod.category', lang))}</dt><dd>${esc(cat)}</dd></div>${p.range ? `<div><dt>${esc(u('prod.range', lang))}</dt><dd dir="ltr">${esc(p.range)}</dd></div>` : ''}</dl>
+<h2 class="mini2">${esc(u('prod.features', lang))}</h2><ul class="checks light">${feats}</ul>
+<div class="actions">${btn(wa(lang, 'prod', p.name + (p.range ? ' ' + p.range : '')), u('cta.askprice', lang), lang, '', true)}${btn(wa(lang, 'sheet', p.name), u('cta.datasheet', lang), lang, 'dark', true)}</div></div></div></section>
+${p.table || p.matrix ? `<section class="section tint"><div class="wrap"><h2 class="h2s">${esc(u('prod.specs', lang))}</h2>${specTable(p, lang)}<p class="hint">${esc(u('prod.note', lang))}</p></div></section>` : ''}
+${rel ? `<section class="section"><div class="wrap"><h2 class="h2s">${esc(u('prod.related', lang))}</h2><div class="prod-grid">${rel}</div></div></section>` : ''}
+<section class="contact slim"><div class="wrap"><div class="contact-left"><h2>${esc(u('cta.quote', lang))}</h2><p>${esc(u('contact.p', lang))}</p></div>${quoteForm(lang, p.slug)}</div></section>`;
+  const sched = {
+    '@context': 'https://schema.org', '@type': 'Product', name: p.name, description: kind, category: cat,
+    brand: { '@type': 'Brand', name: 'OGS Power' }, manufacturer: { '@type': 'Organization', name: CONFIG.legalName },
+    url: abs(lang, `/product/${p.slug}/`),
+  };
+  const desc = `${p.name}${p.range ? ' (' + p.range + ')' : ''} — ${kind}. ${featText(p.feats[0], lang)}.`;
+  return { title: `${p.name}${p.range ? ' ' + p.range : ''} — ${kind} | ${CONFIG.brand}`, desc, body, schema: sched };
+}
+
+function servicesPage(lang) {
+  const cards = SERVICES.map((s, i) => `<article class="svc"><span class="n">0${i + 1}</span>${s.free ? `<em class="free">${esc(u('services.free', lang))}</em>` : ''}<h3>${esc(s.t[IDX[lang]])}</h3><p>${esc(s.d[IDX[lang]])}</p></article>`).join('');
+  const body = `${pageHead(esc(u('services.h1', lang)), esc(u('services.lead', lang)), lang, [crumbHome(lang), [null, u('services.h1', lang)]])}
+<section class="section"><div class="wrap"><p class="lead2 narrow">${esc(u('services.p', lang))}</p><div class="svc-grid">${cards}</div><div class="actions center">${btn(wa(lang), u('cta.price', lang), lang, '', true)}${btn(url(lang, '/contact/'), u('cta.contactnow', lang), lang, 'dark')}</div></div></section>`;
+  return { title: `${u('services.h1', lang)} | ${CONFIG.brand}`, desc: u('services.p', lang), body };
+}
+
+function catalogPage(lang) {
+  const rows = PRODUCTS.map((p) => `<tr><th scope="row"><a href="${prodUrl(lang, p.slug)}">${esc(p.name)}</a></th><td>${esc(prodKind(p, lang))}</td><td dir="ltr">${esc(p.range || '—')}</td><td><a class="chip" href="${wa(lang, 'sheet', p.name)}" target="_blank" rel="noopener">PDF</a></td></tr>`).join('');
+  const body = `${pageHead(esc(u('catalog.h1', lang)), esc(u('catalog.lead', lang)), lang, [crumbHome(lang), [null, u('catalog.h1', lang)]])}
+<section class="section"><div class="wrap"><p class="lead2 narrow">${esc(u('catalog.p', lang))}</p><div class="tablewrap" tabindex="0" role="region" aria-label="${esc(u('catalog.h1', lang))}"><table class="spec list"><thead><tr><th scope="col">${esc(u('catalog.col.series', lang))}</th><th scope="col">${esc(u('catalog.col.type', lang))}</th><th scope="col">${esc(u('catalog.col.power', lang))}</th><th scope="col">${esc(u('catalog.col.action', lang))}</th></tr></thead><tbody>${rows}</tbody></table></div></div></section>`;
+  return { title: `${u('catalog.h1', lang)} | ${CONFIG.brand}`, desc: u('catalog.p', lang), body };
+}
+
+function contactPage(lang) {
+  const map = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent('Yelken Plaza Kurtköy Pendik İstanbul')}`;
+  const body = `${pageHead(esc(u('contact.h1', lang)), esc(u('contact.lead', lang)), lang, [crumbHome(lang), [null, u('contact.h1', lang)]])}
+<section class="contact flat"><div class="wrap contact-grid"><div class="contact-left"><h2>${esc(u('contact.write', lang))}</h2><p>${esc(u('contact.writep', lang))}</p>${contactBlock(lang)}<p><a class="textlink" href="${map}" target="_blank" rel="noopener">${esc(u('contact.address', lang))} — Google Maps <span>${arrow(lang)}</span></a></p></div>${quoteForm(lang)}</div></section>`;
+  return { title: `${u('contact.h1', lang)} | ${CONFIG.brand}`, desc: u('contact.p', lang), body };
+}
+
+function privacyPage(lang) {
+  const html = fill(UI['privacy.body'][IDX[lang]], { legal: esc(CONFIG.legalName), email: `<a href="mailto:${CONFIG.emailInfo}" dir="ltr">${CONFIG.emailInfo}</a>` });
+  const body = `${pageHead(esc(u('privacy.h1', lang)), '', lang, [crumbHome(lang), [null, u('privacy.h1', lang)]])}<section class="section"><div class="wrap"><div class="prose narrow">${html}</div></div></section>`;
+  return { title: `${u('privacy.h1', lang)} | ${CONFIG.brand}`, desc: u('privacy.h1', lang), body };
+}
+
+function orgSchema(lang) {
+  return {
+    '@context': 'https://schema.org', '@type': 'Organization', name: CONFIG.brand, legalName: CONFIG.legalName, url: CONFIG.domain,
+    telephone: CONFIG.phone, email: CONFIG.emailInfo,
+    address: { '@type': 'PostalAddress', streetAddress: 'Kurtköy Mah. Ankara Cad. No:289/21, Yelken Plaza', addressLocality: 'Pendik', addressRegion: 'İstanbul', addressCountry: 'TR' },
+    sameAs: CONFIG.social.map((s) => s.url),
+  };
+}
+
+// ───────── düzen ─────────
+const CSS_HASH = () => crypto.createHash('md5').update(fs.readFileSync(path.join(ROOT, 'assets/styles.css'))).update(fs.readFileSync(path.join(ROOT, 'assets/app.js'))).digest('hex').slice(0, 8);
+
+function layout(lang, p, page) {
+  const meta = LANG_META[lang];
+  const hidden = isHidden(lang);
+  const canonical = abs(lang, p);
+  const alts = hidden ? '' : CONFIG.publicLangs.map((l) => `<link rel="alternate" hreflang="${LANG_META[l].hreflang}" href="${abs(l, p)}">`).join('') + `<link rel="alternate" hreflang="x-default" href="${abs(CONFIG.publicLangs[0], p)}">`;
+  const font = lang === 'ar' ? 'Cairo:wght@400;500;600;700;800' : 'Manrope:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700';
+  const v = CSS_HASH();
+  const title = fill(page.title, PARAMS());
+  const desc = fill(page.desc, PARAMS());
+  const robots = hidden ? '<meta name="robots" content="noindex,nofollow,noarchive">' : '<meta name="robots" content="index,follow,max-image-preview:large">';
+  const schema = page.schema ? `<script type="application/ld+json">${JSON.stringify(page.schema).replace(/</g, '\\u003c')}</script>` : '';
+  const banner = hidden ? `<div class="trbar">${esc(u('tr.banner', lang))}</div>` : '';
+  return `<!doctype html>
+<html lang="${lang}" dir="${meta.dir}">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(title)}</title><meta name="description" content="${esc(desc)}">${robots}
+<link rel="canonical" href="${canonical}">${alts}
+<meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${canonical}"><meta property="og:locale" content="${meta.locale}"><meta property="og:site_name" content="${esc(CONFIG.brand)}">
+<meta name="theme-color" content="#111a14"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=${font}&display=swap">
+<link rel="stylesheet" href="/assets/styles.css?v=${v}">${schema}</head>
+<body class="lang-${lang}">${sprite()}${banner}${header(lang, p)}<main id="main">${page.body}</main>${footer(lang)}<script src="/assets/app.js?v=${v}" defer></script></body></html>`;
+}
+
+// ───────── üretim ─────────
+function write(rel, content) {
+  const f = path.join(OUT, rel);
+  fs.mkdirSync(path.dirname(f), { recursive: true });
+  fs.writeFileSync(f, content);
+}
+
+export function buildAll() {
+  fs.rmSync(OUT, { recursive: true, force: true });
+  fs.mkdirSync(OUT, { recursive: true });
+  const pages = []; // { lang, p }
+  for (const lang of ALL_LANGS) {
+    const defs = [
+      ['/', homePage], ['/about/', aboutPage], ['/products/', productsPage], ['/services/', servicesPage],
+      ['/catalog/', catalogPage], ['/contact/', contactPage], ['/privacy/', privacyPage],
+    ];
+    for (const [p, fn] of defs) { write(`${lang}${p}index.html`, layout(lang, p, fn(lang))); pages.push({ lang, p }); }
+    for (const c of CAT_ORDER) { const p = `/products/${c}/`; write(`${lang}${p}index.html`, layout(lang, p, categoryPage(lang, c))); pages.push({ lang, p }); }
+    for (const pr of PRODUCTS) { const p = `/product/${pr.slug}/`; write(`${lang}${p}index.html`, layout(lang, p, productPage(lang, pr))); pages.push({ lang, p }); }
+  }
+  // varlıklar
+  fs.mkdirSync(path.join(OUT, 'assets'), { recursive: true });
+  for (const f of fs.readdirSync(path.join(ROOT, 'assets'))) fs.copyFileSync(path.join(ROOT, 'assets', f), path.join(OUT, 'assets', f));
+  write('assets/favicon.svg', faviconSvg);
+  // kök: dil yönlendirme (Vercel yönlendirmesi çalışmazsa yedek)
+  write('index.html', `<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${esc(CONFIG.brand)}</title>
+<meta name="robots" content="index,follow"><link rel="canonical" href="${abs('ar', '/')}">${CONFIG.publicLangs.map((l) => `<link rel="alternate" hreflang="${l}" href="${abs(l, '/')}">`).join('')}<link rel="alternate" hreflang="x-default" href="${abs('ar', '/')}">
+<script>var l=(navigator.language||'').toLowerCase();location.replace(l.indexOf('fr')===0?'/fr/':'/ar/');</script><noscript><meta http-equiv="refresh" content="0;url=/ar/"></noscript></head>
+<body><p><a href="/ar/">العربية</a> · <a href="/fr/">Français</a></p></body></html>`);
+  write('404.html', `<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>404 — ${esc(CONFIG.brand)}</title><meta name="robots" content="noindex"><link rel="stylesheet" href="/assets/styles.css?v=${CSS_HASH()}"></head>
+<body class="lang-ar nf"><main class="nf-box"><h1>404</h1><p>${esc(u('notfound.p', 'ar'))}</p><p dir="ltr">${esc(u('notfound.p', 'fr'))}</p><p><a class="btn" href="/ar/">العربية</a> <a class="btn dark" href="/fr/">Français</a></p></main></body></html>`);
+  // sitemap (yalnızca herkese açık diller; /tr/ yok)
+  const pub = pages.filter((x) => !isHidden(x.lang));
+  const paths = [...new Set(pub.map((x) => x.p))];
+  const today = new Date().toISOString().slice(0, 10);
+  write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${paths
+    .flatMap((p) => CONFIG.publicLangs.map((lang) => `<url><loc>${abs(lang, p)}</loc><lastmod>${today}</lastmod>${CONFIG.publicLangs.map((l) => `<xhtml:link rel="alternate" hreflang="${l}" href="${abs(l, p)}"/>`).join('')}<xhtml:link rel="alternate" hreflang="x-default" href="${abs(CONFIG.publicLangs[0], p)}"/></url>`))
+    .join('\n')}\n</urlset>\n`);
+  write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${CONFIG.domain}/sitemap.xml\n`);
+  return pages;
+}
+
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  const pages = buildAll();
+  console.log(`Üretildi: ${pages.length} sayfa → site/`);
+}
