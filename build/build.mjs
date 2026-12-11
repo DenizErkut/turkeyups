@@ -114,6 +114,7 @@ function header(lang, p) {
   const cats = CAT_ORDER.map((c) => `<a href="${catUrl(lang, c)}">${esc(CATS[c].name[IDX[lang]])}</a>`).join('');
   const link = (href, key, match) => `<a href="${url(lang, href)}"${p === match ? ' aria-current="page"' : ''}>${esc(u(key, lang))}</a>`;
   return `<a class="skip" href="#main">${esc(u('nav.skip', lang))}</a>
+<div class="util"><div class="wrap"><span class="util-l"><bdi dir="ltr">${esc(CONFIG.legalName)}</bdi></span><span class="util-r"><a href="tel:${CONFIG.phone.replace(/\s/g, '')}" dir="ltr">${esc(CONFIG.phone)}</a><a href="mailto:${CONFIG.emailInfo}" dir="ltr">${esc(CONFIG.emailInfo)}</a></span></div></div>
 <header class="top"><div class="wrap bar">
 <a class="brand" href="${url(lang, '/')}" aria-label="${esc(CONFIG.brand)}">${logoSvg()}<span class="bn">${esc(CONFIG.brand)}<small>${esc(CONFIG.brandSub)}</small></span></a>
 <nav id="nav" class="nav" aria-label="${esc(u('nav.menu', lang))}">
@@ -204,11 +205,10 @@ function homePage(lang) {
 <div class="hero-copy">${eyebrow(esc(u('hero.eyebrow', lang)))}<h1>${u('hero.h1', lang)}</h1><p>${esc(u('hero.p', lang))}</p>
 <div class="actions">${btn(url(lang, '/products/'), u('cta.discover', lang), lang)}<a class="textlink" href="${url(lang, '/about/')}">${esc(u('cta.knowus', lang))} <span>${ar}</span></a></div>
 <div class="proof"><div><strong>${bidi(u('hero.proof1', lang), lang)}</strong><small>${esc(u('hero.proof1s', lang))}</small></div><div class="proofline"></div><div><strong>${bidi(u('hero.proof2', lang), lang)}</strong><small>${esc(u('hero.proof2s', lang))}</small></div></div></div>
-<div class="hero-visual" aria-hidden="true"><div class="orbit o1"></div><div class="orbit o2"></div><div class="glow"></div><div class="hero-art">${art({ slug: 'alfa-3000-10-160', cat: 'ups' }, true)}</div>
-<div class="float-card c1"><span class="pulse">↗</span><div><small>${esc(u('hero.card1s', lang))}</small><b>${esc(u('hero.card1b', lang))}</b></div></div>
-<div class="float-card c2"><span class="pulse">ϟ</span><div><small>${esc(u('hero.card2s', lang))}</small><b>${esc(u('hero.card2b', lang))}</b></div></div></div>
-</div><div class="wrap hero-foot"><span>${esc(u('hero.foot1', lang))}</span><span>${esc(u('hero.foot2', lang))} ↓</span></div></section>
-<section class="ticker" aria-hidden="true"><span>${esc(u('ticker.a', lang))}</span><i>✳</i><span>${esc(u('ticker.b', lang))}</span><i>✳</i><span>${esc(u('ticker.a', lang))}</span><i>✳</i><span>${esc(u('ticker.b', lang))}</span></section>
+<div class="hero-visual" aria-hidden="true"><div class="hero-art">${art({ slug: 'alfa-3000-10-160', cat: 'ups' }, true)}</div>
+<div class="hero-cap"><span>${esc(u('hero.card1b', lang))}</span><span>${esc(u('hero.card2b', lang))}</span></div></div>
+</div></section>
+<section class="certstrip"><div class="wrap"><span class="cs-l">${esc(u('sec.certs', lang))}</span><ul>${certs}</ul></div></section>
 <section class="section"><div class="wrap"><div class="section-head"><div>${eyebrow(esc(u('sec.range.eyebrow', lang)), true)}<h2>${u('sec.range.h', lang)}</h2></div><p>${esc(u('sec.range.p', lang))}</p></div>
 <div class="cat-grid">${cats}</div></div></section>
 <section class="section tint"><div class="wrap"><div class="section-head"><div>${eyebrow(esc(u('sec.featured.eyebrow', lang)), true)}<h2>${u('sec.featured.h', lang)}</h2></div>${btn(url(lang, '/products/'), u('cta.all', lang), lang, 'dark')}</div>
@@ -329,7 +329,7 @@ function layout(lang, p, page) {
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}">${robots}
 <link rel="canonical" href="${canonical}">${alts}
 <meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${canonical}"><meta property="og:locale" content="${meta.locale}"><meta property="og:site_name" content="${esc(CONFIG.brand)}">
-<meta name="theme-color" content="#111a14"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0a1a2c"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=${font}&display=swap">
 <link rel="stylesheet" href="/assets/styles.css?v=${v}">${schema}</head>
