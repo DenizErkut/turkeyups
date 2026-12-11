@@ -31,7 +31,7 @@ Metin değiştirince `npm run build && npm run check` çalıştırıp `site/` il
 
 - Her sayfada `noindex,nofollow,noarchive` meta etiketi ve `X-Robots-Tag` başlığı (`vercel.json`) var.
 - Herkese açık sayfalardan bağlantı yok; sitemap ve robots.txt'de geçmez; hreflang yok.
-- **Şifre korumalı değildir**, yalnızca listelenmemiştir: adresi bilen açabilir. Gerçek koruma Vercel'in ücretli özelliğini gerektirir.
+- `middleware.js` ile Basic Auth korumalıdır (kullanıcı adı boş bırakılabilir). Şifre Vercel'de `TR_PASSWORD` ortam değişkeniyle verilir; değişken yoksa `/tr` herkese kapalıdır. Not: bu katman yalnızca Vercel'de çalışır, yerel önizlemede (`npm run serve`) koruma yoktur.
 
 ## Teklif formu
 
