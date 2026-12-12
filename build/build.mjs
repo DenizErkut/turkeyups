@@ -285,7 +285,7 @@ function productPage(lang, p) {
 <section class="section"><div class="wrap prod-hero"><div class="prod-art">${PHOTOS[p.slug] ? `<button type="button" class="zoom" data-zoom="/assets/img/products/${p.slug}.webp" data-alt="${esc(p.name)}" data-close="${esc(u('prod.zoomclose', lang))}" aria-label="${esc(u('prod.zoom', lang))}: ${esc(p.name)}">${photo(p, true, p.slug, `${p.name} — ${kind}`)}</button>` : photo(p, true, p.slug, `${p.name} — ${kind}`)}</div>
 <div class="prod-sum"><dl class="facts"><div><dt>${esc(u('prod.category', lang))}</dt><dd>${esc(cat)}</dd></div>${p.range ? `<div><dt>${esc(u('prod.range', lang))}</dt><dd dir="ltr">${esc(p.range)}</dd></div>` : ''}</dl>
 <h2 class="mini2">${esc(u('prod.features', lang))}</h2><ul class="checks light">${feats}</ul>
-<div class="actions">${btn(wa(lang, 'prod', p.name + (p.range ? ' ' + p.range : '')), u('cta.askprice', lang), lang, '', true)}<a class="btn dark" href="${sheetHref(p, lang)}" download>${esc(u('cta.datasheet', lang))} <span aria-hidden="true">↓</span></a></div></div></div></section>
+<div class="actions">${btn(wa(lang, 'prod', p.name + (p.range ? ' ' + p.range : '')), u('cta.askprice', lang), lang, '', true)}<a class="btn dark" href="${sheetHref(p, lang)}" target="_blank" rel="noopener">${esc(u('cta.datasheet', lang))} <span aria-hidden="true">↗</span></a></div></div></div></section>
 ${p.table || p.matrix ? `<section class="section tint"><div class="wrap"><h2 class="h2s">${esc(u('prod.specs', lang))}</h2>${specTable(p, lang)}<p class="hint">${esc(u('prod.note', lang))}</p></div></section>` : ''}
 ${rel ? `<section class="section"><div class="wrap"><h2 class="h2s">${esc(u('prod.related', lang))}</h2><div class="prod-grid">${rel}</div></div></section>` : ''}
 <section class="contact slim"><div class="wrap"><div class="contact-left"><h2>${esc(u('cta.quote', lang))}</h2><p>${esc(u('contact.p', lang))}</p></div>${quoteForm(lang, p.slug)}</div></section>`;
@@ -311,7 +311,7 @@ function servicesPage(lang) {
 }
 
 function catalogPage(lang) {
-  const rows = PRODUCTS.map((p) => `<tr><th scope="row"><a href="${prodUrl(lang, p.slug)}">${esc(p.name)}</a></th><td>${esc(prodKind(p, lang))}</td><td dir="ltr">${esc(p.range || '—')}</td><td><a class="chip" href="${sheetHref(p, lang)}" download aria-label="${esc(u('cta.datasheet', lang))} — ${esc(p.name)}">PDF</a></td></tr>`).join('');
+  const rows = PRODUCTS.map((p) => `<tr><th scope="row"><a href="${prodUrl(lang, p.slug)}">${esc(p.name)}</a></th><td>${esc(prodKind(p, lang))}</td><td dir="ltr">${esc(p.range || '—')}</td><td><a class="chip" href="${sheetHref(p, lang)}" target="_blank" rel="noopener" aria-label="${esc(u('cta.datasheet', lang))} — ${esc(p.name)}">PDF</a></td></tr>`).join('');
   const body = `${pageHead(esc(u('catalog.h1', lang)), esc(u('catalog.lead', lang)), lang, [crumbHome(lang), [null, u('catalog.h1', lang)]])}
 <section class="section"><div class="wrap"><p class="lead2 narrow">${esc(u('catalog.p', lang))}</p><div class="tablewrap" tabindex="0" role="region" aria-label="${esc(u('catalog.h1', lang))}"><table class="spec list"><thead><tr><th scope="col">${esc(u('catalog.col.series', lang))}</th><th scope="col">${esc(u('catalog.col.type', lang))}</th><th scope="col">${esc(u('catalog.col.power', lang))}</th><th scope="col">${esc(u('catalog.col.action', lang))}</th></tr></thead><tbody>${rows}</tbody></table></div></div></section>`;
   return { title: PAGE_SEO.catalog.t[IDX[lang]], desc: PAGE_SEO.catalog.d[IDX[lang]], body };
