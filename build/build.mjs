@@ -8,6 +8,14 @@ import { UI, CATS, CAT_ORDER, SERVICES, CERTS, REFS, IDX } from './dict.mjs';
 import { F, S, V } from './specdict.mjs';
 import { PRODUCTS, FEATURED } from './products.mjs';
 import { art, logoSvg, sprite, factorySvg, icon, faviconSvg } from './art.mjs';
+const PHOTOS = JSON.parse(fs.readFileSync(new URL('./photos.json', import.meta.url), 'utf8'));
+const CAT_PHOTO = { ups: 'alfa-3000-10-160', stabilizers: 'eta-30000', converters: 'zeta', inverters: 'sigma-industrial', chargers: 'heta', other: 'cabinets-spare-parts' };
+// Ürün fotoğrafı varsa <img>, yoksa vektör yer tutucu
+function photo(p, large = false, slug = p.slug) {
+  const d = PHOTOS[slug];
+  if (!d) return art(p, large);
+  return `<img class="photo" src="/assets/img/products/${slug}.webp" width="${d[0]}" height="${d[1]}" alt="${esc(p.name || '')}"${large ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async">`;
+}
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = path.join(ROOT, 'site');
@@ -156,7 +164,7 @@ const crumbHome = (lang) => [url(lang, '/'), u('nav.home', lang)];
 
 function prodCard(p, lang) {
   return `<article class="card prod"><a class="cardlink" href="${prodUrl(lang, p.slug)}" aria-label="${esc(prodName(p))}"></a>
-<div class="card-art">${art(p)}</div>
+<div class="card-art">${photo(p)}</div>
 <div class="card-body"><span class="tag">${esc(CATS[p.cat].short[IDX[lang]])}</span><h3>${esc(prodName(p))}</h3><p class="kind">${esc(prodKind(p, lang))}</p>${p.range ? `<p class="range" dir="ltr">${esc(p.range)}</p>` : ''}<span class="more">${esc(u('cta.more', lang))} ${arrow(lang)}</span></div></article>`;
 }
 
@@ -192,7 +200,7 @@ function homePage(lang) {
   const ar = arrow(lang);
   const cats = CAT_ORDER.map((c) => {
     const list = byCat(c);
-    return `<a class="catcard" href="${catUrl(lang, c)}"><div class="catart">${art(list[0])}</div><div class="catinfo"><h3>${esc(CATS[c].name[IDX[lang]])}</h3><p>${esc(CATS[c].desc[IDX[lang]])}</p><span class="more">${list.length} ${esc(u('products.series', lang))} ${ar}</span></div></a>`;
+    return `<a class="catcard" href="${catUrl(lang, c)}"><div class="catart">${photo(list[0], false, CAT_PHOTO[c])}</div><div class="catinfo"><h3>${esc(CATS[c].name[IDX[lang]])}</h3><p>${esc(CATS[c].desc[IDX[lang]])}</p><span class="more">${list.length} ${esc(u('products.series', lang))} ${ar}</span></div></a>`;
   }).join('');
   const featured = FEATURED.map((s) => prodCard(PRODUCTS.find((p) => p.slug === s), lang)).join('');
   const after = [1, 2, 3, 4, 5, 6].map((i) => `<li>${icon('check')}<span>${esc(u('after.' + i, lang))}</span></li>`).join('');
@@ -205,7 +213,7 @@ function homePage(lang) {
 <div class="hero-copy">${eyebrow(esc(u('hero.eyebrow', lang)))}<h1>${u('hero.h1', lang)}</h1><p>${esc(u('hero.p', lang))}</p>
 <div class="actions">${btn(url(lang, '/products/'), u('cta.discover', lang), lang)}<a class="textlink" href="${url(lang, '/about/')}">${esc(u('cta.knowus', lang))} <span>${ar}</span></a></div>
 <div class="proof"><div><strong>${bidi(u('hero.proof1', lang), lang)}</strong><small>${esc(u('hero.proof1s', lang))}</small></div><div class="proofline"></div><div><strong>${bidi(u('hero.proof2', lang), lang)}</strong><small>${esc(u('hero.proof2s', lang))}</small></div></div></div>
-<div class="hero-visual" aria-hidden="true"><div class="hero-art">${art({ slug: 'alfa-3000-10-160', cat: 'ups' }, true)}</div>
+<div class="hero-visual" aria-hidden="true"><div class="hero-art">${photo({ slug: 'alfa-3000-10-160', name: 'ALFA 3000' }, true)}</div>
 <div class="hero-cap"><span>${esc(u('hero.card1b', lang))}</span><span>${esc(u('hero.card2b', lang))}</span></div></div>
 </div></section>
 <section class="certstrip"><div class="wrap"><span class="cs-l">${esc(u('sec.certs', lang))}</span><ul>${certs}</ul></div></section>
@@ -256,7 +264,7 @@ function productPage(lang, p) {
   const rel = byCat(p.cat).filter((x) => x.slug !== p.slug).slice(0, 3).map((x) => prodCard(x, lang)).join('');
   const kind = prodKind(p, lang);
   const body = `${pageHead(esc(p.name), esc(kind), lang, [crumbHome(lang), [url(lang, '/products/'), u('products.h1', lang)], [catUrl(lang, p.cat), cat], [null, p.name]])}
-<section class="section"><div class="wrap prod-hero"><div class="prod-art">${art(p, true)}</div>
+<section class="section"><div class="wrap prod-hero"><div class="prod-art">${photo(p, true)}</div>
 <div class="prod-sum"><dl class="facts"><div><dt>${esc(u('prod.category', lang))}</dt><dd>${esc(cat)}</dd></div>${p.range ? `<div><dt>${esc(u('prod.range', lang))}</dt><dd dir="ltr">${esc(p.range)}</dd></div>` : ''}</dl>
 <h2 class="mini2">${esc(u('prod.features', lang))}</h2><ul class="checks light">${feats}</ul>
 <div class="actions">${btn(wa(lang, 'prod', p.name + (p.range ? ' ' + p.range : '')), u('cta.askprice', lang), lang, '', true)}${btn(wa(lang, 'sheet', p.name), u('cta.datasheet', lang), lang, 'dark', true)}</div></div></div></section>
@@ -358,7 +366,7 @@ export function buildAll() {
   }
   // varlıklar
   fs.mkdirSync(path.join(OUT, 'assets'), { recursive: true });
-  for (const f of fs.readdirSync(path.join(ROOT, 'assets'))) fs.copyFileSync(path.join(ROOT, 'assets', f), path.join(OUT, 'assets', f));
+  fs.cpSync(path.join(ROOT, 'assets'), path.join(OUT, 'assets'), { recursive: true });
   write('assets/favicon.svg', faviconSvg);
   // kök: dil yönlendirme (Vercel yönlendirmesi çalışmazsa yedek)
   write('index.html', `<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${esc(CONFIG.brand)}</title>

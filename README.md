@@ -36,3 +36,7 @@ Metin değiştirince `npm run build && npm run check` çalıştırıp `site/` il
 ## Teklif formu
 
 Sunucu tarafı yok; form mesajı hazırlar, WhatsApp (`+90 537 780 01 76`) veya e-posta ile gönderir. Hiçbir veri saklanmaz.
+
+## Ürün fotoğrafları
+
+`assets/img/products/*.webp` dosyaları OGS ürün kataloglarındaki fotoğraflardan kırpılıp optimize edilmiştir (26 ürün). Çoğunun çözünürlüğü düşüktür (kaynak 300–900 px). Yeni/daha net bir fotoğraf eklemek için aynı adla (`<slug>.webp`) dosyayı değiştirip `build/photos.json` içine boyutunu yazın; fotoğrafı olmayan ürün otomatik olarak vektör yer tutucuya döner.
