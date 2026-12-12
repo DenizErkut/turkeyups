@@ -1,0 +1,105 @@
+# TURKEY UPS
+
+> TURKEY UPS is a company of OGS POWER (OGS POWER LTD. ŞTİ.), a Turkish manufacturer of power electronics based in Istanbul: UPS systems (online, line-interactive, modular), voltage stabilizers (servo and static), frequency converters, DC/AC and solar inverters, and battery charging rectifiers. About 25 years of experience; exports to more than 50 countries. The website is available in Arabic (primary) and French.
+
+Contact: +90 216 706 32 25 · WhatsApp +90 537 780 01 76 · info@ogspower.com · export@ogspower.com
+Address: Yelken Plaza, Kurtköy Mah. Ankara Cad. No:289/21 B Blok Kat:2, Pendik, Istanbul, Türkiye
+Quotes: send power requirement, application and quantity via WhatsApp or the contact form. Prices are provided on request; no public price list.
+
+## العربية (Arabic)
+
+الموقع الرئيسي باللغة العربية.
+
+- [الرئيسية](https://turkeyups.com/ar/)
+- [من نحن](https://turkeyups.com/ar/about/)
+- [المنتجات](https://turkeyups.com/ar/products/)
+- [الخدمات](https://turkeyups.com/ar/services/)
+- [الكتالوج](https://turkeyups.com/ar/catalog/)
+- [اتصل بنا](https://turkeyups.com/ar/contact/)
+
+### الفئات
+
+- [مصادر الطاقة غير المنقطعة (UPS)](https://turkeyups.com/ar/products/ups/)
+- [منظمات الجهد](https://turkeyups.com/ar/products/stabilizers/)
+- [محوّلات التردد](https://turkeyups.com/ar/products/converters/)
+- [العاكسات (Inverters)](https://turkeyups.com/ar/products/inverters/)
+- [شواحن البطاريات (المقوّمات)](https://turkeyups.com/ar/products/chargers/)
+- [منتجات أخرى](https://turkeyups.com/ar/products/other/)
+
+### المنتجات
+
+- [LAMBDA (500–1000 VA)](https://turkeyups.com/ar/product/lambda/): UPS تفاعلي (Line-Interactive) أحادي الطور لغلايات التدفئة
+- [LOTA (1000 / 1500 W)](https://turkeyups.com/ar/product/lota/): UPS أحادي الطور لمحركات الأبواب الأسطوانية (الرول)
+- [KAPPA (650–2000 VA)](https://turkeyups.com/ar/product/kappa/): UPS تفاعلي مع الشبكة حتى 2000 فولت أمبير
+- [ALFA 100 (1–10 kVA)](https://turkeyups.com/ar/product/alfa-100/): UPS أونلاين 1/1 طور
+- [ALFA 100-R (1–10 kVA)](https://turkeyups.com/ar/product/alfa-100-rack/): UPS أونلاين Rack / Tower أحادي الطور
+- [ALFA 200 (10–20 kVA)](https://turkeyups.com/ar/product/alfa-200/): UPS أونلاين 3/1 طور
+- [BETA 100 (5–15 kVA)](https://turkeyups.com/ar/product/beta-100/): UPS أونلاين بمحوّل، 1/1 طور
+- [BETA 200 (6–40 kVA)](https://turkeyups.com/ar/product/beta-200/): UPS أونلاين بمحوّل، 3/1 طور
+- [GAMA 3000 (10–80 kVA)](https://turkeyups.com/ar/product/gama-3000-10-80/): UPS أونلاين بمحوّل، 3/3 طور
+- [GAMA 3000 (100–300 kVA)](https://turkeyups.com/ar/product/gama-3000-100-300/): UPS أونلاين بمحوّل، 3/3 طور، قدرات عالية
+- [ALFA 3000 (10–160 kVA)](https://turkeyups.com/ar/product/alfa-3000-10-160/): UPS أونلاين 3/3 طور بمقوّم IGBT بدون محوّل
+- [ALFA 3000 (200–650 kVA)](https://turkeyups.com/ar/product/alfa-3000-200-650/): UPS أونلاين 3/3 طور بمقوّم IGBT، قدرات عالية
+- [STIGMA 10–90 (10–90 kVA)](https://turkeyups.com/ar/product/stigma-10-90/): UPS معياري (Modular) بتصميم Rack
+- [STIGMA 3000 (30–900 kVA)](https://turkeyups.com/ar/product/stigma-30-900/): UPS معياري 3/3 طور بمقوّم IGBT
+- [STIGMA 250 (25–200 kVA)](https://turkeyups.com/ar/product/stigma-25-200/): UPS معياري بتصميم Rack، 3/3 طور
+- [STIGMA 500 (40–1500 kVA)](https://turkeyups.com/ar/product/stigma-40-1500/): UPS معياري 3/3 طور لمراكز البيانات الكبيرة
+- [ETA 100 (1–50 kVA)](https://turkeyups.com/ar/product/eta-100/): منظم جهد سيرفو أوتوماتيكي بالكامل، أحادي الطور
+- [ETA 30000 (10–4000 kVA)](https://turkeyups.com/ar/product/eta-30000/): منظم جهد سيرفو أوتوماتيكي بالكامل، ثلاثي الطور
+- [OMEGA 1000 (5–50 kVA)](https://turkeyups.com/ar/product/omega-1000/): منظم جهد ساكن (ثايرستور) أحادي الطور
+- [OMEGA 30000 (8–4000 kVA)](https://turkeyups.com/ar/product/omega-30000/): منظم جهد ساكن (ثايرستور) ثلاثي الطور
+- [ZETA (10–1000 kVA)](https://turkeyups.com/ar/product/zeta/): محوّل تردد ثلاثي الطور
+- [SIGMA Solar (1–5 kVA)](https://turkeyups.com/ar/product/sigma-solar/): عاكسات/شواحن شمسية بموجة جيبية نقية، أحادية الطور
+- [SIGMA (10–500 kVA)](https://turkeyups.com/ar/product/sigma-industrial/): عاكسات صناعية ثلاثية المستويات (DC/AC)
+- [HETA (10–2000 A)](https://turkeyups.com/ar/product/heta/): مقوّمات شحن بطاريات أحادية وثلاثية الطور (نمط التبديل / ثايرستور)
+- [Cabinets & Spare Parts](https://turkeyups.com/ar/product/cabinets-spare-parts/): خزائن وقطع غيار وملحقات
+- [Transformers & Batteries](https://turkeyups.com/ar/product/transformers-batteries/): محوّلات وبطاريات لتطبيقات متنوعة
+
+## Français (French)
+
+Version française du site.
+
+- [Accueil](https://turkeyups.com/fr/)
+- [À propos](https://turkeyups.com/fr/about/)
+- [Produits](https://turkeyups.com/fr/products/)
+- [Services](https://turkeyups.com/fr/services/)
+- [Catalogue](https://turkeyups.com/fr/catalog/)
+- [Contact](https://turkeyups.com/fr/contact/)
+
+### Catégories
+
+- [Onduleurs (UPS)](https://turkeyups.com/fr/products/ups/)
+- [Stabilisateurs de tension](https://turkeyups.com/fr/products/stabilizers/)
+- [Convertisseurs de fréquence](https://turkeyups.com/fr/products/converters/)
+- [Onduleurs DC/AC (Inverters)](https://turkeyups.com/fr/products/inverters/)
+- [Chargeurs de batterie (redresseurs)](https://turkeyups.com/fr/products/chargers/)
+- [Autres produits](https://turkeyups.com/fr/products/other/)
+
+### Produits
+
+- [LAMBDA (500–1000 VA)](https://turkeyups.com/fr/product/lambda/): UPS line-interactive monophasé pour chaudières
+- [LOTA (1000 / 1500 W)](https://turkeyups.com/fr/product/lota/): UPS monophasé pour rideaux métalliques roulants
+- [KAPPA (650–2000 VA)](https://turkeyups.com/fr/product/kappa/): UPS line-interactive jusqu'à 2000 VA
+- [ALFA 100 (1–10 kVA)](https://turkeyups.com/fr/product/alfa-100/): UPS online monophasé 1/1
+- [ALFA 100-R (1–10 kVA)](https://turkeyups.com/fr/product/alfa-100-rack/): UPS online rack / tour monophasé
+- [ALFA 200 (10–20 kVA)](https://turkeyups.com/fr/product/alfa-200/): UPS online triphasé/monophasé 3/1
+- [BETA 100 (5–15 kVA)](https://turkeyups.com/fr/product/beta-100/): UPS online à transformateur 1/1
+- [BETA 200 (6–40 kVA)](https://turkeyups.com/fr/product/beta-200/): UPS online à transformateur 3/1
+- [GAMA 3000 (10–80 kVA)](https://turkeyups.com/fr/product/gama-3000-10-80/): UPS online à transformateur 3/3
+- [GAMA 3000 (100–300 kVA)](https://turkeyups.com/fr/product/gama-3000-100-300/): UPS online à transformateur 3/3, fortes puissances
+- [ALFA 3000 (10–160 kVA)](https://turkeyups.com/fr/product/alfa-3000-10-160/): UPS online 3/3 à redresseur IGBT, sans transformateur
+- [ALFA 3000 (200–650 kVA)](https://turkeyups.com/fr/product/alfa-3000-200-650/): UPS online 3/3 à redresseur IGBT, fortes puissances
+- [STIGMA 10–90 (10–90 kVA)](https://turkeyups.com/fr/product/stigma-10-90/): UPS modulaire en rack
+- [STIGMA 3000 (30–900 kVA)](https://turkeyups.com/fr/product/stigma-30-900/): UPS modulaire 3/3 à redresseur IGBT
+- [STIGMA 250 (25–200 kVA)](https://turkeyups.com/fr/product/stigma-25-200/): UPS modulaire en rack 3/3
+- [STIGMA 500 (40–1500 kVA)](https://turkeyups.com/fr/product/stigma-40-1500/): UPS modulaire 3/3 pour grands data centers
+- [ETA 100 (1–50 kVA)](https://turkeyups.com/fr/product/eta-100/): Stabilisateur de tension à servomoteur, monophasé, entièrement automatique
+- [ETA 30000 (10–4000 kVA)](https://turkeyups.com/fr/product/eta-30000/): Stabilisateur de tension à servomoteur triphasé, entièrement automatique
+- [OMEGA 1000 (5–50 kVA)](https://turkeyups.com/fr/product/omega-1000/): Stabilisateur statique (thyristors) monophasé
+- [OMEGA 30000 (8–4000 kVA)](https://turkeyups.com/fr/product/omega-30000/): Stabilisateur statique (thyristors) triphasé
+- [ZETA (10–1000 kVA)](https://turkeyups.com/fr/product/zeta/): Convertisseur de fréquence triphasé
+- [SIGMA Solar (1–5 kVA)](https://turkeyups.com/fr/product/sigma-solar/): Onduleurs/chargeurs solaires monophasés à onde sinusoïdale pure
+- [SIGMA (10–500 kVA)](https://turkeyups.com/fr/product/sigma-industrial/): Onduleurs industriels DC/AC à 3 niveaux
+- [HETA (10–2000 A)](https://turkeyups.com/fr/product/heta/): Redresseurs-chargeurs de batterie mono et triphasés (découpage / thyristors)
+- [Cabinets & Spare Parts](https://turkeyups.com/fr/product/cabinets-spare-parts/): Armoires, pièces de rechange et accessoires
+- [Transformers & Batteries](https://turkeyups.com/fr/product/transformers-batteries/): Transformateurs et batteries pour applications variées

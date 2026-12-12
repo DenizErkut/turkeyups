@@ -96,18 +96,34 @@ export function runChecks() {
       if (!/<meta name="robots" content="index,follow/.test(html)) err(`${r}: robots index değil`);
       for (const l of CONFIG.publicLangs) if (!html.includes(`<link rel="alternate" hreflang="${l}"`)) err(`${r}: hreflang ${l} eksik`);
       if (html.includes('/tr/')) err(`${r}: herkese açık sayfada /tr/ bağlantısı var`);
+      // SEO/GEO kuralları (herkese açık sayfalar)
+      const title = (html.match(/<title>([^<]*)<\/title>/) || [])[1] || '';
+      const desc = (html.match(/<meta name="description" content="([^"]*)"/) || [])[1] || '';
+      if (title.length < 20 || title.length > 70) err(`${r}: title uzunluğu ${title.length} (20–70)`);
+      if (desc.length < 70 || desc.length > 175) err(`${r}: description uzunluğu ${desc.length} (70–175)`);
+      if (!/<meta property="og:image" content="https:\/\/[^"]+\.jpg"/.test(html)) err(`${r}: og:image yok`);
+      if (!html.includes('twitter:card')) err(`${r}: twitter:card yok`);
+      const ld = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
+      if (!ld.length) err(`${r}: JSON-LD yok`);
+      for (const m of ld) { try { JSON.parse(m[1]); } catch { err(`${r}: JSON-LD geçersiz`); } }
+      if (/^\/(ar|fr)\/(?!index\.html).+/.test(r) && !html.includes('"BreadcrumbList"')) err(`${r}: BreadcrumbList yok`);
+      for (const m of html.matchAll(/<img [^>]*>/g)) if (!/ alt="[^"]+"/.test(m[0])) err(`${r}: img alt boş/yok`);
     }
     if (lang === 'ar' && !/[؀-ۿ]/.test(html)) err(`${r}: Arapça metin yok`);
     if (lang === 'fr' && /[؀-ۿ]/.test(html)) err(`${r}: Fransızca sayfada Arapça karakter var`);
     if (/\{[a-z]+\}/.test(html.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<style[\s\S]*?<\/style>/g, ''))) err(`${r}: doldurulmamış yer tutucu`);
     if (/ogspower\.com\/wp-content/.test(html)) err(`${r}: OGS görseli referansı`);
     if (!/<h1[ >]/.test(html)) err(`${r}: h1 yok`);
+    if (/<\/</.test(html)) err(`${r}: bozuk etiket ("</<")`);
   }
   const sm = fs.existsSync(path.join(SITE, 'sitemap.xml')) ? fs.readFileSync(path.join(SITE, 'sitemap.xml'), 'utf8') : '';
   if (!sm) err('sitemap.xml yok');
   if (/\/tr\//.test(sm)) err('sitemap /tr/ içeriyor');
   const robots = fs.existsSync(path.join(SITE, 'robots.txt')) ? fs.readFileSync(path.join(SITE, 'robots.txt'), 'utf8') : '';
   if (/\/tr/.test(robots)) err('robots.txt /tr yolunu ele veriyor');
+  const llms = fs.existsSync(path.join(SITE, 'llms.txt')) ? fs.readFileSync(path.join(SITE, 'llms.txt'), 'utf8') : '';
+  if (!llms) err('llms.txt yok');
+  if (/\/tr\//.test(llms)) err('llms.txt /tr/ içeriyor');
   return errors;
 }
 

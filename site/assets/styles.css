@@ -144,6 +144,7 @@ table.spec{border-collapse:collapse;width:100%;font-size:14px;min-width:560px}
 .foot-ogs{font-weight:800;color:#fff;font-size:13px!important;letter-spacing:.3px;margin-top:10px!important}
 @media (max-width:760px){.mv{grid-template-columns:1fr}}
 
+.faq{display:grid;gap:10px}.faq details{background:#fff;border:1px solid var(--line);border-radius:var(--r)}.faq summary{cursor:pointer;list-style:none;padding:16px 20px;font-weight:800;font-size:16px;display:flex;justify-content:space-between;gap:16px;align-items:center}.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:'+';font-size:22px;line-height:1;color:var(--red);flex:none}.faq details[open] summary::after{content:'\2212'}.faq details[open] summary{border-bottom:1px solid var(--line)}.faq p{margin:0;padding:16px 20px;color:#1f2e3f}
 /* footer */
 .foot{background:#07121f;color:#9fb2c6;padding-block:56px 28px}.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:36px}
 .foot h3{color:#fff;font-size:14px;letter-spacing:1px;text-transform:uppercase;margin-bottom:14px}.foot ul{list-style:none;padding:0;margin:0;display:grid;gap:9px;font-size:14px}.foot a:hover{color:var(--lime)}.foot-brand p{font-size:14px;max-width:340px;margin-top:16px}

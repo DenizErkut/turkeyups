@@ -8,13 +8,14 @@ import { UI, CATS, CAT_ORDER, SERVICES, CERTS, REFS, IDX } from './dict.mjs';
 import { F, S, V } from './specdict.mjs';
 import { PRODUCTS, FEATURED } from './products.mjs';
 import { art, logoSvg, sprite, factorySvg, icon, faviconSvg } from './art.mjs';
+import { PAGE_SEO, CAT_TITLE_SUFFIX, PROD_DESC_CTA, FAQ_TITLE, FAQ, fit, organizationSchema, websiteSchema, breadcrumbSchema, faqSchema, itemListSchema, llmsTxt } from './seo.mjs';
 const PHOTOS = JSON.parse(fs.readFileSync(new URL('./photos.json', import.meta.url), 'utf8'));
 const CAT_PHOTO = { ups: 'alfa-3000-10-160', stabilizers: 'eta-30000', converters: 'zeta', inverters: 'sigma-industrial', chargers: 'heta', other: 'cabinets-spare-parts' };
 // Ürün fotoğrafı varsa <img>, yoksa vektör yer tutucu
-function photo(p, large = false, slug = p.slug) {
+function photo(p, large = false, slug = p.slug, alt = p.name) {
   const d = PHOTOS[slug];
   if (!d) return art(p, large);
-  return `<img class="photo" src="/assets/img/products/${slug}.webp" width="${d[0]}" height="${d[1]}" alt="${esc(p.name || '')}"${large ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async">`;
+  return `<img class="photo" src="/assets/img/products/${slug}.webp" width="${d[0]}" height="${d[1]}" alt="${esc(alt || '')}"${large ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async">`;
 }
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -159,12 +160,21 @@ function footer(lang) {
 
 const eyebrow = (txt, dark = false) => `<div class="eyebrow${dark ? ' dark' : ''}"><i></i>${txt}</div>`;
 const btn = (href, txt, lang, cls = '', ext = false) => `<a class="btn ${cls}" href="${href}"${ext ? ' target="_blank" rel="noopener"' : ''}>${esc(txt)} <span aria-hidden="true">${lang && dirOf(lang) === 'rtl' ? '↖' : '↗'}</span></a>`;
-const pageHead = (title, lead, lang, crumbs) => `<section class="pagehead"><div class="wrap"><nav class="crumbs" aria-label="breadcrumb">${crumbs.map(([h, t]) => (h ? `<a href="${h}">${esc(t)}</a>` : `<span aria-current="page">${esc(t)}</span>`)).join('<i>/</i>')}</nav><h1>${title}</h1>${lead ? `<p class="lead">${lead}</p>` : ''}</div></section>`;
+let LAST_CRUMBS = null;
+const pageHead = (title, lead, lang, crumbs) => (LAST_CRUMBS = crumbs, `<section class="pagehead"><div class="wrap"><nav class="crumbs" aria-label="breadcrumb">${crumbs.map(([h, t]) => (h ? `<a href="${h}">${esc(t)}</a>` : `<span aria-current="page">${esc(t)}</span>`)).join('<i>/</i>')}</nav><h1>${title}</h1>${lead ? `<p class="lead">${lead}</p>` : ''}</div></section>`);
 const crumbHome = (lang) => [url(lang, '/'), u('nav.home', lang)];
+
+function faqSection(lang, key) {
+  const items = FAQ[key];
+  if (!items) return '';
+  return `<section class="section tint faq-s"><div class="wrap narrow"><h2 class="h2s">${esc(FAQ_TITLE[IDX[lang]])}</h2><div class="faq">${items
+    .map((it) => `<details><summary>${esc(it.q[IDX[lang]])}</summary><p>${esc(it.a[IDX[lang]])}</p></details>`)
+    .join('')}</div></div></section>`;
+}
 
 function prodCard(p, lang) {
   return `<article class="card prod"><a class="cardlink" href="${prodUrl(lang, p.slug)}" aria-label="${esc(prodName(p))}"></a>
-<div class="card-art">${photo(p)}</div>
+<div class="card-art">${photo(p, false, p.slug, `${p.name} — ${prodKind(p, lang)}`)}</div>
 <div class="card-body"><span class="tag">${esc(CATS[p.cat].short[IDX[lang]])}</span><h3>${esc(prodName(p))}</h3><p class="kind">${esc(prodKind(p, lang))}</p>${p.range ? `<p class="range" dir="ltr">${esc(p.range)}</p>` : ''}<span class="more">${esc(u('cta.more', lang))} ${arrow(lang)}</span></div></article>`;
 }
 
@@ -200,7 +210,7 @@ function homePage(lang) {
   const ar = arrow(lang);
   const cats = CAT_ORDER.map((c) => {
     const list = byCat(c);
-    return `<a class="catcard" href="${catUrl(lang, c)}"><div class="catart">${photo(list[0], false, CAT_PHOTO[c])}</div><div class="catinfo"><h3>${esc(CATS[c].name[IDX[lang]])}</h3><p>${esc(CATS[c].desc[IDX[lang]])}</p><span class="more">${list.length} ${esc(u('products.series', lang))} ${ar}</span></div></a>`;
+    return `<a class="catcard" href="${catUrl(lang, c)}"><div class="catart">${photo(list[0], false, CAT_PHOTO[c], CATS[c].name[IDX[lang]])}</div><div class="catinfo"><h3>${esc(CATS[c].name[IDX[lang]])}</h3><p>${esc(CATS[c].desc[IDX[lang]])}</p><span class="more">${list.length} ${esc(u('products.series', lang))} ${ar}</span></div></a>`;
   }).join('');
   const featured = FEATURED.map((s) => prodCard(PRODUCTS.find((p) => p.slug === s), lang)).join('');
   const after = [1, 2, 3, 4, 5, 6].map((i) => `<li>${icon('check')}<span>${esc(u('after.' + i, lang))}</span></li>`).join('');
@@ -228,8 +238,9 @@ function homePage(lang) {
 <section class="section tint"><div class="wrap"><div class="section-head"><div>${eyebrow(esc(u('sec.why.eyebrow', lang)), true)}<h2>${u('sec.why.h', lang)}</h2></div>${btn(url(lang, '/contact/'), u('cta.contactnow', lang), lang, 'dark')}</div><div class="why-grid">${why}</div></div></section>
 <section class="section refs"><div class="wrap"><div class="section-head"><div>${eyebrow(esc(u('sec.refs.eyebrow', lang)), true)}<h2>${u('sec.refs.h', lang)}</h2></div><p>${esc(u('sec.refs.p', lang))}</p></div><div class="logos">${refs}</div><p class="hint">${esc(u('sec.refs.note', lang))}</p>
 <h3 class="mini">${esc(u('sec.test.h', lang))}</h3><div class="tests">${tests}</div></div></section>
+${faqSection(lang, 'home')}
 <section class="contact" id="contact"><div class="wrap contact-grid"><div class="contact-left">${eyebrow(esc(u('contact.eyebrow', lang)))}<h2>${u('contact.h', lang)}</h2><p>${esc(u('contact.p', lang))}</p>${contactBlock(lang)}</div>${quoteForm(lang)}</div></section>`;
-  return { title: u('meta.home.title', lang), desc: u('meta.home.desc', lang), body, schema: orgSchema(lang), ogimage: true };
+  return { title: PAGE_SEO.home.t[IDX[lang]], desc: PAGE_SEO.home.d[IDX[lang]], body, faq: FAQ.home, schema: [organizationSchema(), websiteSchema(lang)] };
 }
 
 function aboutPage(lang) {
@@ -244,19 +255,24 @@ function aboutPage(lang) {
 <div class="sidecard"><h3>${esc(u('about.cert.h', lang))}</h3><ul class="certs">${certs}</ul></div>
 <div class="sidecard dark"><div class="statline"><b>${CONFIG.yearsExperience}+</b><span>${esc(u('sec.stats.years', lang))}</span></div><div class="statline"><b>${CONFIG.countries}+</b><span>${esc(u('sec.stats.countries', lang))}</span></div>${btn(url(lang, '/contact/'), u('cta.quote', lang), lang)}</div></aside></div></section>
 <section class="section tint mv-s"><div class="wrap"><div class="mv"><div class="mvcard"><span class="n">01</span><h2>${esc(u('about.mission.h', lang))}</h2><p>${esc(u('about.mission', lang))}</p></div><div class="mvcard"><span class="n">02</span><h2>${esc(u('about.vision.h', lang))}</h2><p>${esc(u('about.vision', lang))}</p></div></div></div></section>`;
-  return { title: `${u('about.h1', lang)} | ${CONFIG.brand}`, desc: u('about.p1', lang).slice(0, 155), body };
+  return { title: PAGE_SEO.about.t[IDX[lang]], desc: PAGE_SEO.about.d[IDX[lang]], body };
 }
 
 function productsPage(lang) {
   const secs = CAT_ORDER.map((c) => `<section class="section ${CAT_ORDER.indexOf(c) % 2 ? 'tint' : ''}" id="${c}"><div class="wrap"><div class="section-head"><div><h2>${esc(CATS[c].name[IDX[lang]])}</h2></div><p>${esc(CATS[c].desc[IDX[lang]])}</p></div><div class="prod-grid">${byCat(c).map((p) => prodCard(p, lang)).join('')}</div></div></section>`).join('');
-  return { title: `${u('products.h1', lang)} | ${CONFIG.brand}`, desc: u('products.lead', lang), body: pageHead(esc(u('products.h1', lang)), esc(u('products.lead', lang)), lang, [crumbHome(lang), [null, u('products.h1', lang)]]) + secs };
+  return { title: PAGE_SEO.products.t[IDX[lang]], desc: PAGE_SEO.products.d[IDX[lang]], body: pageHead(esc(u('products.h1', lang)), esc(u('products.lead', lang)), lang, [crumbHome(lang), [null, u('products.h1', lang)]]) + secs };
 }
 
 function categoryPage(lang, c) {
   const name = CATS[c].name[IDX[lang]];
   const body = `${pageHead(esc(name), esc(CATS[c].desc[IDX[lang]]), lang, [crumbHome(lang), [url(lang, '/products/'), u('products.h1', lang)], [null, name]])}
-<section class="section"><div class="wrap"><div class="prod-grid">${byCat(c).map((p) => prodCard(p, lang)).join('')}</div></div></section>`;
-  return { title: `${name} | ${CONFIG.brand}`, desc: CATS[c].desc[IDX[lang]], body };
+<section class="section"><div class="wrap"><div class="prod-grid">${byCat(c).map((p) => prodCard(p, lang)).join('')}</div></div></section>
+${faqSection(lang, c)}`;
+  const list = byCat(c);
+  return {
+    title: fit([name + CAT_TITLE_SUFFIX[IDX[lang]], `${name} | ${CONFIG.brand}`, name]), desc: CATS[c].desc[IDX[lang]], body, faq: FAQ[c], og: `/assets/og/${CAT_PHOTO[c]}.jpg`,
+    schema: itemListSchema(lang, name, list, (x) => abs(lang, `/product/${x.slug}/`)),
+  };
 }
 
 function productPage(lang, p) {
@@ -265,7 +281,7 @@ function productPage(lang, p) {
   const rel = byCat(p.cat).filter((x) => x.slug !== p.slug).slice(0, 3).map((x) => prodCard(x, lang)).join('');
   const kind = prodKind(p, lang);
   const body = `${pageHead(esc(p.name), esc(kind), lang, [crumbHome(lang), [url(lang, '/products/'), u('products.h1', lang)], [catUrl(lang, p.cat), cat], [null, p.name]])}
-<section class="section"><div class="wrap prod-hero"><div class="prod-art">${PHOTOS[p.slug] ? `<button type="button" class="zoom" data-zoom="/assets/img/products/${p.slug}.webp" data-alt="${esc(p.name)}" data-close="${esc(u('prod.zoomclose', lang))}" aria-label="${esc(u('prod.zoom', lang))}: ${esc(p.name)}">${photo(p, true)}</button>` : photo(p, true)}</div>
+<section class="section"><div class="wrap prod-hero"><div class="prod-art">${PHOTOS[p.slug] ? `<button type="button" class="zoom" data-zoom="/assets/img/products/${p.slug}.webp" data-alt="${esc(p.name)}" data-close="${esc(u('prod.zoomclose', lang))}" aria-label="${esc(u('prod.zoom', lang))}: ${esc(p.name)}">${photo(p, true, p.slug, `${p.name} — ${kind}`)}</button>` : photo(p, true, p.slug, `${p.name} — ${kind}`)}</div>
 <div class="prod-sum"><dl class="facts"><div><dt>${esc(u('prod.category', lang))}</dt><dd>${esc(cat)}</dd></div>${p.range ? `<div><dt>${esc(u('prod.range', lang))}</dt><dd dir="ltr">${esc(p.range)}</dd></div>` : ''}</dl>
 <h2 class="mini2">${esc(u('prod.features', lang))}</h2><ul class="checks light">${feats}</ul>
 <div class="actions">${btn(wa(lang, 'prod', p.name + (p.range ? ' ' + p.range : '')), u('cta.askprice', lang), lang, '', true)}${btn(wa(lang, 'sheet', p.name), u('cta.datasheet', lang), lang, 'dark', true)}</div></div></div></section>
@@ -274,48 +290,45 @@ ${rel ? `<section class="section"><div class="wrap"><h2 class="h2s">${esc(u('pro
 <section class="contact slim"><div class="wrap"><div class="contact-left"><h2>${esc(u('cta.quote', lang))}</h2><p>${esc(u('contact.p', lang))}</p></div>${quoteForm(lang, p.slug)}</div></section>`;
   const sched = {
     '@context': 'https://schema.org', '@type': 'Product', name: p.name, description: kind, category: cat,
-    brand: { '@type': 'Brand', name: 'OGS Power' }, manufacturer: { '@type': 'Organization', name: CONFIG.legalName },
+    brand: { '@type': 'Brand', name: CONFIG.brand }, manufacturer: { '@type': 'Organization', name: CONFIG.legalName, url: CONFIG.domain },
     url: abs(lang, `/product/${p.slug}/`),
+    ...(PHOTOS[p.slug] ? { image: `${CONFIG.domain}/assets/img/products/${p.slug}.webp` } : {}),
+    ...(p.range ? { additionalProperty: [{ '@type': 'PropertyValue', name: 'Power range', value: p.range }] } : {}),
   };
-  const desc = `${p.name}${p.range ? ' (' + p.range + ')' : ''} — ${kind}. ${featText(p.feats[0], lang)}.`;
-  return { title: `${p.name}${p.range ? ' ' + p.range : ''} — ${kind} | ${CONFIG.brand}`, desc, body, schema: sched };
+  const head = `${p.name}${p.range ? ' ' + p.range : ''}`;
+  const f0 = featText(p.feats[0], lang);
+  const cta = PROD_DESC_CTA[IDX[lang]];
+  const desc = fit([`${head} — ${kind}. ${f0}. ${cta}`, `${head} — ${kind}. ${cta}`, `${head} — ${kind}.`], 160);
+  return { title: fit([`${head} — ${kind} | ${CONFIG.brand}`, `${head} — ${kind}`, `${head} | ${CONFIG.brand}`]), desc, body, schema: sched, og: `/assets/og/${p.slug}.jpg` };
 }
 
 function servicesPage(lang) {
   const cards = SERVICES.map((s, i) => `<article class="svc"><span class="n">0${i + 1}</span>${s.free ? `<em class="free">${esc(u('services.free', lang))}</em>` : ''}<h3>${esc(s.t[IDX[lang]])}</h3><p>${esc(s.d[IDX[lang]])}</p></article>`).join('');
   const body = `${pageHead(esc(u('services.h1', lang)), esc(u('services.lead', lang)), lang, [crumbHome(lang), [null, u('services.h1', lang)]])}
 <section class="section"><div class="wrap"><p class="lead2 narrow">${esc(u('services.p', lang))}</p><div class="svc-grid">${cards}</div><div class="actions center">${btn(wa(lang), u('cta.price', lang), lang, '', true)}${btn(url(lang, '/contact/'), u('cta.contactnow', lang), lang, 'dark')}</div></div></section>`;
-  return { title: `${u('services.h1', lang)} | ${CONFIG.brand}`, desc: u('services.p', lang), body };
+  return { title: PAGE_SEO.services.t[IDX[lang]], desc: PAGE_SEO.services.d[IDX[lang]], body };
 }
 
 function catalogPage(lang) {
   const rows = PRODUCTS.map((p) => `<tr><th scope="row"><a href="${prodUrl(lang, p.slug)}">${esc(p.name)}</a></th><td>${esc(prodKind(p, lang))}</td><td dir="ltr">${esc(p.range || '—')}</td><td><a class="chip" href="${wa(lang, 'sheet', p.name)}" target="_blank" rel="noopener">PDF</a></td></tr>`).join('');
   const body = `${pageHead(esc(u('catalog.h1', lang)), esc(u('catalog.lead', lang)), lang, [crumbHome(lang), [null, u('catalog.h1', lang)]])}
 <section class="section"><div class="wrap"><p class="lead2 narrow">${esc(u('catalog.p', lang))}</p><div class="tablewrap" tabindex="0" role="region" aria-label="${esc(u('catalog.h1', lang))}"><table class="spec list"><thead><tr><th scope="col">${esc(u('catalog.col.series', lang))}</th><th scope="col">${esc(u('catalog.col.type', lang))}</th><th scope="col">${esc(u('catalog.col.power', lang))}</th><th scope="col">${esc(u('catalog.col.action', lang))}</th></tr></thead><tbody>${rows}</tbody></table></div></div></section>`;
-  return { title: `${u('catalog.h1', lang)} | ${CONFIG.brand}`, desc: u('catalog.p', lang), body };
+  return { title: PAGE_SEO.catalog.t[IDX[lang]], desc: PAGE_SEO.catalog.d[IDX[lang]], body };
 }
 
 function contactPage(lang) {
   const map = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent('Yelken Plaza Kurtköy Pendik İstanbul')}`;
   const body = `${pageHead(esc(u('contact.h1', lang)), esc(u('contact.lead', lang)), lang, [crumbHome(lang), [null, u('contact.h1', lang)]])}
 <section class="contact flat"><div class="wrap contact-grid"><div class="contact-left"><h2>${esc(u('contact.write', lang))}</h2><p>${esc(u('contact.writep', lang))}</p>${contactBlock(lang)}<p><a class="textlink" href="${map}" target="_blank" rel="noopener">${esc(u('contact.address', lang))} — Google Maps <span>${arrow(lang)}</span></a></p></div>${quoteForm(lang)}</div></section>`;
-  return { title: `${u('contact.h1', lang)} | ${CONFIG.brand}`, desc: u('contact.p', lang), body };
+  return { title: PAGE_SEO.contact.t[IDX[lang]], desc: PAGE_SEO.contact.d[IDX[lang]], body };
 }
 
 function privacyPage(lang) {
   const html = fill(UI['privacy.body'][IDX[lang]], { legal: esc(CONFIG.legalName), email: `<a href="mailto:${CONFIG.emailInfo}" dir="ltr">${CONFIG.emailInfo}</a>` });
   const body = `${pageHead(esc(u('privacy.h1', lang)), '', lang, [crumbHome(lang), [null, u('privacy.h1', lang)]])}<section class="section"><div class="wrap"><div class="prose narrow">${html}</div></div></section>`;
-  return { title: `${u('privacy.h1', lang)} | ${CONFIG.brand}`, desc: u('privacy.h1', lang), body };
+  return { title: PAGE_SEO.privacy.t[IDX[lang]], desc: PAGE_SEO.privacy.d[IDX[lang]], body };
 }
 
-function orgSchema(lang) {
-  return {
-    '@context': 'https://schema.org', '@type': 'Organization', name: CONFIG.brand, legalName: CONFIG.legalName, url: CONFIG.domain,
-    telephone: CONFIG.phone, email: CONFIG.emailInfo,
-    address: { '@type': 'PostalAddress', streetAddress: 'Kurtköy Mah. Ankara Cad. No:289/21, Yelken Plaza', addressLocality: 'Pendik', addressRegion: 'İstanbul', addressCountry: 'TR' },
-    sameAs: CONFIG.social.map((s) => s.url),
-  };
-}
 
 // ───────── düzen ─────────
 const CSS_HASH = () => crypto.createHash('md5').update(fs.readFileSync(path.join(ROOT, 'assets/styles.css'))).update(fs.readFileSync(path.join(ROOT, 'assets/app.js'))).digest('hex').slice(0, 8);
@@ -330,14 +343,19 @@ function layout(lang, p, page) {
   const title = fill(page.title, PARAMS());
   const desc = fill(page.desc, PARAMS());
   const robots = hidden ? '<meta name="robots" content="noindex,nofollow,noarchive">' : '<meta name="robots" content="index,follow,max-image-preview:large">';
-  const schema = page.schema ? `<script type="application/ld+json">${JSON.stringify(page.schema).replace(/</g, '\\u003c')}</script>` : '';
+  const graph = [].concat(page.schema || []);
+  if (page.crumbs && page.crumbs.length > 1) graph.push(breadcrumbSchema(lang, page.crumbs, canonical));
+  if (page.faq) graph.push(faqSchema(lang, page.faq));
+  const schema = graph.map((g) => `<script type="application/ld+json">${JSON.stringify(g).replace(/</g, '\\u003c')}</script>`).join('');
+  const ogPath = page.og && fs.existsSync(path.join(ROOT, page.og.slice(1))) ? page.og : `/assets/og/default-${lang === 'fr' ? 'fr' : 'ar'}.jpg`;
+  const ogImg = `${CONFIG.domain}${ogPath}`;
   const banner = hidden ? `<div class="trbar">${esc(u('tr.banner', lang))}</div>` : '';
   return `<!doctype html>
 <html lang="${lang}" dir="${meta.dir}">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}">${robots}
 <link rel="canonical" href="${canonical}">${alts}
-<meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${canonical}"><meta property="og:locale" content="${meta.locale}"><meta property="og:site_name" content="${esc(CONFIG.brand)}">
+<meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${canonical}"><meta property="og:locale" content="${meta.locale}"><meta property="og:site_name" content="${esc(CONFIG.brand)}"><meta property="og:image" content="${ogImg}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="${esc(title)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${ogImg}">
 <meta name="theme-color" content="#0a1a2c"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=${font}&display=swap">
@@ -352,6 +370,13 @@ function write(rel, content) {
   fs.writeFileSync(f, content);
 }
 
+function emit(lang, p, fn) {
+  LAST_CRUMBS = null;
+  const page = fn();
+  page.crumbs = LAST_CRUMBS;
+  write(`${lang}${p}index.html`, layout(lang, p, page));
+}
+
 export function buildAll() {
   fs.rmSync(OUT, { recursive: true, force: true });
   fs.mkdirSync(OUT, { recursive: true });
@@ -361,9 +386,9 @@ export function buildAll() {
       ['/', homePage], ['/about/', aboutPage], ['/products/', productsPage], ['/services/', servicesPage],
       ['/catalog/', catalogPage], ['/contact/', contactPage], ['/privacy/', privacyPage],
     ];
-    for (const [p, fn] of defs) { write(`${lang}${p}index.html`, layout(lang, p, fn(lang))); pages.push({ lang, p }); }
-    for (const c of CAT_ORDER) { const p = `/products/${c}/`; write(`${lang}${p}index.html`, layout(lang, p, categoryPage(lang, c))); pages.push({ lang, p }); }
-    for (const pr of PRODUCTS) { const p = `/product/${pr.slug}/`; write(`${lang}${p}index.html`, layout(lang, p, productPage(lang, pr))); pages.push({ lang, p }); }
+    for (const [p, fn] of defs) { emit(lang, p, () => fn(lang)); pages.push({ lang, p }); }
+    for (const c of CAT_ORDER) { const p = `/products/${c}/`; emit(lang, p, () => categoryPage(lang, c)); pages.push({ lang, p }); }
+    for (const pr of PRODUCTS) { const p = `/product/${pr.slug}/`; emit(lang, p, () => productPage(lang, pr)); pages.push({ lang, p }); }
   }
   // varlıklar
   fs.mkdirSync(path.join(OUT, 'assets'), { recursive: true });
@@ -383,6 +408,7 @@ export function buildAll() {
   write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${paths
     .flatMap((p) => CONFIG.publicLangs.map((lang) => `<url><loc>${abs(lang, p)}</loc><lastmod>${today}</lastmod>${CONFIG.publicLangs.map((l) => `<xhtml:link rel="alternate" hreflang="${l}" href="${abs(l, p)}"/>`).join('')}<xhtml:link rel="alternate" hreflang="x-default" href="${abs(CONFIG.publicLangs[0], p)}"/></url>`))
     .join('\n')}\n</urlset>\n`);
+  write('llms.txt', llmsTxt({ cats: CAT_ORDER, products: PRODUCTS, prodKind, catName: (c, l) => CATS[c].name[IDX[l]], prodPath: (x) => `/product/${x.slug}/` }));
   write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${CONFIG.domain}/sitemap.xml\n`);
   return pages;
 }
