@@ -77,6 +77,35 @@
     });
     function toggle() { var more = strip.scrollWidth > strip.clientWidth + 4; w.querySelectorAll('.sw-btn').forEach(function (x) { x.style.display = more ? '' : 'none'; }); }
     toggle(); window.addEventListener('resize', toggle);
+
+    if (!w.hasAttribute('data-auto')) return;
+    var items = Array.prototype.slice.call(strip.children), cur = 0, paused = false, visible = false, lbOpen = false;
+    var dots = document.createElement('div'); dots.className = 'dots';
+    items.forEach(function (li, i) {
+      var d = document.createElement('button'); d.type = 'button';
+      d.setAttribute('aria-label', (i + 1) + ' / ' + items.length);
+      d.addEventListener('click', function () { go(i); });
+      dots.appendChild(d);
+    });
+    w.parentNode.appendChild(dots);
+    function edge(li) { var s = strip.getBoundingClientRect(), r = li.getBoundingClientRect(); return rtlS ? r.right - s.right : r.left - s.left; }
+    function mark() {
+      var best = 0, bd = 1e9;
+      items.forEach(function (li, i) { var dd = Math.abs(edge(li)); if (dd < bd) { bd = dd; best = i; } });
+      cur = best;
+      Array.prototype.forEach.call(dots.children, function (d, i) { d.setAttribute('aria-current', i === cur ? 'true' : 'false'); });
+    }
+    function go(i) { i = (i + items.length) % items.length; strip.scrollBy({ left: edge(items[i]), behavior: 'smooth' }); }
+    strip.addEventListener('scroll', function () { window.requestAnimationFrame(mark); }, { passive: true });
+    mark();
+    ['mouseenter', 'focusin', 'touchstart'].forEach(function (ev) { w.addEventListener(ev, function () { paused = true; }, { passive: true }); });
+    ['mouseleave', 'focusout'].forEach(function (ev) { w.addEventListener(ev, function () { paused = false; }); });
+    w.addEventListener('touchend', function () { setTimeout(function () { paused = false; }, 6000); }, { passive: true });
+    if ('IntersectionObserver' in window) new IntersectionObserver(function (e) { visible = e[0].isIntersecting; }).observe(w);
+    document.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('button.gal')) lbOpen = true; });
+    document.addEventListener('close', function () { lbOpen = false; }, true);
+    var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!reduce) setInterval(function () { if (!paused && visible && !lbOpen && !document.hidden) var atEnd = Math.abs(strip.scrollLeft) >= strip.scrollWidth - strip.clientWidth - 4; go(atEnd ? 0 : cur + 1); }, 4500);
   });
 
   // teklif formu → WhatsApp (varsayılan) veya e-posta; sunucuya veri gönderilmez

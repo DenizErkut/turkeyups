@@ -180,3 +180,15 @@ table.spec{border-collapse:collapse;width:100%;font-size:14px;min-width:560px}
 .lb-p{inset-inline-start:16px}.lb-n{inset-inline-end:16px}
 .lb-count{position:absolute;bottom:14px;left:0;right:0;text-align:center;color:#fff;font-size:14px}
 @media(max-width:640px){.sw-btn{display:none}.lb-nav{top:auto;bottom:16px;transform:none}.lb-count{bottom:26px}}
+
+/* katalog slayt: büyük, ortalı, noktalı */
+.center{text-align:center}.lead2.center{margin-inline:auto}
+.cat-prev .strip{gap:20px;padding:6px 2px 18px;scroll-snap-type:x mandatory}
+.cat-prev .strip li{flex:0 0 calc((100% - 60px) / 4);scroll-snap-align:start}@media(max-width:1100px){.cat-prev .strip li{flex-basis:calc((100% - 40px) / 3)}}
+@media(max-width:900px){.cat-prev .strip li{flex-basis:calc((100% - 20px) / 2)}}
+@media(max-width:560px){.cat-prev .strip li{flex-basis:78%;scroll-snap-align:center}}
+.cat-prev .gal{box-shadow:0 6px 22px rgba(10,26,44,.12)}
+.dots{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:6px}
+.dots button{width:10px;height:10px;border-radius:50%;border:0;padding:0;background:#c3ccd6;cursor:pointer}
+.dots button[aria-current=true]{background:var(--red);transform:scale(1.25)}
+.chip.dl{background:#fff;color:var(--ink);border:1px solid var(--ink);padding:4px 12px;margin-inline-start:6px}.chip.dl:hover{background:var(--red);border-color:var(--red);color:#fff}

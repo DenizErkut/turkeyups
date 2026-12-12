@@ -314,15 +314,15 @@ function servicesPage(lang) {
 }
 
 const CATALOG_PAGES = JSON.parse(fs.readFileSync(new URL('./catalog-pages.json', import.meta.url), 'utf8'));
-function galleryStrip(lang, entries) {
+function galleryStrip(lang, entries, auto = false) {
   const items = entries.map((c, i) => {
     const alt = `${CONFIG.brand} — ${u('cat.prev.page', lang)} ${i + 1}/${entries.length}: ${c.title}`;
     return `<li><button type="button" class="gal" data-zoom="/assets/catalog/${c.id}-l.webp" data-alt="${esc(alt)}"><img src="/assets/catalog/${c.id}-t.webp" width="${c.w}" height="${c.h}" alt="${esc(alt)}" loading="lazy" decoding="async"><span>${esc(c.title)}</span></button></li>`;
   }).join('');
-  return `<div class="strip-wrap" data-prev="${esc(u('cat.prev.prev', lang))}" data-next="${esc(u('cat.prev.next', lang))}" data-close="${esc(u('prod.zoomclose', lang))}"><ul class="strip">${items}</ul></div>`;
+  return `<div class="strip-wrap"${auto ? ' data-auto="1"' : ''} data-prev="${esc(u('cat.prev.prev', lang))}" data-next="${esc(u('cat.prev.next', lang))}" data-close="${esc(u('prod.zoomclose', lang))}"><ul class="strip">${items}</ul></div>`;
 }
 function catalogPreview(lang) {
-  return `<section class="section tint cat-prev"><div class="wrap"><h2 class="h2s">${esc(u('cat.prev.h', lang))}</h2><p class="lead2 narrow">${esc(u('cat.prev.p', lang))}</p>${galleryStrip(lang, CATALOG_PAGES)}</div></section>`;
+  return `<section class="section tint cat-prev"><div class="wrap"><h2 class="h2s center">${esc(u('cat.prev.h', lang))}</h2><p class="lead2 center">${esc(u('cat.prev.p', lang))}</p>${galleryStrip(lang, CATALOG_PAGES, true)}</div></section>`;
 }
 function productSheetPreview(lang, p) {
   const e = CATALOG_PAGES.filter((c) => c.slugs.includes(p.slug));
@@ -330,10 +330,10 @@ function productSheetPreview(lang, p) {
 }
 
 function catalogPage(lang) {
-  const rows = PRODUCTS.map((p) => `<tr><th scope="row"><a href="${prodUrl(lang, p.slug)}">${esc(p.name)}</a></th><td>${esc(prodKind(p, lang))}</td><td dir="ltr">${esc(p.range || '—')}</td><td><a class="chip" href="${sheetHref(p, lang)}" target="_blank" rel="noopener" aria-label="${esc(u('cta.datasheet', lang))} — ${esc(p.name)}">PDF</a></td></tr>`).join('');
+  const rows = PRODUCTS.map((p) => `<tr><th scope="row"><a href="${prodUrl(lang, p.slug)}">${esc(p.name)}</a></th><td>${esc(prodKind(p, lang))}</td><td dir="ltr">${esc(p.range || '—')}</td><td><a class="chip" href="${sheetHref(p, lang)}" target="_blank" rel="noopener" aria-label="${esc(u('cta.datasheet', lang))} — ${esc(p.name)}">PDF</a> <a class="chip dl" href="${sheetHref(p, lang)}" download aria-label="${esc(u('cat.dl', lang))} — ${esc(p.name)}">↓ ${esc(u('cat.dl', lang))}</a></td></tr>`).join('');
   const body = `${pageHead(esc(u('catalog.h1', lang)), esc(u('catalog.lead', lang)), lang, [crumbHome(lang), [null, u('catalog.h1', lang)]])}
-<section class="section"><div class="wrap"><p class="lead2 narrow">${esc(u('catalog.p', lang))}</p><div class="tablewrap" tabindex="0" role="region" aria-label="${esc(u('catalog.h1', lang))}"><table class="spec list"><thead><tr><th scope="col">${esc(u('catalog.col.series', lang))}</th><th scope="col">${esc(u('catalog.col.type', lang))}</th><th scope="col">${esc(u('catalog.col.power', lang))}</th><th scope="col">${esc(u('catalog.col.action', lang))}</th></tr></thead><tbody>${rows}</tbody></table></div></div></section>
-${catalogPreview(lang)}`;
+${catalogPreview(lang)}
+<section class="section"><div class="wrap"><h2 class="h2s">${esc(u('catalog.list.h', lang))}</h2><p class="lead2 narrow">${esc(u('catalog.p', lang))}</p><div class="tablewrap" tabindex="0" role="region" aria-label="${esc(u('catalog.h1', lang))}"><table class="spec list"><thead><tr><th scope="col">${esc(u('catalog.col.series', lang))}</th><th scope="col">${esc(u('catalog.col.type', lang))}</th><th scope="col">${esc(u('catalog.col.power', lang))}</th><th scope="col">${esc(u('catalog.col.action', lang))}</th></tr></thead><tbody>${rows}</tbody></table></div></div></section>`;
   return { title: PAGE_SEO.catalog.t[IDX[lang]], desc: PAGE_SEO.catalog.d[IDX[lang]], body };
 }
 
