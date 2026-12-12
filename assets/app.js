@@ -14,6 +14,11 @@
   }
 
   // ürün fotoğrafı büyütme (yerel <dialog>)
+  // dil düğmesi: seçimi hatırla (otomatik dil yönlendirmesi bunu geçersiz kılmaz)
+  document.querySelectorAll('.langs a[hreflang]').forEach(function (a) {
+    a.addEventListener('click', function () { try { localStorage.setItem('lang', a.getAttribute('hreflang')); } catch (e) {} });
+  });
+
   // görsel büyütme (tek ürün görseli ve katalog galerisi)
   var zoomBtns = Array.prototype.slice.call(document.querySelectorAll('button.zoom, button.gal'));
   if (zoomBtns.length && typeof HTMLDialogElement === 'function') {

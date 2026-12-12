@@ -375,7 +375,7 @@ function layout(lang, p, page) {
 <html lang="${lang}" dir="${meta.dir}">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}">${robots}
-<link rel="canonical" href="${canonical}">${alts}
+<link rel="canonical" href="${canonical}">${alts}${lang === DEFAULT_LANG ? LANG_REDIRECT : ''}
 <meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${canonical}"><meta property="og:locale" content="${meta.locale}"><meta property="og:site_name" content="${esc(CONFIG.brand)}"><meta property="og:image" content="${ogImg}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="${esc(title)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${ogImg}">
 <meta name="theme-color" content="#0a1a2c"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -390,6 +390,9 @@ function write(rel, content) {
   fs.mkdirSync(path.dirname(f), { recursive: true });
   fs.writeFileSync(f, content);
 }
+
+// Tarayıcı/cihaz dili Fransızcaysa (ve kullanıcı dili elle seçmediyse) Arapça sayfa yerine Fransızca karşılığı açılır.
+const LANG_REDIRECT = `<script>(function(){try{var s=localStorage.getItem('lang');var l=s||((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase();if(l.indexOf('fr')===0){var a=document.querySelector('link[rel=alternate][hreflang=fr]');if(a)location.replace(new URL(a.href).pathname+location.search+location.hash)}}catch(e){}})();</script>`;
 
 function emit(lang, p, fn) {
   LAST_CRUMBS = null;
