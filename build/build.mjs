@@ -143,7 +143,7 @@ function footer(lang) {
   const social = CONFIG.social.map((s) => `<a href="${s.url}" target="_blank" rel="noopener me">${esc(s.name)} <span dir="ltr">${esc(s.handle)}</span></a>`).join('');
   return `<footer class="foot"><div class="wrap">
 <div class="foot-grid">
-<div class="foot-brand"><a class="brand light" href="${url(lang, '/')}">${logoSvg()}<span class="bn">${esc(CONFIG.brand)}<small>${esc(CONFIG.brandSub)}</small></span></a><p>${esc(u('footer.about', lang))}</p></div>
+<div class="foot-brand"><a class="brand light" href="${url(lang, '/')}">${logoSvg()}<span class="bn">${esc(CONFIG.brand)}<small>${esc(CONFIG.brandSub)}</small></span></a><p>${esc(u('footer.about', lang))}</p><p class="foot-ogs">${esc(u('brand.ogs', lang))}</p></div>
 <div><h3>${esc(u('footer.cats', lang))}</h3><ul>${cats}</ul></div>
 <div><h3>${esc(u('footer.menu', lang))}</h3><ul>${nav}</ul></div>
 <div><h3>${esc(u('nav.contact', lang))}</h3><ul class="plain">
@@ -152,7 +152,7 @@ function footer(lang) {
 <li><a href="mailto:${CONFIG.emailInfo}" dir="ltr">${esc(CONFIG.emailInfo)}</a></li>
 <li><a href="mailto:${CONFIG.emailExport}" dir="ltr">${esc(CONFIG.emailExport)}</a></li></ul></div>
 </div>
-<div class="foot-bottom"><span>© ${new Date().getFullYear()} ${esc(CONFIG.legalName)} · ${esc(u('footer.rights', lang))}</span><span class="soc">${social}</span><a href="#top">${esc(u('footer.top', lang))} ↑</a></div>
+<div class="foot-bottom"><span>© ${new Date().getFullYear()} <bdi dir="ltr">${esc(CONFIG.legalName)}</bdi> · ${esc(u('footer.rights', lang))}</span><span class="soc">${social}</span><a href="#top">${esc(u('footer.top', lang))} ↑</a></div>
 </div></footer>
 <a class="fab" href="${wa(lang)}" target="_blank" rel="noopener" aria-label="${esc(u('cta.price', lang))} — WhatsApp"><span class="fab-t">${esc(u('cta.price', lang))}</span><span class="fab-i">${icon('wa')}</span></a>`;
 }
@@ -190,7 +190,7 @@ function contactBlock(lang) {
 ${item('contact.mobile', `<a href="${telHref(CONFIG.mobile)}" dir="ltr">${esc(CONFIG.mobile)}</a> · <a href="${wa(lang)}" target="_blank" rel="noopener">${esc(u('cta.whatsapp', lang))}</a>`)}
 ${item('contact.fax', `<span dir="ltr">${esc(CONFIG.fax)}</span>`)}
 ${item('contact.email', `<a href="mailto:${CONFIG.emailInfo}" dir="ltr">${esc(CONFIG.emailInfo)}</a><br><a href="mailto:${CONFIG.emailExport}" dir="ltr">${esc(CONFIG.emailExport)}</a>`)}
-${item('contact.address', `<address>${esc(CONFIG.legalName)}<br>${addr}</address>`)}
+${item('contact.address', `<address><bdi dir="ltr">${esc(CONFIG.legalName)}</bdi><br>${addr}</address>`)}
 ${item('contact.hours', esc(u('contact.hours.v', lang)))}
 ${item('contact.social', social)}`;
 }
@@ -235,14 +235,15 @@ function homePage(lang) {
 function aboutPage(lang) {
   const certs = CERTS.map((c) => `<li>${esc(c)}</li>`).join('');
   const body = `${pageHead(esc(u('about.h1', lang)), esc(u('about.lead', lang)), lang, [crumbHome(lang), [null, u('about.h1', lang)]])}
-<section class="section"><div class="wrap prose-grid"><div class="prose"><p class="lead2">${esc(u('about.p1', lang))}</p><p>${esc(u('about.p2', lang))}</p><p>${esc(u('about.p3', lang))}</p>
+<section class="section"><div class="wrap prose-grid"><div class="prose"><p class="ogsnote">${esc(u('brand.ogs', lang))}</p><p class="lead2">${esc(u('about.p1', lang))}</p><p>${esc(u('about.p2', lang))}</p><p>${esc(u('about.p4', lang))}</p><p>${esc(u('about.p3', lang))}</p>
 <h2>${esc(u('about.exp.h', lang))}</h2><p>${esc(u('about.exp.p', lang))}</p>
-<h2>${esc(u('about.vision.h', lang))}</h2><p>${esc(u('about.vision', lang))}</p>
+
 <h2>${esc(u('about.quality.h', lang))}</h2><p>${esc(u('about.quality', lang))}</p>
 <h2>${esc(u('about.ops.h', lang))}</h2><p>${esc(u('about.ops', lang))}</p></div>
-<aside class="side"><div class="sidecard"><h3>${esc(CONFIG.legalName)}</h3><p>${CONFIG.addressLines[lang].map(esc).join('<br>')}</p><p><a href="${telHref(CONFIG.phone)}" dir="ltr">${esc(CONFIG.phone)}</a></p></div>
+<aside class="side"><div class="sidecard"><h3><bdi dir="ltr">${esc(CONFIG.legalName)}</bdi></h3><p>${CONFIG.addressLines[lang].map(esc).join('<br>')}</p><p><a href="${telHref(CONFIG.phone)}" dir="ltr">${esc(CONFIG.phone)}</a></p></div>
 <div class="sidecard"><h3>${esc(u('about.cert.h', lang))}</h3><ul class="certs">${certs}</ul></div>
-<div class="sidecard dark"><div class="statline"><b>${CONFIG.yearsExperience}+</b><span>${esc(u('sec.stats.years', lang))}</span></div><div class="statline"><b>${CONFIG.countries}+</b><span>${esc(u('sec.stats.countries', lang))}</span></div>${btn(url(lang, '/contact/'), u('cta.quote', lang), lang)}</div></aside></div></section>`;
+<div class="sidecard dark"><div class="statline"><b>${CONFIG.yearsExperience}+</b><span>${esc(u('sec.stats.years', lang))}</span></div><div class="statline"><b>${CONFIG.countries}+</b><span>${esc(u('sec.stats.countries', lang))}</span></div>${btn(url(lang, '/contact/'), u('cta.quote', lang), lang)}</div></aside></div></section>
+<section class="section tint mv-s"><div class="wrap"><div class="mv"><div class="mvcard"><span class="n">01</span><h2>${esc(u('about.mission.h', lang))}</h2><p>${esc(u('about.mission', lang))}</p></div><div class="mvcard"><span class="n">02</span><h2>${esc(u('about.vision.h', lang))}</h2><p>${esc(u('about.vision', lang))}</p></div></div></div></section>`;
   return { title: `${u('about.h1', lang)} | ${CONFIG.brand}`, desc: u('about.p1', lang).slice(0, 155), body };
 }
 
