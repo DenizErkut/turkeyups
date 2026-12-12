@@ -165,3 +165,18 @@ table.spec{border-collapse:collapse;width:100%;font-size:14px;min-width:560px}
 }
 @media (max-width:640px){.form-row{grid-template-columns:1fr}.foot-grid{grid-template-columns:1fr}.hero{padding-bottom:48px}.hero-cap{flex-direction:column;gap:4px}.fab-t{display:none}.fab-i{border-radius:99px;width:56px;height:56px}.scrollhint{display:block}.section-head{margin-bottom:26px}.stats-grid{padding-block:30px}.hero h1{letter-spacing:-1.5px}.proof{gap:14px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* katalog önizleme şeridi */
+.cat-prev .h2s{margin:0 0 8px}.strip-wrap{position:relative;margin-top:24px}
+.strip{list-style:none;margin:0;padding:4px 2px 14px;display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin}
+.strip li{flex:0 0 clamp(180px,22vw,260px);scroll-snap-align:start}
+.gal{display:block;width:100%;padding:0;background:#fff;border:1px solid var(--line);border-radius:var(--r);cursor:zoom-in;text-align:start;font:inherit;overflow:hidden}
+.gal:hover,.gal:focus-visible{border-color:var(--red)}
+.gal img{display:block;width:100%;height:auto;aspect-ratio:360/509;object-fit:contain;background:#fff}
+.gal span{display:block;padding:10px 12px;font-size:12.5px;font-weight:700;color:var(--ink);border-top:1px solid var(--line);line-height:1.35;direction:ltr;text-align:start;unicode-bidi:plaintext}
+.sw-btn{position:absolute;top:38%;width:42px;height:42px;border-radius:50%;border:0;background:var(--navy,#0a1a2c);color:#fff;font-size:24px;line-height:1;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.25);z-index:2}
+.sw-btn:hover{background:var(--red)}.sw-p{inset-inline-start:-10px}.sw-n{inset-inline-end:-10px}
+.lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;border:0;background:#fff;color:var(--ink);font-size:28px;line-height:1;cursor:pointer}
+.lb-p{inset-inline-start:16px}.lb-n{inset-inline-end:16px}
+.lb-count{position:absolute;bottom:14px;left:0;right:0;text-align:center;color:#fff;font-size:14px}
+@media(max-width:640px){.sw-btn{display:none}.lb-nav{top:auto;bottom:16px;transform:none}.lb-count{bottom:26px}}

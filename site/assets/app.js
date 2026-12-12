@@ -14,24 +14,68 @@
   }
 
   // ürün fotoğrafı büyütme (yerel <dialog>)
-  var zoomBtn = document.querySelector('button.zoom');
-  if (zoomBtn && typeof HTMLDialogElement === 'function') {
+  // görsel büyütme (tek ürün görseli ve katalog galerisi)
+  var zoomBtns = Array.prototype.slice.call(document.querySelectorAll('button.zoom, button.gal'));
+  if (zoomBtns.length && typeof HTMLDialogElement === 'function') {
     var dlg = document.createElement('dialog');
     dlg.className = 'lightbox';
-    dlg.innerHTML = '<button type="button" class="lb-x"></button><img alt="">';
+    dlg.innerHTML = '<button type="button" class="lb-x"></button><img alt=""><button type="button" class="lb-nav lb-p"></button><button type="button" class="lb-nav lb-n"></button><div class="lb-count" dir="ltr"></div>';
     document.body.appendChild(dlg);
-    var lbImg = dlg.querySelector('img'), lbX = dlg.querySelector('.lb-x');
-    zoomBtn.addEventListener('click', function () {
-      lbImg.src = zoomBtn.getAttribute('data-zoom');
-      lbImg.alt = zoomBtn.getAttribute('data-alt') || '';
-      lbX.setAttribute('aria-label', zoomBtn.getAttribute('data-close') || 'Close');
-      lbX.textContent = '\u00d7';
-      dlg.showModal();
+    var lbImg = dlg.querySelector('img'), lbX = dlg.querySelector('.lb-x'), lbP = dlg.querySelector('.lb-p'), lbN = dlg.querySelector('.lb-n'), lbC = dlg.querySelector('.lb-count');
+    var rtl = getComputedStyle(document.documentElement).direction === 'rtl';
+    var group = [], idx = 0, opener = null;
+    function show(i) {
+      idx = (i + group.length) % group.length;
+      var b = group[idx];
+      lbImg.src = b.getAttribute('data-zoom');
+      lbImg.alt = b.getAttribute('data-alt') || '';
+      lbC.textContent = group.length > 1 ? (idx + 1) + ' / ' + group.length : '';
+    }
+    zoomBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        opener = btn;
+        var gal = btn.classList.contains('gal');
+        group = gal ? zoomBtns.filter(function (x) { return x.classList.contains('gal'); }) : [btn];
+        var wrap = btn.closest('.strip-wrap');
+        var many = group.length > 1;
+        lbP.style.display = lbN.style.display = many ? '' : 'none';
+        lbP.textContent = rtl ? '\u203a' : '\u2039';
+        lbN.textContent = rtl ? '\u2039' : '\u203a';
+        lbP.setAttribute('aria-label', wrap ? wrap.getAttribute('data-prev') : '');
+        lbN.setAttribute('aria-label', wrap ? wrap.getAttribute('data-next') : '');
+        lbX.setAttribute('aria-label', btn.getAttribute('data-close') || (wrap && wrap.getAttribute('data-close')) || 'Close');
+        lbX.textContent = '\u00d7';
+        show(group.indexOf(btn));
+        dlg.showModal();
+      });
+    });
+    lbP.addEventListener('click', function (e) { e.stopPropagation(); show(idx - 1); });
+    lbN.addEventListener('click', function (e) { e.stopPropagation(); show(idx + 1); });
+    dlg.addEventListener('keydown', function (e) {
+      if (group.length < 2) return;
+      if (e.key === 'ArrowLeft') { e.preventDefault(); show(idx + (rtl ? 1 : -1)); }
+      if (e.key === 'ArrowRight') { e.preventDefault(); show(idx + (rtl ? -1 : 1)); }
     });
     dlg.addEventListener('click', function () { dlg.close(); });
     lbX.addEventListener('click', function () { dlg.close(); });
-    dlg.addEventListener('close', function () { zoomBtn.focus(); });
+    dlg.addEventListener('close', function () { if (opener) opener.focus(); });
   }
+
+  // katalog şeridi okları
+  document.querySelectorAll('.strip-wrap').forEach(function (w) {
+    var strip = w.querySelector('.strip'), rtlS = getComputedStyle(strip).direction === 'rtl';
+    ['p', 'n'].forEach(function (k) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'sw-btn sw-' + k;
+      b.setAttribute('aria-label', w.getAttribute(k === 'p' ? 'data-prev' : 'data-next') || '');
+      b.textContent = (k === 'p') === rtlS ? '\u203a' : '\u2039';
+      b.addEventListener('click', function () {
+        var step = strip.clientWidth * 0.8 * (k === 'n' ? 1 : -1) * (rtlS ? -1 : 1);
+        strip.scrollBy({ left: step, behavior: 'smooth' });
+      });
+      w.appendChild(b);
+    });
+  });
 
   // teklif formu → WhatsApp (varsayılan) veya e-posta; sunucuya veri gönderilmez
   document.querySelectorAll('form.quote').forEach(function (form) {

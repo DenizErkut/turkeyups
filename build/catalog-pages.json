@@ -1,0 +1,128 @@
+[
+ {
+  "n": 4,
+  "title": "LAMBDA — Single phase 500-1000VA boiler UPS",
+  "w": 360,
+  "h": 509
+ },
+ {
+  "n": 5,
+  "title": "LOTA — Single phase 1000/1500W rolling shutter UPS",
+  "w": 360,
+  "h": 509
+ },
+ {
+  "n": 6,
+  "title": "KAPPA — Line-interactive UPS up to 2000VA",
+  "w": 360,
+  "h": 509
+ },
+ {
+  "n": 7,
+  "title": "ALFA100 — 1/1 phase 1-10kVA online UPS",
+  "w": 360,
+  "h": 509
+ },
+ {
+  "n": 8,
+  "title": "ALFA200 — 3/1 phase 10-20kVA online UPS",
+  "w": 360,
+  "h": 510
+ },
+ {
+  "n": 9,
+  "title": "BETA100 — 1/1 phase 5-15kVA transformer-based online UPS",
+  "w": 360,
+  "h": 509
+ },
+ {
+  "n": 10,
+  "title": "BETA200 — 3/1 phase 6-40kVA transformer-based online UPS",
+  "w": 360,
+  "h": 509
+ },
+ {
+  "n": 11,
+  "title": "ALFA3000 — 3/3 phase 10-160kVA IGBT online UPS",
+  "w": 360,
+  "h": 509
+ },
+ {
+  "n": 12,
+  "title": "ALFA3000 — 3/3 phase 200-650kVA IGBT online UPS",
+  "w": 360,
+  "h": 509
+ },
+ {
+  "n": 13,
+  "title": "GAMA3000 — 3/3 phase 10-80kVA transformer-based online UPS",
+  "w": 360,
+  "h": 509
+ },
+ {
+  "n": 14,
+  "title": "GAMA3000 — 3/3 phase 100-300kVA transformer-based online UPS",
+  "w": 360,
+  "h": 509
+ },
+ {
+  "n": 15,
+  "title": "STIGMA3000 — 3/3 phase 30-900kVA modular online UPS",
+  "w": 360,
+  "h": 510
+ },
+ {
+  "n": 16,
+  "title": "ETA100 — Single phase servo voltage stabilizer",
+  "w": 360,
+  "h": 509
+ },
+ {
+  "n": 17,
+  "title": "ETA30000 — Three phase servo voltage stabilizer",
+  "w": 360,
+  "h": 509
+ },
+ {
+  "n": 18,
+  "title": "OMEGA1000 — Single phase static voltage stabilizer",
+  "w": 360,
+  "h": 509
+ },
+ {
+  "n": 19,
+  "title": "OMEGA30000 — Three phase static voltage stabilizer",
+  "w": 360,
+  "h": 509
+ },
+ {
+  "n": 20,
+  "title": "SIGMA — Single and three phase inverters",
+  "w": 360,
+  "h": 509
+ },
+ {
+  "n": 21,
+  "title": "HETA — Battery charging rectifiers",
+  "w": 360,
+  "h": 509
+ },
+ {
+  "n": 22,
+  "title": "ZETA — 3 phase 10-1000kVA frequency converters",
+  "w": 360,
+  "h": 510
+ },
+ {
+  "n": 24,
+  "title": "Transformers & batteries",
+  "w": 360,
+  "h": 509
+ },
+ {
+  "n": 25,
+  "title": "Spare parts & accessories",
+  "w": 360,
+  "h": 509
+ }
+]
