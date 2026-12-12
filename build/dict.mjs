@@ -93,7 +93,7 @@ export const UI = {
   'why.8': ['قطع غيار سريعة', 'Pièces de rechange rapides', 'Hızlı yedek parça'],
   'why.8d': ['مخزون قطع الغيار متوفر في المستودع.', 'Stock de pièces détachées disponible en entrepôt.', 'Yedek parça stoğu depoda hazır.'],
   'why.9': ['جودة معتمدة', 'Qualité certifiée', 'Sertifikalı kalite'],
-  'why.9d': ['ISO 9001، ISO 14001، CE، SASO، GOST-R، PVOC، SONCAP.', 'ISO 9001, ISO 14001, CE, SASO, GOST-R, PVOC, SONCAP.', 'ISO 9001, ISO 14001, CE, SASO, GOST-R, PVOC, SONCAP.'],
+  'why.9d': ['CE، SASO، GOST-R، PVOC، SONCAP.', 'CE, SASO, GOST-R, PVOC, SONCAP.', 'CE, SASO, GOST-R, PVOC, SONCAP.'],
   'sec.refs.eyebrow': ['شركاء موثوقون', 'PARTENAIRES DE CONFIANCE', 'GÜVENİLİR İŞ ORTAKLARI'],
   'sec.refs.h': ['أنظمة طاقة<br><em>تعمل بثقة.</em>', 'Des systèmes d\'énergie<br><em>sur lesquels compter.</em>', 'Güvenle çalışan<br><em>güç sistemleri.</em>'],
   'sec.refs.p': ['في كل مكان تكون فيه الطاقة حرجة، نحن حاضرون مع شركائنا.', 'Partout où l\'énergie est critique, nous sommes aux côtés de nos partenaires.', 'Enerjinin kritik olduğu her yerde iş ortaklarımızla birlikteyiz.'],
@@ -296,7 +296,7 @@ export const SERVICES = [
   { id: 'training', free: true, t: ['تدريب', 'Formation', 'Eğitim'], d: ['تدريب نظري وعملي مجاني لموظفي شركتكم للتعرف على أجهزة UPS والاستجابة الأولية عند حدوث الأعطال.', 'Formation théorique et pratique gratuite de votre personnel sur les UPS et sur les premiers gestes en cas de panne.', 'Personelinize UPS hakkında bilgi vermek ve olası arızada ilk müdahaleyi yapabilmeleri için tamamen ücretsiz teorik ve uygulamalı eğitim.'] },
 ];
 
-export const CERTS = ['ISO 9001', 'ISO 14001', 'CE', 'SASO', 'GOST-R', 'PVOC', 'SONCAP'];
+export const CERTS = ['CE', 'SASO', 'GOST-R', 'PVOC', 'SONCAP'];
 export const REFS = ['SIEMENS', 'ABB', 'Riyadh Metro', 'ARAMCO', 'PAR Hospital', 'Jazan', 'Turki', 'Yamama', 'Sadaf'];
 
 export function tr(dict, key, lang) {

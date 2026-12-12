@@ -46,12 +46,17 @@ Not: ürün adı sorguları (ALFA, STIGMA…) marka bilinirliği olmadan düşü
 8. **Ölçüm**: Search Console (sorgu/ülke), WhatsApp tıklama olayı (ileride), "AI'dan gelen" yönlendirmeler (referrer: chatgpt.com, perplexity.ai, copilot.microsoft.com). Her ay 10 sorguluk "AI görünürlük" elle testi (Arapça+Fransızca soru → marka anılıyor mu).
 9. **Sertifika / referans** yayınlandıkça Organization şemasına `hasCredential` ve sayfaya ekleyin (süresi dolmuş belge yayınlamayın).
 
-## 4. Karar / onay gerektirenler
+## 4. Alınan kararlar ve açık kalanlar
 
-- ISO 9001/14001 belgeleri katalogda **Ağustos 2024'te sona ermiş** görünüyor; güncel belge yoksa site metinlerindeki ISO ifadeleri kaldırılmalı (SSS'ler sertifika iddiası içermez).
-- "Jeneratör" ifadesi Hakkımızda'da var, sitede jeneratör ürünü yok (katalogda PENTA3000 dizel jeneratör sayfası var, eklenmedi).
-- Misyon/vizyon metinleri taslaktır, onay gerekir. "25 yıl" ifadesi OGS'in "30 yıl" anlatımıyla tutarlı hâle getirilmeli.
-- Referans/müşteri yorumları ogspower.com'dan kopyalandı; doğrulanmadı. Gizlilik metni hukuki inceleme ister.
-- E-postalar ogspower.com adresleri; turkeyups.com adresi açılırsa güncellenmeli.
-- Instagram/X bağlantıları tahminidir; doğrulayın.
-- Ürün fotoğrafları düşük çözünürlüklü (300–900 px); yüksek çözünürlüklü fotoğraf `og:image` ve Product şemasının kalitesini artırır.
+**Karara bağlandı:**
+- ISO 9001/14001 ifadeleri siteden kaldırıldı (sertifika şeridi, "Kalite" kartı, STIGMA/ETA şartnamesi). Güncel belge gelince geri eklenir.
+- Deneyim süresi her yerde **30 yıl** (OGS anlatımıyla tutarlı).
+- "Jeneratör" ifadesi Hakkımızda'da kalıyor; jeneratör ürünü eklenmedi.
+- Referanslar/yorumlar ve gizlilik metni onaylandı (kalıyor).
+- Sosyal medya hesapları şimdilik gösterilmiyor (altbilgi, iletişim, `sameAs`). Doğrulanınca `build/config.mjs` içindeki `social` dizisine eklenir.
+- Ürün fotoğrafları Real-ESRGAN ile 2× yükseltildi (bkz. README).
+
+**Açık:**
+- Misyon/vizyon metinleri taslak sayılıyor, ayrıca onay bekliyor (genel "olur" verildi, metin değişikliği istenirse bildirilecek).
+- E-postalar ogspower.com adresleri; turkeyups.com adresi açılınca güncellenmeli.
+- Fotoğrafların kaynağı küçük (300–500 px); yükseltme yapay zekâ ile detay tahmin eder, gerçek çözünürlük yerine geçmez. Fabrikadan yüksek çözünürlüklü fotoğraf en iyi çözümdür.

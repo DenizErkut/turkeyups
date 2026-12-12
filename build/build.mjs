@@ -202,7 +202,7 @@ ${item('contact.fax', `<span dir="ltr">${esc(CONFIG.fax)}</span>`)}
 ${item('contact.email', `<a href="mailto:${CONFIG.emailInfo}" dir="ltr">${esc(CONFIG.emailInfo)}</a><br><a href="mailto:${CONFIG.emailExport}" dir="ltr">${esc(CONFIG.emailExport)}</a>`)}
 ${item('contact.address', `<address><bdi dir="ltr">${esc(CONFIG.legalName)}</bdi><br>${addr}</address>`)}
 ${item('contact.hours', esc(u('contact.hours.v', lang)))}
-${item('contact.social', social)}`;
+${social ? item('contact.social', social) : ''}`;
 }
 
 // ───────── sayfalar ─────────

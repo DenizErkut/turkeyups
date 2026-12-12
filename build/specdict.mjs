@@ -242,7 +242,7 @@ export const V = {
   eff_alfa200: ['≥ 93% (تيار متردد) · ≥ 92% (بطارية) · ECO ≥ 98%', '≥ 93 % (secteur) · ≥ 92 % (batterie) · ECO ≥ 98 %', '≥ %93 (şebeke) · ≥ %92 (akü) · ECO ≥ %98'],
   noise_a: ['≤ 50 ديسيبل (1 م)', '≤ 50 dB (1 m)', '≤ 50 dB (1 m)'],
   eff_up90: ['حتى 90%', 'Jusqu\'à 90 %', 'En fazla %90'],
-  eta_cert: ['CE · TÜV Austria Hellas (ISO 9001)', 'CE · TÜV Austria Hellas (ISO 9001)', 'CE · TÜV Austria Hellas (ISO 9001)'],
+  eta_cert: ['CE · TÜV Austria Hellas', 'CE · TÜV Austria Hellas', 'CE · TÜV Austria Hellas'],
   servo_principle: ['محرك سيرفو، وحدة تحكم دقيقة، أوتوماتيكي بالكامل', 'Servomoteur, microcontrôleur, entièrement automatique', 'Servo motor, mikrodenetleyici, tam otomatik'],
   static_principle: ['مبدّل مآخذ SCR (ثايرستور)، قطع عند تيار صفري، تنظيم كامل خلال دورة واحدة', 'Changeur de prises SCR (thyristors), commutation à courant nul, régulation complète en un cycle', 'SCR (tristör) kademe değiştirici, sıfır akımda anahtarlama, tek periyotta tam regülasyon'],
   mech_bypass: ['يدوي (Pako Switch): خط / منظّم', 'Manuel (Pako) : réseau / régulateur', 'Manuel (Pako şalter): şebeke / regülatör'],

@@ -44,3 +44,6 @@ Sunucu tarafı yok; form mesajı hazırlar, WhatsApp (`+90 537 780 01 76`) veya 
 ## SEO / GEO
 
 Strateji ve yapılacaklar: `docs/seo-geo-plan.md`. Kod tarafı `build/seo.mjs` (başlık/açıklama, SSS, JSON-LD, `llms.txt`). OG görselleri ve logo: `python3 build/og.py` (Pillow). `node build/check.mjs` SEO kurallarını denetler.
+
+### Fotoğraf kalitesi
+Kaynak fotoğraflar kataloglardan (300–500 px) alınmış, **Real-ESRGAN x4plus** ile 4× yükseltilip 2×'e indirilmiştir (en uzun kenar ≤ 1800 px). Bu yapay zekâ ile detay tahminidir; gerçek çözünürlük yerine geçmez. Fabrikadan yüksek çözünürlüklü fotoğraf gelirse `assets/img/products/<slug>.webp` üzerine yazıp `build/photos.json` boyutlarını güncelleyin.

@@ -9,9 +9,9 @@ const pick = (arr, lang) => arr[IDX[lang]];
 export const PAGE_SEO = {
   home: {
     t: ['TURKEY UPS | مصنّع UPS ومنظمات جهد وشواحن بطاريات', 'TURKEY UPS | Onduleurs UPS et stabilisateurs – Turquie', 'TURKEY UPS | UPS, voltaj regülatörü ve akü şarj üreticisi'],
-    d: ['مصنّع تركي لأنظمة UPS ومنظمات الجهد ومحوّلات التردد والعاكسات وشواحن البطاريات. خبرة 25 عامًا وتصدير إلى أكثر من 50 دولة ودعم فني 24/7.',
-      'Fabricant turc d\'onduleurs UPS, stabilisateurs de tension, convertisseurs de fréquence, onduleurs et chargeurs de batterie. 25 ans d\'expérience, export dans plus de 50 pays.',
-      'UPS, voltaj regülatörü, frekans konvertörü, inverter ve akü şarj redresörü üreten Türk üretici. 25 yıllık tecrübe, 50\'den fazla ülkeye ihracat, 7/24 teknik destek.'],
+    d: ['مصنّع تركي لأنظمة UPS ومنظمات الجهد ومحوّلات التردد والعاكسات وشواحن البطاريات. خبرة 30 عامًا وتصدير إلى أكثر من 50 دولة ودعم فني 24/7.',
+      'Fabricant turc d\'onduleurs UPS, stabilisateurs de tension, convertisseurs de fréquence, onduleurs et chargeurs de batterie. 30 ans d\'expérience, export dans plus de 50 pays.',
+      'UPS, voltaj regülatörü, frekans konvertörü, inverter ve akü şarj redresörü üreten Türk üretici. 30 yıllık tecrübe, 50\'den fazla ülkeye ihracat, 7/24 teknik destek.'],
   },
   about: {
     t: ['من نحن | TURKEY UPS — إحدى شركات OGS POWER', 'À propos | TURKEY UPS, une entreprise OGS POWER', 'Hakkımızda | TURKEY UPS, bir OGS POWER kuruluşu'],
@@ -67,9 +67,9 @@ export function fit(cands, max = 60) {
 export const FAQ = {
   home: [
     { q: ['ما هي TURKEY UPS وما علاقتها بـ OGS Power؟', 'Qu\'est-ce que TURKEY UPS et quel est son lien avec OGS Power ?', 'TURKEY UPS nedir ve OGS Power ile ilişkisi nedir?'],
-      a: ['TURKEY UPS إحدى شركات OGS POWER، وهي مصنّع تركي لإلكترونيات القدرة مقرّه إسطنبول. نقدّم أنظمة UPS ومنظمات الجهد ومحوّلات التردد والعاكسات ومقوّمات شحن البطاريات بخبرة تتجاوز 25 عامًا.',
-        'TURKEY UPS est une entreprise OGS POWER, fabricant turc d\'électronique de puissance basé à Istanbul. Nous proposons des UPS, stabilisateurs de tension, convertisseurs de fréquence, onduleurs et chargeurs de batterie, avec plus de 25 ans d\'expérience.',
-        'TURKEY UPS, İstanbul merkezli bir Türk güç elektroniği üreticisi olan OGS POWER\'ın kuruluşudur. UPS, voltaj regülatörü, frekans konvertörü, inverter ve akü şarj redresörlerini 25 yılı aşkın tecrübeyle sunuyoruz.'] },
+      a: ['TURKEY UPS إحدى شركات OGS POWER، وهي مصنّع تركي لإلكترونيات القدرة مقرّه إسطنبول. نقدّم أنظمة UPS ومنظمات الجهد ومحوّلات التردد والعاكسات ومقوّمات شحن البطاريات بخبرة تتجاوز 30 عامًا.',
+        'TURKEY UPS est une entreprise OGS POWER, fabricant turc d\'électronique de puissance basé à Istanbul. Nous proposons des UPS, stabilisateurs de tension, convertisseurs de fréquence, onduleurs et chargeurs de batterie, avec plus de 30 ans d\'expérience.',
+        'TURKEY UPS, İstanbul merkezli bir Türk güç elektroniği üreticisi olan OGS POWER\'ın kuruluşudur. UPS, voltaj regülatörü, frekans konvertörü, inverter ve akü şarj redresörlerini 30 yılı aşkın tecrübeyle sunuyoruz.'] },
     { q: ['ما المنتجات التي تصنّعها TURKEY UPS؟', 'Quels produits fabrique TURKEY UPS ?', 'TURKEY UPS hangi ürünleri üretiyor?'],
       a: ['أنظمة UPS أحادية وثلاثية الطور من 500 فولت أمبير حتى 1500 ك.ف.أ، ومنظمات جهد من 1 حتى 4000 ك.ف.أ، ومحوّلات تردد من 10 حتى 1000 ك.ف.أ، وعاكسات صناعية حتى 500 ك.ف.أ، ومقوّمات شحن بطاريات من 10 حتى 2000 أمبير، إضافة إلى الخزائن وقطع الغيار.',
         'Des UPS monophasés et triphasés de 500 VA à 1500 kVA, des stabilisateurs de tension de 1 à 4000 kVA, des convertisseurs de fréquence de 10 à 1000 kVA, des onduleurs industriels jusqu\'à 500 kVA, des chargeurs de batterie de 10 à 2000 A, ainsi que des armoires et pièces de rechange.',
@@ -162,7 +162,7 @@ export function organizationSchema() {
     address: { '@type': 'PostalAddress', streetAddress: 'Kurtköy Mah. Ankara Cad. No:289/21, Yelken Plaza', addressLocality: 'Pendik', addressRegion: 'İstanbul', addressCountry: 'TR' },
     contactPoint: [{ '@type': 'ContactPoint', contactType: 'sales', telephone: CONFIG.mobile, email: CONFIG.emailExport, url: `https://wa.me/${CONFIG.whatsapp}` }],
     knowsAbout: ['Uninterruptible power supply (UPS)', 'Voltage stabilizer', 'Frequency converter', 'Power inverter', 'Battery charger rectifier', 'Modular UPS', 'Solar inverter'],
-    sameAs: CONFIG.social.map((s) => s.url),
+    ...(CONFIG.social.length ? { sameAs: CONFIG.social.map((s) => s.url) } : {}),
   };
 }
 

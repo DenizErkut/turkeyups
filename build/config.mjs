@@ -5,7 +5,7 @@ export const CONFIG = {
   brand: 'TURKEY UPS',
   brandSub: 'by OGS Power',
   legalName: 'OGS POWER LTD. ŞTİ.',
-  yearsExperience: 25, // katalog / Hakkımızda: 25 yıl (anasayfa alt bloğu 30 yıl diyor, tutarsız)
+  yearsExperience: 30, // OGS anlatımıyla tutarlı (30 yıl)
   countries: 50, // "50+ ülke"
   phone: '+90 216 706 32 25',
   fax: '+90 216 706 32 26',
@@ -18,10 +18,7 @@ export const CONFIG = {
     fr: ['Yelken Plaza, Kurtköy Mah., Ankara Cad. No:289/21', 'Bloc B, 2e étage, Pendik, Istanbul, Turquie'],
     tr: ['Yelken Plaza, Kurtköy Mah., Ankara Cad. No:289/21', 'B Blok Kat:2, Pendik, İstanbul, Türkiye'],
   },
-  social: [
-    { name: 'Instagram', url: 'https://www.instagram.com/ogspower', handle: '@ogspower' },
-    { name: 'X', url: 'https://x.com/OgsPower', handle: '@OgsPower' },
-  ],
+  social: [], // şimdilik gösterilmiyor (hesaplar doğrulanınca doldurulur)
   publicLangs: ['ar', 'fr'], // herkese açık diller (ilk = varsayılan)
   hiddenLangs: ['tr'], // yalnızca /tr/ adresinden, indekslenmez
   geo: { lat: 40.8963, lon: 29.2297 }, // Pendik/Kurtköy yaklaşık
