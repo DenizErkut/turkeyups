@@ -1,128 +1,264 @@
 [
  {
-  "n": 4,
+  "id": "p04",
   "title": "LAMBDA — Single phase 500-1000VA boiler UPS",
   "w": 360,
-  "h": 509
+  "h": 509,
+  "slugs": [
+   "lambda"
+  ]
  },
  {
-  "n": 5,
+  "id": "p05",
   "title": "LOTA — Single phase 1000/1500W rolling shutter UPS",
   "w": 360,
-  "h": 509
+  "h": 509,
+  "slugs": [
+   "lota"
+  ]
  },
  {
-  "n": 6,
+  "id": "p06",
   "title": "KAPPA — Line-interactive UPS up to 2000VA",
   "w": 360,
-  "h": 509
+  "h": 509,
+  "slugs": [
+   "kappa"
+  ]
  },
  {
-  "n": 7,
+  "id": "p07",
   "title": "ALFA100 — 1/1 phase 1-10kVA online UPS",
   "w": 360,
-  "h": 509
+  "h": 509,
+  "slugs": [
+   "alfa-100"
+  ]
  },
  {
-  "n": 8,
+  "id": "ds-alfa-100-rack-1",
+  "title": "ALFA100-R — 1/1 phase 1-10kVA rack/tower online UPS (1/2)",
+  "w": 360,
+  "h": 509,
+  "slugs": [
+   "alfa-100-rack"
+  ]
+ },
+ {
+  "id": "ds-alfa-100-rack-2",
+  "title": "ALFA100-R — 1/1 phase 1-10kVA rack/tower online UPS (2/2)",
+  "w": 360,
+  "h": 509,
+  "slugs": [
+   "alfa-100-rack"
+  ]
+ },
+ {
+  "id": "p08",
   "title": "ALFA200 — 3/1 phase 10-20kVA online UPS",
   "w": 360,
-  "h": 510
+  "h": 510,
+  "slugs": [
+   "alfa-200"
+  ]
  },
  {
-  "n": 9,
+  "id": "p09",
   "title": "BETA100 — 1/1 phase 5-15kVA transformer-based online UPS",
   "w": 360,
-  "h": 509
+  "h": 509,
+  "slugs": [
+   "beta-100"
+  ]
  },
  {
-  "n": 10,
+  "id": "p10",
   "title": "BETA200 — 3/1 phase 6-40kVA transformer-based online UPS",
   "w": 360,
-  "h": 509
+  "h": 509,
+  "slugs": [
+   "beta-200"
+  ]
  },
  {
-  "n": 11,
+  "id": "p11",
   "title": "ALFA3000 — 3/3 phase 10-160kVA IGBT online UPS",
   "w": 360,
-  "h": 509
+  "h": 509,
+  "slugs": [
+   "alfa-3000-10-160"
+  ]
  },
  {
-  "n": 12,
+  "id": "p12",
   "title": "ALFA3000 — 3/3 phase 200-650kVA IGBT online UPS",
   "w": 360,
-  "h": 509
+  "h": 509,
+  "slugs": [
+   "alfa-3000-200-650"
+  ]
  },
  {
-  "n": 13,
+  "id": "p13",
   "title": "GAMA3000 — 3/3 phase 10-80kVA transformer-based online UPS",
   "w": 360,
-  "h": 509
+  "h": 509,
+  "slugs": [
+   "gama-3000-10-80"
+  ]
  },
  {
-  "n": 14,
+  "id": "p14",
   "title": "GAMA3000 — 3/3 phase 100-300kVA transformer-based online UPS",
   "w": 360,
-  "h": 509
+  "h": 509,
+  "slugs": [
+   "gama-3000-100-300"
+  ]
  },
  {
-  "n": 15,
+  "id": "ds-stigma-10-90-1",
+  "title": "STIGMA — 3/3 phase 10-90kVA modular online UPS (1/2)",
+  "w": 360,
+  "h": 504,
+  "slugs": [
+   "stigma-10-90"
+  ]
+ },
+ {
+  "id": "ds-stigma-10-90-2",
+  "title": "STIGMA — 3/3 phase 10-90kVA modular online UPS (2/2)",
+  "w": 360,
+  "h": 504,
+  "slugs": [
+   "stigma-10-90"
+  ]
+ },
+ {
+  "id": "ds-stigma-25-200-1",
+  "title": "STIGMA250 — 3/3 phase 25-200kVA rack mounted modular UPS (1/2)",
+  "w": 360,
+  "h": 504,
+  "slugs": [
+   "stigma-25-200"
+  ]
+ },
+ {
+  "id": "ds-stigma-25-200-2",
+  "title": "STIGMA250 — 3/3 phase 25-200kVA rack mounted modular UPS (2/2)",
+  "w": 360,
+  "h": 504,
+  "slugs": [
+   "stigma-25-200"
+  ]
+ },
+ {
+  "id": "p15",
   "title": "STIGMA3000 — 3/3 phase 30-900kVA modular online UPS",
   "w": 360,
-  "h": 510
+  "h": 510,
+  "slugs": [
+   "stigma-30-900"
+  ]
  },
  {
-  "n": 16,
+  "id": "ds-stigma-40-1500-1",
+  "title": "STIGMA500 — 3/3 phase 40-1500kVA modular online UPS (1/2)",
+  "w": 360,
+  "h": 504,
+  "slugs": [
+   "stigma-40-1500"
+  ]
+ },
+ {
+  "id": "ds-stigma-40-1500-2",
+  "title": "STIGMA500 — 3/3 phase 40-1500kVA modular online UPS (2/2)",
+  "w": 360,
+  "h": 504,
+  "slugs": [
+   "stigma-40-1500"
+  ]
+ },
+ {
+  "id": "p16",
   "title": "ETA100 — Single phase servo voltage stabilizer",
   "w": 360,
-  "h": 509
+  "h": 509,
+  "slugs": [
+   "eta-100"
+  ]
  },
  {
-  "n": 17,
+  "id": "p17",
   "title": "ETA30000 — Three phase servo voltage stabilizer",
   "w": 360,
-  "h": 509
+  "h": 509,
+  "slugs": [
+   "eta-30000"
+  ]
  },
  {
-  "n": 18,
+  "id": "p18",
   "title": "OMEGA1000 — Single phase static voltage stabilizer",
   "w": 360,
-  "h": 509
+  "h": 509,
+  "slugs": [
+   "omega-1000"
+  ]
  },
  {
-  "n": 19,
+  "id": "p19",
   "title": "OMEGA30000 — Three phase static voltage stabilizer",
   "w": 360,
-  "h": 509
+  "h": 509,
+  "slugs": [
+   "omega-30000"
+  ]
  },
  {
-  "n": 20,
+  "id": "p20",
   "title": "SIGMA — Single and three phase inverters",
   "w": 360,
-  "h": 509
+  "h": 509,
+  "slugs": [
+   "sigma-solar",
+   "sigma-industrial"
+  ]
  },
  {
-  "n": 21,
+  "id": "p21",
   "title": "HETA — Battery charging rectifiers",
   "w": 360,
-  "h": 509
+  "h": 509,
+  "slugs": [
+   "heta"
+  ]
  },
  {
-  "n": 22,
+  "id": "p22",
   "title": "ZETA — 3 phase 10-1000kVA frequency converters",
   "w": 360,
-  "h": 510
+  "h": 510,
+  "slugs": [
+   "zeta"
+  ]
  },
  {
-  "n": 24,
+  "id": "p24",
   "title": "Transformers & batteries",
   "w": 360,
-  "h": 509
+  "h": 509,
+  "slugs": [
+   "transformers-batteries"
+  ]
  },
  {
-  "n": 25,
+  "id": "p25",
   "title": "Spare parts & accessories",
   "w": 360,
-  "h": 509
+  "h": 509,
+  "slugs": [
+   "cabinets-spare-parts"
+  ]
  }
 ]

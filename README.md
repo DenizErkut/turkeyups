@@ -47,3 +47,6 @@ Strateji ve yapılacaklar: `docs/seo-geo-plan.md`. Kod tarafı `build/seo.mjs` (
 
 ### Fotoğraf kalitesi
 Kaynak fotoğraflar kataloglardan (300–500 px) alınmış, **Real-ESRGAN x4plus** ile 4× yükseltilip 2×'e indirilmiştir (en uzun kenar ≤ 1800 px). Bu yapay zekâ ile detay tahminidir; gerçek çözünürlük yerine geçmez. Fabrikadan yüksek çözünürlüklü fotoğraf gelirse `assets/img/products/<slug>.webp` üzerine yazıp `build/photos.json` boyutlarını güncelleyin.
+
+### Katalog önizlemeleri
+`assets/catalog/*` ve `build/catalog-pages.json`, `python3 build/catalog-assets.py <OGS PDF klasörü>` ile üretilir (PyMuPDF + Pillow gerekir; kaynak PDF'ler depoda yoktur). Betik katalog sayfalarındaki "www.ogspower.com" yazısını siler, STIGMA föylerindeki OGSPOWER logolarını kaldırır ve SIGMA endüstriyel föyünden logolu kapak/arka sayfayı çıkarır; çıktılar `assets/datasheets/` altına yazılır.

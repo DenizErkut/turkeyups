@@ -36,7 +36,7 @@
         opener = btn;
         var gal = btn.classList.contains('gal');
         group = gal ? zoomBtns.filter(function (x) { return x.classList.contains('gal'); }) : [btn];
-        var wrap = btn.closest('.strip-wrap');
+        var wrap = btn.closest('[data-prev]');
         var many = group.length > 1;
         lbP.style.display = lbN.style.display = many ? '' : 'none';
         lbP.textContent = rtl ? '\u203a' : '\u2039';
@@ -75,6 +75,8 @@
       });
       w.appendChild(b);
     });
+    function toggle() { var more = strip.scrollWidth > strip.clientWidth + 4; w.querySelectorAll('.sw-btn').forEach(function (x) { x.style.display = more ? '' : 'none'; }); }
+    toggle(); window.addEventListener('resize', toggle);
   });
 
   // teklif formu → WhatsApp (varsayılan) veya e-posta; sunucuya veri gönderilmez

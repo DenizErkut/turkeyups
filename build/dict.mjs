@@ -219,6 +219,7 @@ export const UI = {
   'services.free': ['مجاني', 'Gratuit', 'Ücretsiz'],
   'catalog.h1': ['الكتالوج الإلكتروني', 'Catalogue en ligne', 'E-katalog'],
   'catalog.lead': ['الأوراق الفنية لجميع سلاسل منتجاتنا.', 'Les fiches techniques de toutes nos séries.', 'Tüm ürün serilerimizin teknik föyleri.'],
+  'prod.sheetprev': ['معاينة الورقة الفنية', 'Aperçu de la fiche technique', 'Teknik föy önizleme'],
   'cat.prev.h': ['معاينة الكتالوج', 'Aperçu du catalogue', 'Katalog önizleme'],
   'cat.prev.p': ['تصفّحوا صفحات الكتالوج، وانقروا على أي صفحة لعرضها بحجم كبير. الصفحات باللغة الإنجليزية.', 'Parcourez les pages du catalogue et cliquez sur une page pour l\'agrandir. Les pages sont en anglais.', 'Katalog sayfalarına göz atın; büyütmek için bir sayfaya tıklayın. Sayfalar İngilizcedir.'],
   'cat.prev.prev': ['السابق', 'Précédent', 'Önceki'],

@@ -287,6 +287,7 @@ function productPage(lang, p) {
 <h2 class="mini2">${esc(u('prod.features', lang))}</h2><ul class="checks light">${feats}</ul>
 <div class="actions">${btn(wa(lang, 'prod', p.name + (p.range ? ' ' + p.range : '')), u('cta.askprice', lang), lang, '', true)}<a class="btn dark" href="${sheetHref(p, lang)}" target="_blank" rel="noopener">${esc(u('cta.datasheet', lang))} <span aria-hidden="true">↗</span></a></div></div></div></section>
 ${p.table || p.matrix ? `<section class="section tint"><div class="wrap"><h2 class="h2s">${esc(u('prod.specs', lang))}</h2>${specTable(p, lang)}<p class="hint">${esc(u('prod.note', lang))}</p></div></section>` : ''}
+${productSheetPreview(lang, p)}
 ${rel ? `<section class="section"><div class="wrap"><h2 class="h2s">${esc(u('prod.related', lang))}</h2><div class="prod-grid">${rel}</div></div></section>` : ''}
 <section class="contact slim"><div class="wrap"><div class="contact-left"><h2>${esc(u('cta.quote', lang))}</h2><p>${esc(u('contact.p', lang))}</p></div>${quoteForm(lang, p.slug)}</div></section>`;
   const sched = {
@@ -311,13 +312,19 @@ function servicesPage(lang) {
 }
 
 const CATALOG_PAGES = JSON.parse(fs.readFileSync(new URL('./catalog-pages.json', import.meta.url), 'utf8'));
-function catalogPreview(lang) {
-  const items = CATALOG_PAGES.map((c, i) => {
-    const alt = `${CONFIG.brand} — ${u('cat.prev.page', lang)} ${i + 1}/${CATALOG_PAGES.length}: ${c.title}`;
-    return `<li><button type="button" class="gal" data-zoom="/assets/catalog/p${String(c.n).padStart(2, '0')}-l.webp" data-alt="${esc(alt)}"><img src="/assets/catalog/p${String(c.n).padStart(2, '0')}-t.webp" width="${c.w}" height="${c.h}" alt="${esc(alt)}" loading="lazy" decoding="async"><span>${esc(c.title)}</span></button></li>`;
+function galleryStrip(lang, entries) {
+  const items = entries.map((c, i) => {
+    const alt = `${CONFIG.brand} — ${u('cat.prev.page', lang)} ${i + 1}/${entries.length}: ${c.title}`;
+    return `<li><button type="button" class="gal" data-zoom="/assets/catalog/${c.id}-l.webp" data-alt="${esc(alt)}"><img src="/assets/catalog/${c.id}-t.webp" width="${c.w}" height="${c.h}" alt="${esc(alt)}" loading="lazy" decoding="async"><span>${esc(c.title)}</span></button></li>`;
   }).join('');
-  return `<section class="section tint cat-prev"><div class="wrap"><h2 class="h2s">${esc(u('cat.prev.h', lang))}</h2><p class="lead2 narrow">${esc(u('cat.prev.p', lang))}</p>
-<div class="strip-wrap" data-prev="${esc(u('cat.prev.prev', lang))}" data-next="${esc(u('cat.prev.next', lang))}" data-close="${esc(u('prod.zoomclose', lang))}"><ul class="strip">${items}</ul></div></div></section>`;
+  return `<div class="strip-wrap" data-prev="${esc(u('cat.prev.prev', lang))}" data-next="${esc(u('cat.prev.next', lang))}" data-close="${esc(u('prod.zoomclose', lang))}"><ul class="strip">${items}</ul></div>`;
+}
+function catalogPreview(lang) {
+  return `<section class="section tint cat-prev"><div class="wrap"><h2 class="h2s">${esc(u('cat.prev.h', lang))}</h2><p class="lead2 narrow">${esc(u('cat.prev.p', lang))}</p>${galleryStrip(lang, CATALOG_PAGES)}</div></section>`;
+}
+function productSheetPreview(lang, p) {
+  const e = CATALOG_PAGES.filter((c) => c.slugs.includes(p.slug));
+  return e.length ? `<section class="section"><div class="wrap"><h2 class="h2s">${esc(u('prod.sheetprev', lang))}</h2>${galleryStrip(lang, e)}</div></section>` : '';
 }
 
 function catalogPage(lang) {
