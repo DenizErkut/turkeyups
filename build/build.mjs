@@ -33,7 +33,9 @@ const u = (key, lang, extra = {}) => {
 const isHidden = (lang) => CONFIG.hiddenLangs.includes(lang);
 const dirOf = (lang) => LANG_META[lang].dir;
 const arrow = (lang) => (dirOf(lang) === 'rtl' ? '←' : '→');
-const url = (lang, p = '') => `/${lang}${p}`; // p: '' | '/about/' ...
+const DEFAULT_LANG = CONFIG.publicLangs[0]; // varsayılan dil kökte yayınlanır (/), diğerleri /fr/, /tr/
+const langPrefix = (lang) => (lang === DEFAULT_LANG ? '' : `/${lang}`);
+const url = (lang, p = '') => `${langPrefix(lang)}${p}` || '/'; // p: '' | '/about/' ...
 const abs = (lang, p = '') => CONFIG.domain + url(lang, p || '/');
 const prodUrl = (lang, slug) => url(lang, `/product/${slug}/`);
 const catUrl = (lang, cat) => url(lang, `/products/${cat}/`);
@@ -393,7 +395,7 @@ function emit(lang, p, fn) {
   LAST_CRUMBS = null;
   const page = fn();
   page.crumbs = LAST_CRUMBS;
-  write(`${lang}${p}index.html`, layout(lang, p, page));
+  write(`${langPrefix(lang) ? langPrefix(lang).slice(1) + '/' : ''}${p.replace(/^\//, '')}index.html`, layout(lang, p, page));
 }
 
 export function buildAll() {
@@ -413,13 +415,9 @@ export function buildAll() {
   fs.mkdirSync(path.join(OUT, 'assets'), { recursive: true });
   fs.cpSync(path.join(ROOT, 'assets'), path.join(OUT, 'assets'), { recursive: true });
   write('assets/favicon.svg', faviconSvg);
-  // kök: dil yönlendirme (Vercel yönlendirmesi çalışmazsa yedek)
-  write('index.html', `<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${esc(CONFIG.brand)}</title>
-<meta name="robots" content="index,follow"><link rel="canonical" href="${abs('ar', '/')}">${CONFIG.publicLangs.map((l) => `<link rel="alternate" hreflang="${l}" href="${abs(l, '/')}">`).join('')}<link rel="alternate" hreflang="x-default" href="${abs('ar', '/')}">
-<script>var l=(navigator.language||'').toLowerCase();location.replace(l.indexOf('fr')===0?'/fr/':'/ar/');</script><noscript><meta http-equiv="refresh" content="0;url=/ar/"></noscript></head>
-<body><p><a href="/ar/">العربية</a> · <a href="/fr/">Français</a></p></body></html>`);
+
   write('404.html', `<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>404 — ${esc(CONFIG.brand)}</title><meta name="robots" content="noindex"><link rel="stylesheet" href="/assets/styles.css?v=${CSS_HASH()}"></head>
-<body class="lang-ar nf"><main class="nf-box"><h1>404</h1><p>${esc(u('notfound.p', 'ar'))}</p><p dir="ltr">${esc(u('notfound.p', 'fr'))}</p><p><a class="btn" href="/ar/">العربية</a> <a class="btn dark" href="/fr/">Français</a></p></main></body></html>`);
+<body class="lang-ar nf"><main class="nf-box"><h1>404</h1><p>${esc(u('notfound.p', 'ar'))}</p><p dir="ltr">${esc(u('notfound.p', 'fr'))}</p><p><a class="btn" href="/">العربية</a> <a class="btn dark" href="/fr/">Français</a></p></main></body></html>`);
   // sitemap (yalnızca herkese açık diller; /tr/ yok)
   const pub = pages.filter((x) => !isHidden(x.lang));
   const paths = [...new Set(pub.map((x) => x.p))];

@@ -148,7 +148,7 @@ export const FAQ = {
 };
 
 // ───────── yapılandırılmış veri üreticileri ─────────
-const abs = (lang, p) => `${CONFIG.domain}/${lang}${p}`;
+const abs = (lang, p) => `${CONFIG.domain}${lang === CONFIG.publicLangs[0] ? '' : '/' + lang}${p}`;
 
 export function organizationSchema() {
   return {
@@ -194,7 +194,7 @@ export function itemListSchema(lang, name, products, prodUrlAbs) {
 // llms.txt: dil modellerinin siteyi doğru özetlemesi için (yalnızca herkese açık diller; /tr/ yok)
 export function llmsTxt({ cats, products, prodKind, catName, prodPath }) {
   const L = (lang, head, intro, labels) => {
-    const base = `${CONFIG.domain}/${lang}`;
+    const base = `${CONFIG.domain}${lang === CONFIG.publicLangs[0] ? '' : '/' + lang}`;
     return `## ${head}\n\n${intro}\n\n- [${labels.home}](${base}/)\n- [${labels.about}](${base}/about/)\n- [${labels.products}](${base}/products/)\n- [${labels.services}](${base}/services/)\n- [${labels.catalog}](${base}/catalog/)\n- [${labels.contact}](${base}/contact/)\n\n### ${labels.cats}\n\n${cats.map((c) => `- [${catName(c, lang)}](${base}/products/${c}/)`).join('\n')}\n\n### ${labels.prods}\n\n${products.map((p) => `- [${p.name}${p.range ? ' (' + p.range + ')' : ''}](${base}${prodPath(p)}): ${prodKind(p, lang)}`).join('\n')}\n`;
   };
   return `# ${CONFIG.brand}

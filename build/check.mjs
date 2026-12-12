@@ -84,7 +84,7 @@ export function runChecks() {
   for (const f of htmls) {
     const html = fs.readFileSync(f, 'utf8');
     const r = rel(f);
-    const lang = (r.match(/^\/(ar|fr|tr)\//) || [])[1];
+    const lang = (r.match(/^\/(fr|tr)\//) || [])[1] || (r === '/404.html' ? undefined : 'ar');
     for (const m of html.matchAll(/(?:href|src)="(\/[^"]*)"/g)) if (!exists(m[1])) err(`${r}: kırık bağlantı ${m[1]}`);
     if (!lang) continue;
     const dir = lang === 'ar' ? 'rtl' : 'ltr';
@@ -106,7 +106,7 @@ export function runChecks() {
       const ld = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
       if (!ld.length) err(`${r}: JSON-LD yok`);
       for (const m of ld) { try { JSON.parse(m[1]); } catch { err(`${r}: JSON-LD geçersiz`); } }
-      if (/^\/(ar|fr)\/(?!index\.html).+/.test(r) && !html.includes('"BreadcrumbList"')) err(`${r}: BreadcrumbList yok`);
+      if (!['/index.html', '/fr/index.html'].includes(r) && !html.includes('"BreadcrumbList"')) err(`${r}: BreadcrumbList yok`);
       for (const m of html.matchAll(/<img [^>]*>/g)) if (!/ alt="[^"]+"/.test(m[0])) err(`${r}: img alt boş/yok`);
     }
     if (lang === 'ar' && !/[؀-ۿ]/.test(html)) err(`${r}: Arapça metin yok`);

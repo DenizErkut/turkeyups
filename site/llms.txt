@@ -10,50 +10,50 @@ Quotes: send power requirement, application and quantity via WhatsApp or the con
 
 الموقع الرئيسي باللغة العربية.
 
-- [الرئيسية](https://turkeyups.com/ar/)
-- [من نحن](https://turkeyups.com/ar/about/)
-- [المنتجات](https://turkeyups.com/ar/products/)
-- [الخدمات](https://turkeyups.com/ar/services/)
-- [الكتالوج](https://turkeyups.com/ar/catalog/)
-- [اتصل بنا](https://turkeyups.com/ar/contact/)
+- [الرئيسية](https://turkeyups.com/)
+- [من نحن](https://turkeyups.com/about/)
+- [المنتجات](https://turkeyups.com/products/)
+- [الخدمات](https://turkeyups.com/services/)
+- [الكتالوج](https://turkeyups.com/catalog/)
+- [اتصل بنا](https://turkeyups.com/contact/)
 
 ### الفئات
 
-- [مصادر الطاقة غير المنقطعة (UPS)](https://turkeyups.com/ar/products/ups/)
-- [منظمات الجهد](https://turkeyups.com/ar/products/stabilizers/)
-- [محوّلات التردد](https://turkeyups.com/ar/products/converters/)
-- [العاكسات (Inverters)](https://turkeyups.com/ar/products/inverters/)
-- [شواحن البطاريات (المقوّمات)](https://turkeyups.com/ar/products/chargers/)
-- [منتجات أخرى](https://turkeyups.com/ar/products/other/)
+- [مصادر الطاقة غير المنقطعة (UPS)](https://turkeyups.com/products/ups/)
+- [منظمات الجهد](https://turkeyups.com/products/stabilizers/)
+- [محوّلات التردد](https://turkeyups.com/products/converters/)
+- [العاكسات (Inverters)](https://turkeyups.com/products/inverters/)
+- [شواحن البطاريات (المقوّمات)](https://turkeyups.com/products/chargers/)
+- [منتجات أخرى](https://turkeyups.com/products/other/)
 
 ### المنتجات
 
-- [LAMBDA (500–1000 VA)](https://turkeyups.com/ar/product/lambda/): UPS تفاعلي (Line-Interactive) أحادي الطور لغلايات التدفئة
-- [LOTA (1000 / 1500 W)](https://turkeyups.com/ar/product/lota/): UPS أحادي الطور لمحركات الأبواب الأسطوانية (الرول)
-- [KAPPA (650–2000 VA)](https://turkeyups.com/ar/product/kappa/): UPS تفاعلي مع الشبكة حتى 2000 فولت أمبير
-- [ALFA 100 (1–10 kVA)](https://turkeyups.com/ar/product/alfa-100/): UPS أونلاين 1/1 طور
-- [ALFA 100-R (1–10 kVA)](https://turkeyups.com/ar/product/alfa-100-rack/): UPS أونلاين Rack / Tower أحادي الطور
-- [ALFA 200 (10–20 kVA)](https://turkeyups.com/ar/product/alfa-200/): UPS أونلاين 3/1 طور
-- [BETA 100 (5–15 kVA)](https://turkeyups.com/ar/product/beta-100/): UPS أونلاين بمحوّل، 1/1 طور
-- [BETA 200 (6–40 kVA)](https://turkeyups.com/ar/product/beta-200/): UPS أونلاين بمحوّل، 3/1 طور
-- [GAMA 3000 (10–80 kVA)](https://turkeyups.com/ar/product/gama-3000-10-80/): UPS أونلاين بمحوّل، 3/3 طور
-- [GAMA 3000 (100–300 kVA)](https://turkeyups.com/ar/product/gama-3000-100-300/): UPS أونلاين بمحوّل، 3/3 طور، قدرات عالية
-- [ALFA 3000 (10–160 kVA)](https://turkeyups.com/ar/product/alfa-3000-10-160/): UPS أونلاين 3/3 طور بمقوّم IGBT بدون محوّل
-- [ALFA 3000 (200–650 kVA)](https://turkeyups.com/ar/product/alfa-3000-200-650/): UPS أونلاين 3/3 طور بمقوّم IGBT، قدرات عالية
-- [STIGMA 10–90 (10–90 kVA)](https://turkeyups.com/ar/product/stigma-10-90/): UPS معياري (Modular) بتصميم Rack
-- [STIGMA 3000 (30–900 kVA)](https://turkeyups.com/ar/product/stigma-30-900/): UPS معياري 3/3 طور بمقوّم IGBT
-- [STIGMA 250 (25–200 kVA)](https://turkeyups.com/ar/product/stigma-25-200/): UPS معياري بتصميم Rack، 3/3 طور
-- [STIGMA 500 (40–1500 kVA)](https://turkeyups.com/ar/product/stigma-40-1500/): UPS معياري 3/3 طور لمراكز البيانات الكبيرة
-- [ETA 100 (1–50 kVA)](https://turkeyups.com/ar/product/eta-100/): منظم جهد سيرفو أوتوماتيكي بالكامل، أحادي الطور
-- [ETA 30000 (10–4000 kVA)](https://turkeyups.com/ar/product/eta-30000/): منظم جهد سيرفو أوتوماتيكي بالكامل، ثلاثي الطور
-- [OMEGA 1000 (5–50 kVA)](https://turkeyups.com/ar/product/omega-1000/): منظم جهد ساكن (ثايرستور) أحادي الطور
-- [OMEGA 30000 (8–4000 kVA)](https://turkeyups.com/ar/product/omega-30000/): منظم جهد ساكن (ثايرستور) ثلاثي الطور
-- [ZETA (10–1000 kVA)](https://turkeyups.com/ar/product/zeta/): محوّل تردد ثلاثي الطور
-- [SIGMA Solar (1–5 kVA)](https://turkeyups.com/ar/product/sigma-solar/): عاكسات/شواحن شمسية بموجة جيبية نقية، أحادية الطور
-- [SIGMA (10–500 kVA)](https://turkeyups.com/ar/product/sigma-industrial/): عاكسات صناعية ثلاثية المستويات (DC/AC)
-- [HETA (10–2000 A)](https://turkeyups.com/ar/product/heta/): مقوّمات شحن بطاريات أحادية وثلاثية الطور (نمط التبديل / ثايرستور)
-- [Cabinets & Spare Parts](https://turkeyups.com/ar/product/cabinets-spare-parts/): خزائن وقطع غيار وملحقات
-- [Transformers & Batteries](https://turkeyups.com/ar/product/transformers-batteries/): محوّلات وبطاريات لتطبيقات متنوعة
+- [LAMBDA (500–1000 VA)](https://turkeyups.com/product/lambda/): UPS تفاعلي (Line-Interactive) أحادي الطور لغلايات التدفئة
+- [LOTA (1000 / 1500 W)](https://turkeyups.com/product/lota/): UPS أحادي الطور لمحركات الأبواب الأسطوانية (الرول)
+- [KAPPA (650–2000 VA)](https://turkeyups.com/product/kappa/): UPS تفاعلي مع الشبكة حتى 2000 فولت أمبير
+- [ALFA 100 (1–10 kVA)](https://turkeyups.com/product/alfa-100/): UPS أونلاين 1/1 طور
+- [ALFA 100-R (1–10 kVA)](https://turkeyups.com/product/alfa-100-rack/): UPS أونلاين Rack / Tower أحادي الطور
+- [ALFA 200 (10–20 kVA)](https://turkeyups.com/product/alfa-200/): UPS أونلاين 3/1 طور
+- [BETA 100 (5–15 kVA)](https://turkeyups.com/product/beta-100/): UPS أونلاين بمحوّل، 1/1 طور
+- [BETA 200 (6–40 kVA)](https://turkeyups.com/product/beta-200/): UPS أونلاين بمحوّل، 3/1 طور
+- [GAMA 3000 (10–80 kVA)](https://turkeyups.com/product/gama-3000-10-80/): UPS أونلاين بمحوّل، 3/3 طور
+- [GAMA 3000 (100–300 kVA)](https://turkeyups.com/product/gama-3000-100-300/): UPS أونلاين بمحوّل، 3/3 طور، قدرات عالية
+- [ALFA 3000 (10–160 kVA)](https://turkeyups.com/product/alfa-3000-10-160/): UPS أونلاين 3/3 طور بمقوّم IGBT بدون محوّل
+- [ALFA 3000 (200–650 kVA)](https://turkeyups.com/product/alfa-3000-200-650/): UPS أونلاين 3/3 طور بمقوّم IGBT، قدرات عالية
+- [STIGMA 10–90 (10–90 kVA)](https://turkeyups.com/product/stigma-10-90/): UPS معياري (Modular) بتصميم Rack
+- [STIGMA 3000 (30–900 kVA)](https://turkeyups.com/product/stigma-30-900/): UPS معياري 3/3 طور بمقوّم IGBT
+- [STIGMA 250 (25–200 kVA)](https://turkeyups.com/product/stigma-25-200/): UPS معياري بتصميم Rack، 3/3 طور
+- [STIGMA 500 (40–1500 kVA)](https://turkeyups.com/product/stigma-40-1500/): UPS معياري 3/3 طور لمراكز البيانات الكبيرة
+- [ETA 100 (1–50 kVA)](https://turkeyups.com/product/eta-100/): منظم جهد سيرفو أوتوماتيكي بالكامل، أحادي الطور
+- [ETA 30000 (10–4000 kVA)](https://turkeyups.com/product/eta-30000/): منظم جهد سيرفو أوتوماتيكي بالكامل، ثلاثي الطور
+- [OMEGA 1000 (5–50 kVA)](https://turkeyups.com/product/omega-1000/): منظم جهد ساكن (ثايرستور) أحادي الطور
+- [OMEGA 30000 (8–4000 kVA)](https://turkeyups.com/product/omega-30000/): منظم جهد ساكن (ثايرستور) ثلاثي الطور
+- [ZETA (10–1000 kVA)](https://turkeyups.com/product/zeta/): محوّل تردد ثلاثي الطور
+- [SIGMA Solar (1–5 kVA)](https://turkeyups.com/product/sigma-solar/): عاكسات/شواحن شمسية بموجة جيبية نقية، أحادية الطور
+- [SIGMA (10–500 kVA)](https://turkeyups.com/product/sigma-industrial/): عاكسات صناعية ثلاثية المستويات (DC/AC)
+- [HETA (10–2000 A)](https://turkeyups.com/product/heta/): مقوّمات شحن بطاريات أحادية وثلاثية الطور (نمط التبديل / ثايرستور)
+- [Cabinets & Spare Parts](https://turkeyups.com/product/cabinets-spare-parts/): خزائن وقطع غيار وملحقات
+- [Transformers & Batteries](https://turkeyups.com/product/transformers-batteries/): محوّلات وبطاريات لتطبيقات متنوعة
 
 ## Français (French)
 

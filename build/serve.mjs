@@ -10,7 +10,7 @@ const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 
 
 http.createServer((req, res) => {
   let p = decodeURIComponent(new URL(req.url, 'http://x').pathname);
-  if (p === '/') { const fr = /^fr/i.test(req.headers['accept-language'] || ''); res.writeHead(307, { Location: fr ? '/fr/' : '/ar/' }); return res.end(); }
+  if (p === '/ar' || p.startsWith('/ar/')) { res.writeHead(308, { Location: p.slice(3) || '/' }); return res.end(); }
   const tryFiles = [p, p + (p.endsWith('/') ? 'index.html' : '/index.html')];
   for (const t of tryFiles) {
     const f = path.join(SITE, t);

@@ -6,8 +6,8 @@
   "outputDirectory": "site",
   "trailingSlash": true,
   "redirects": [
-    { "source": "/", "has": [{ "type": "header", "key": "accept-language", "value": "^fr.*" }], "destination": "/fr/", "permanent": false },
-    { "source": "/", "destination": "/ar/", "permanent": false }
+    { "source": "/ar", "destination": "/", "permanent": true },
+    { "source": "/ar/:path*", "destination": "/:path*", "permanent": true }
   ],
   "headers": [
     {
