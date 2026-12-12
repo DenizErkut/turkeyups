@@ -191,6 +191,8 @@ export const UI = {
   'products.lead': ['اختر فئة المنتج لعرض السلاسل والمواصفات الفنية.', 'Choisissez une catégorie pour voir les séries et leurs caractéristiques techniques.', 'Seri ve teknik özellikleri görmek için bir ürün kategorisi seçin.'],
   'products.models': ['طراز', 'modèles', 'model'],
   'products.series': ['سلسلة', 'séries', 'seri'],
+  'prod.zoom': ['تكبير الصورة', 'Agrandir la photo', 'Fotoğrafı büyüt'],
+  'prod.zoomclose': ['إغلاق', 'Fermer', 'Kapat'],
   'prod.features': ['الميزات', 'Caractéristiques', 'Özellikler'],
   'prod.specs': ['المواصفات الفنية', 'Caractéristiques techniques', 'Teknik özellikler'],
   'prod.range': ['نطاق القدرة', 'Plage de puissance', 'Güç aralığı'],

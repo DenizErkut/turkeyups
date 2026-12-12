@@ -264,7 +264,7 @@ function productPage(lang, p) {
   const rel = byCat(p.cat).filter((x) => x.slug !== p.slug).slice(0, 3).map((x) => prodCard(x, lang)).join('');
   const kind = prodKind(p, lang);
   const body = `${pageHead(esc(p.name), esc(kind), lang, [crumbHome(lang), [url(lang, '/products/'), u('products.h1', lang)], [catUrl(lang, p.cat), cat], [null, p.name]])}
-<section class="section"><div class="wrap prod-hero"><div class="prod-art">${photo(p, true)}</div>
+<section class="section"><div class="wrap prod-hero"><div class="prod-art">${PHOTOS[p.slug] ? `<button type="button" class="zoom" data-zoom="/assets/img/products/${p.slug}.webp" data-alt="${esc(p.name)}" data-close="${esc(u('prod.zoomclose', lang))}" aria-label="${esc(u('prod.zoom', lang))}: ${esc(p.name)}">${photo(p, true)}</button>` : photo(p, true)}</div>
 <div class="prod-sum"><dl class="facts"><div><dt>${esc(u('prod.category', lang))}</dt><dd>${esc(cat)}</dd></div>${p.range ? `<div><dt>${esc(u('prod.range', lang))}</dt><dd dir="ltr">${esc(p.range)}</dd></div>` : ''}</dl>
 <h2 class="mini2">${esc(u('prod.features', lang))}</h2><ul class="checks light">${feats}</ul>
 <div class="actions">${btn(wa(lang, 'prod', p.name + (p.range ? ' ' + p.range : '')), u('cta.askprice', lang), lang, '', true)}${btn(wa(lang, 'sheet', p.name), u('cta.datasheet', lang), lang, 'dark', true)}</div></div></div></section>

@@ -13,6 +13,26 @@
     });
   }
 
+  // ürün fotoğrafı büyütme (yerel <dialog>)
+  var zoomBtn = document.querySelector('button.zoom');
+  if (zoomBtn && typeof HTMLDialogElement === 'function') {
+    var dlg = document.createElement('dialog');
+    dlg.className = 'lightbox';
+    dlg.innerHTML = '<button type="button" class="lb-x"></button><img alt="">';
+    document.body.appendChild(dlg);
+    var lbImg = dlg.querySelector('img'), lbX = dlg.querySelector('.lb-x');
+    zoomBtn.addEventListener('click', function () {
+      lbImg.src = zoomBtn.getAttribute('data-zoom');
+      lbImg.alt = zoomBtn.getAttribute('data-alt') || '';
+      lbX.setAttribute('aria-label', zoomBtn.getAttribute('data-close') || 'Close');
+      lbX.textContent = '\u00d7';
+      dlg.showModal();
+    });
+    dlg.addEventListener('click', function () { dlg.close(); });
+    lbX.addEventListener('click', function () { dlg.close(); });
+    dlg.addEventListener('close', function () { zoomBtn.focus(); });
+  }
+
   // teklif formu → WhatsApp (varsayılan) veya e-posta; sunucuya veri gönderilmez
   document.querySelectorAll('form.quote').forEach(function (form) {
     var labels = {};
