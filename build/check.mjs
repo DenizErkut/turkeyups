@@ -80,6 +80,7 @@ export function runChecks() {
     const cand = [clean, clean.endsWith('/') ? clean + 'index.html' : clean, clean + '/index.html'];
     return cand.some((c) => fs.existsSync(path.join(SITE, c)) && fs.statSync(path.join(SITE, c)).isFile());
   };
+  const seenTitles = new Map();
   const htmls = files.filter((f) => f.endsWith('.html'));
   for (const f of htmls) {
     const html = fs.readFileSync(f, 'utf8');
@@ -99,6 +100,7 @@ export function runChecks() {
       // SEO/GEO kuralları (herkese açık sayfalar)
       const title = (html.match(/<title>([^<]*)<\/title>/) || [])[1] || '';
       const desc = (html.match(/<meta name="description" content="([^"]*)"/) || [])[1] || '';
+      if (seenTitles.has(title)) err(`${r}: title ${seenTitles.get(title)} ile aynı`); else seenTitles.set(title, r);
       if (title.length < 20 || title.length > 70) err(`${r}: title uzunluğu ${title.length} (20–70)`);
       if (desc.length < 70 || desc.length > 175) err(`${r}: description uzunluğu ${desc.length} (70–175)`);
       if (!/<meta property="og:image" content="https:\/\/[^"]+\.jpg"/.test(html)) err(`${r}: og:image yok`);

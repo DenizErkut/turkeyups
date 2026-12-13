@@ -303,7 +303,12 @@ ${rel ? `<section class="section"><div class="wrap"><h2 class="h2s">${esc(u('pro
   const f0 = featText(p.feats[0], lang);
   const cta = PROD_DESC_CTA[IDX[lang]];
   const desc = fit([`${head} — ${kind}. ${f0}. ${cta}`, `${head} — ${kind}. ${cta}`, `${head} — ${kind}.`], 160);
-  return { title: fit([`${head} — ${kind} | ${CONFIG.brand}`, `${head} — ${kind}`, `${head} | ${CONFIG.brand}`]), desc, body, schema: sched, og: `/assets/og/${p.slug}.jpg` };
+  const TITLE_CAT = { ups: ['جهاز UPS', 'Onduleur UPS', 'UPS cihazı'], stabilizers: ['منظم جهد', 'Stabilisateur de tension', 'Voltaj regülatörü'], inverters: ['عاكس', 'Onduleur DC/AC', 'İnverter'] }; // başlıkta dile özgü sözcük (UPS her dilde aynı yazıldığı için yinelenen başlık çıkıyordu)
+  const catShort = p.cat === 'other' ? '' : (TITLE_CAT[p.cat] || CATS[p.cat].short)[IDX[lang]];
+  const titles = [`${head} — ${kind} | ${CONFIG.brand}`, `${head} — ${kind}`];
+  if (catShort) titles.push(`${head} — ${catShort} | ${CONFIG.brand}`, `${head} — ${catShort}`);
+  titles.push(`${head} | ${CONFIG.brand}`);
+  return { title: fit(titles), desc, body, schema: sched, og: `/assets/og/${p.slug}.jpg` };
 }
 
 function servicesPage(lang) {
