@@ -11,13 +11,16 @@ import { art, logoSvg, sprite, factorySvg, icon, faviconSvg } from './art.mjs';
 import { PAGE_SEO, CAT_TITLE_SUFFIX, PROD_DESC_CTA, FAQ_TITLE, FAQ, fit, organizationSchema, websiteSchema, breadcrumbSchema, faqSchema, itemListSchema, llmsTxt } from './seo.mjs';
 const SHOW_PHOTOS = CONFIG.productPhotos === true;
 const PHOTOS = SHOW_PHOTOS ? JSON.parse(fs.readFileSync(new URL('./photos.json', import.meta.url), 'utf8')) : {};
+const PHOTOS_SM = SHOW_PHOTOS ? JSON.parse(fs.readFileSync(new URL('./photos-sm.json', import.meta.url), 'utf8')) : {};
 const CAT_PHOTO = { ups: 'alfa-3000-10-160', stabilizers: 'eta-30000', converters: 'zeta', inverters: 'sigma-industrial', chargers: 'heta', other: 'cabinets-spare-parts' };
 // Ürün fotoğrafı varsa <img>, yoksa vektör yer tutucu
 function photo(p, large = false, slug = p.slug, alt = p.name) {
   const d = PHOTOS[slug];
   if (!SHOW_PHOTOS) return '';
   if (!d) return art(p, large);
-  return `<img class="photo" src="/assets/img/products/${slug}.webp" width="${d[0]}" height="${d[1]}" alt="${esc(alt || '')}"${large ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async">`;
+  const smw = PHOTOS_SM[slug];
+  const set = !large && smw ? ` srcset="/assets/img/products/${slug}-sm.webp ${smw}w, /assets/img/products/${slug}.webp ${d[0]}w" sizes="(max-width: 700px) 60vw, 380px"` : '';
+  return `<img class="photo" src="/assets/img/products/${slug}.webp"${set} width="${d[0]}" height="${d[1]}" alt="${esc(alt || '')}"${large ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async">`;
 }
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -367,7 +370,8 @@ function layout(lang, p, page) {
   const hidden = isHidden(lang);
   const canonical = abs(lang, p);
   const alts = hidden ? '' : CONFIG.publicLangs.map((l) => `<link rel="alternate" hreflang="${LANG_META[l].hreflang}" href="${abs(l, p)}">`).join('') + `<link rel="alternate" hreflang="x-default" href="${abs(CONFIG.publicLangs[0], p)}">`;
-  const font = lang === 'ar' ? 'Cairo:wght@400;500;600;700;800' : 'Manrope:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700';
+  const pre = (f) => `<link rel="preload" href="/assets/fonts/${f}.woff2" as="font" type="font/woff2" crossorigin>`;
+  const fontPreload = lang === 'ar' ? pre('cairo-arabic') + pre('cairo-latin') : lang === 'ru' ? pre('manrope-cyrillic') + pre('manrope-latin') : pre('manrope-latin') + pre('dmsans-latin');
   const v = CSS_HASH();
   const title = fill(page.title, PARAMS());
   const desc = fill(page.desc, PARAMS());
@@ -386,8 +390,7 @@ function layout(lang, p, page) {
 <link rel="canonical" href="${canonical}">${alts}${lang === DEFAULT_LANG ? LANG_REDIRECT : ''}
 <meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${canonical}"><meta property="og:locale" content="${meta.locale}"><meta property="og:site_name" content="${esc(CONFIG.brand)}"><meta property="og:image" content="${ogImg}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="${esc(title)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${ogImg}">
 <meta name="theme-color" content="#0a1a2c"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=${font}&display=swap">
+${fontPreload}
 <link rel="stylesheet" href="/assets/styles.css?v=${v}">${schema}</head>
 <body class="lang-${lang}">${sprite()}${banner}${header(lang, p)}<main id="main">${page.body}</main>${footer(lang)}<script src="/assets/app.js?v=${v}" defer></script></body></html>`;
 }
