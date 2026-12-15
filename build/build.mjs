@@ -468,6 +468,8 @@ export function buildAll() {
     if (m) fullParts.push(`\n---\n\n## ${abs(lang, p)}\n\n${plain(m[0])}\n`);
   }
   write('llms-full.txt', fullParts.join(''));
+  // IndexNow anahtar dosyası (Bing ve diğer arama motorları sahipliği buradan doğrular)
+  write(`${CONFIG.indexNowKey}.txt`, CONFIG.indexNowKey);
   write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${CONFIG.domain}/sitemap.xml\n`);
   return pages;
 }
