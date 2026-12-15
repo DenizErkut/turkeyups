@@ -1,3 +1,4 @@
+import { applyRu } from './ru.mjs';
 // Ürün verileri — OGS Power ürün föylerinden (PDF) alınmıştır.
 // Değer biçimleri: "metin" | {t:'çeviriAnahtarı', v:'param'} | dizi (sütun başına; {s:span, x:değer} birleştirme)
 const T = (t, v) => ({ t, v });
@@ -672,3 +673,5 @@ export const PRODUCTS = [
 
 // Anasayfada gösterilen 6 öne çıkan seri (OGS anasayfasındaki gibi)
 export const FEATURED = ['alfa-100', 'gama-3000-10-80', 'eta-30000', 'alfa-3000-10-160', 'omega-30000', 'heta'];
+
+PRODUCTS.forEach((p) => applyRu(p.kind)); // yalnızca kind çeviri; tablo verileri değişmez

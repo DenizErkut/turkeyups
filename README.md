@@ -52,3 +52,7 @@ Kaynak fotoğraflar kataloglardan (300–500 px) alınmış, **Real-ESRGAN x4plu
 
 ### Katalog önizlemeleri
 `assets/catalog/*` ve `build/catalog-pages.json`, `python3 build/catalog-assets.py <OGS PDF klasörü>` ile üretilir (PyMuPDF + Pillow gerekir; kaynak PDF'ler depoda yoktur). Betik katalog sayfalarındaki "www.ogspower.com" yazısını siler, STIGMA föylerindeki OGSPOWER logolarını kaldırır ve SIGMA endüstriyel föyünden logolu kapak/arka sayfayı çıkarır; çıktılar `assets/datasheets/` altına yazılır.
+
+## Diller
+
+Arapça (varsayılan, `/`), Fransızca (`/fr/`), **Rusça (`/ru/`, herkese açık, indekslenir)** ve gizli Türkçe (`/tr/`). Sözlük girişleri `[ar, fr, tr, ru]` sırasındadır; Rusça metinler `build/ru.mjs` içinde (anahtar: Türkçe metin) tutulur ve `applyRu()` ile eklenir. Rusça metinlerin anadili Rusça olan biri tarafından gözden geçirilmesi gerekir. Ürün tablolarındaki bazı ham değerler (ör. "kVA", "VAC (full load)", marka adları) çevrilmemiştir.

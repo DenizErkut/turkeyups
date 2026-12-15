@@ -1,3 +1,4 @@
+import { applyRu } from './ru.mjs';
 // Ürün özellikleri (F), teknik tablo etiketleri (S) ve çevrilebilir değerler (V).
 // Her giriş: [العربية, Français, Türkçe]. {v} değişkenli girişler parametre alır.
 
@@ -284,3 +285,7 @@ export const V = {
   a_mv: ['حتى 12 ك.ف · حتى 250 ك.ف.أ', 'Jusqu\'à 12 kV · jusqu\'à 250 kVA', '12 kV\'a kadar · 250 kVA\'ya kadar'],
   a_ctl: ['حتى 1000 فولت · حتى 10 ك.ف.أ', 'Jusqu\'à 1000 V · jusqu\'à 10 kVA', '1000 V\'a kadar · 10 kVA\'ya kadar'],
 };
+
+applyRu(F);
+applyRu(S);
+applyRu(V);

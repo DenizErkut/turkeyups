@@ -1,6 +1,8 @@
-// Çeviri sözlüğü. Her giriş: [العربية, Français, Türkçe]
+// Çeviri sözlüğü. Her giriş: [العربية, Français, Türkçe, Русский]
+// Rusça (4. öğe) ru.mjs içindeki eşlemeden applyRu() ile eklenir (anahtar: Türkçe metin).
 // Türkçe yalnızca gizli /tr/ kontrol sürümü içindir (yazı denetimi).
-export const IDX = { ar: 0, fr: 1, tr: 2 };
+import { applyRu } from './ru.mjs';
+export const IDX = { ar: 0, fr: 1, tr: 2, ru: 3 };
 
 export const UI = {
   // gezinme
@@ -306,6 +308,10 @@ export const SERVICES = [
 
 export const CERTS = ['CE', 'SASO', 'GOST-R', 'PVOC', 'SONCAP'];
 export const REFS = ['SIEMENS', 'ABB', 'Riyadh Metro', 'ARAMCO', 'PAR Hospital', 'Jazan', 'Turki', 'Yamama', 'Sadaf'];
+
+applyRu(UI);
+applyRu(CATS);
+applyRu(SERVICES);
 
 export function tr(dict, key, lang) {
   const row = dict[key];

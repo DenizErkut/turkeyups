@@ -2,6 +2,7 @@
 // Girdiler [ar, fr, tr] sırasındadır (dict.mjs ile aynı). /tr/ gizli sürüm yalnızca metin kontrolü içindir.
 import { CONFIG } from './config.mjs';
 import { IDX } from './dict.mjs';
+import { applyRu } from './ru.mjs';
 
 const pick = (arr, lang) => arr[IDX[lang]];
 
@@ -150,6 +151,12 @@ export const FAQ = {
 // ───────── yapılandırılmış veri üreticileri ─────────
 const abs = (lang, p) => `${CONFIG.domain}${lang === CONFIG.publicLangs[0] ? '' : '/' + lang}${p}`;
 
+applyRu(PAGE_SEO);
+applyRu(CAT_TITLE_SUFFIX);
+applyRu(PROD_DESC_CTA);
+applyRu(FAQ_TITLE);
+applyRu(FAQ);
+
 export function organizationSchema() {
   return {
     '@context': 'https://schema.org', '@type': 'Organization', '@id': `${CONFIG.domain}/#org`,
@@ -199,12 +206,13 @@ export function llmsTxt({ cats, products, prodKind, catName, prodPath }) {
   };
   return `# ${CONFIG.brand}
 
-> TURKEY UPS is a company of OGS POWER (${CONFIG.legalName}), a Turkish manufacturer of power electronics based in Istanbul: UPS systems (online, line-interactive, modular), voltage stabilizers (servo and static), frequency converters, DC/AC and solar inverters, and battery charging rectifiers. About ${CONFIG.yearsExperience} years of experience; exports to more than ${CONFIG.countries} countries. The website is available in Arabic (primary) and French.
+> TURKEY UPS is a company of OGS POWER (${CONFIG.legalName}), a Turkish manufacturer of power electronics based in Istanbul: UPS systems (online, line-interactive, modular), voltage stabilizers (servo and static), frequency converters, DC/AC and solar inverters, and battery charging rectifiers. About ${CONFIG.yearsExperience} years of experience; exports to more than ${CONFIG.countries} countries. The website is available in Arabic (primary), French and Russian.
 
 Contact: ${CONFIG.phone} · WhatsApp ${CONFIG.mobile} · ${CONFIG.emailInfo} · ${CONFIG.emailExport}
 Address: Yelken Plaza, Kurtköy Mah. Ankara Cad. No:289/21 B Blok Kat:2, Pendik, Istanbul, Türkiye
 Quotes: send power requirement, application and quantity via WhatsApp or the contact form. Prices are provided on request; no public price list.
 
 ${L('ar', 'العربية (Arabic)', 'الموقع الرئيسي باللغة العربية.', { home: 'الرئيسية', about: 'من نحن', products: 'المنتجات', services: 'الخدمات', catalog: 'الكتالوج', contact: 'اتصل بنا', cats: 'الفئات', prods: 'المنتجات' })}
+${L('ru', 'Русский (Russian)', 'Русская версия сайта.', { home: 'Главная', about: 'О компании', products: 'Продукция', services: 'Услуги', catalog: 'Каталог', contact: 'Контакты', cats: 'Категории', prods: 'Продукция' })}
 ${L('fr', 'Français (French)', 'Version française du site.', { home: 'Accueil', about: 'À propos', products: 'Produits', services: 'Services', catalog: 'Catalogue', contact: 'Contact', cats: 'Catégories', prods: 'Produits' })}`;
 }

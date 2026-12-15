@@ -1,6 +1,6 @@
 # TURKEY UPS
 
-> TURKEY UPS is a company of OGS POWER (OGS POWER LTD. ŞTİ.), a Turkish manufacturer of power electronics based in Istanbul: UPS systems (online, line-interactive, modular), voltage stabilizers (servo and static), frequency converters, DC/AC and solar inverters, and battery charging rectifiers. About 30 years of experience; exports to more than 50 countries. The website is available in Arabic (primary) and French.
+> TURKEY UPS is a company of OGS POWER (OGS POWER LTD. ŞTİ.), a Turkish manufacturer of power electronics based in Istanbul: UPS systems (online, line-interactive, modular), voltage stabilizers (servo and static), frequency converters, DC/AC and solar inverters, and battery charging rectifiers. About 30 years of experience; exports to more than 50 countries. The website is available in Arabic (primary), French and Russian.
 
 Contact: +90 216 706 32 25 · WhatsApp +90 537 780 01 76 · info@ogspower.com · export@ogspower.com
 Address: Yelken Plaza, Kurtköy Mah. Ankara Cad. No:289/21 B Blok Kat:2, Pendik, Istanbul, Türkiye
@@ -54,6 +54,55 @@ Quotes: send power requirement, application and quantity via WhatsApp or the con
 - [HETA (10–2000 A)](https://turkeyups.com/product/heta/): مقوّمات شحن بطاريات أحادية وثلاثية الطور (نمط التبديل / ثايرستور)
 - [Cabinets & Spare Parts](https://turkeyups.com/product/cabinets-spare-parts/): خزائن وقطع غيار وملحقات
 - [Transformers & Batteries](https://turkeyups.com/product/transformers-batteries/): محوّلات وبطاريات لتطبيقات متنوعة
+
+## Русский (Russian)
+
+Русская версия сайта.
+
+- [Главная](https://turkeyups.com/ru/)
+- [О компании](https://turkeyups.com/ru/about/)
+- [Продукция](https://turkeyups.com/ru/products/)
+- [Услуги](https://turkeyups.com/ru/services/)
+- [Каталог](https://turkeyups.com/ru/catalog/)
+- [Контакты](https://turkeyups.com/ru/contact/)
+
+### Категории
+
+- [ИБП (UPS)](https://turkeyups.com/ru/products/ups/)
+- [Стабилизаторы напряжения](https://turkeyups.com/ru/products/stabilizers/)
+- [Преобразователи частоты](https://turkeyups.com/ru/products/converters/)
+- [Инверторы (DC/AC)](https://turkeyups.com/ru/products/inverters/)
+- [Зарядные устройства для аккумуляторов (выпрямители)](https://turkeyups.com/ru/products/chargers/)
+- [Прочая продукция](https://turkeyups.com/ru/products/other/)
+
+### Продукция
+
+- [LAMBDA (500–1000 VA)](https://turkeyups.com/ru/product/lambda/): Однофазный ИБП для котлов (бойлеров)
+- [LOTA (1000 / 1500 W)](https://turkeyups.com/ru/product/lota/): Однофазный ИБП для рольставен
+- [KAPPA (650–2000 VA)](https://turkeyups.com/ru/product/kappa/): Линейно-интерактивный ИБП до 2000 ВА
+- [ALFA 100 (1–10 kVA)](https://turkeyups.com/ru/product/alfa-100/): Однофазный онлайн ИБП 1/1
+- [ALFA 100-R (1–10 kVA)](https://turkeyups.com/ru/product/alfa-100-rack/): Однофазный онлайн ИБП Rack / Tower 1/1
+- [ALFA 200 (10–20 kVA)](https://turkeyups.com/ru/product/alfa-200/): Онлайн ИБП 3/1
+- [BETA 100 (5–15 kVA)](https://turkeyups.com/ru/product/beta-100/): Однофазный онлайн ИБП 1/1 с трансформатором
+- [BETA 200 (6–40 kVA)](https://turkeyups.com/ru/product/beta-200/): Онлайн ИБП 3/1 с трансформатором
+- [GAMA 3000 (10–80 kVA)](https://turkeyups.com/ru/product/gama-3000-10-80/): Трёхфазный онлайн ИБП 3/3 с трансформатором
+- [GAMA 3000 (100–300 kVA)](https://turkeyups.com/ru/product/gama-3000-100-300/): Трёхфазный онлайн ИБП 3/3 с трансформатором, большой мощности
+- [ALFA 3000 (10–160 kVA)](https://turkeyups.com/ru/product/alfa-3000-10-160/): Трёхфазный онлайн ИБП 3/3 с IGBT-выпрямителем, без трансформатора
+- [ALFA 3000 (200–650 kVA)](https://turkeyups.com/ru/product/alfa-3000-200-650/): Трёхфазный онлайн ИБП 3/3 большой мощности с IGBT-выпрямителем
+- [STIGMA 10–90 (10–90 kVA)](https://turkeyups.com/ru/product/stigma-10-90/): Модульный ИБП в стоечном исполнении
+- [STIGMA 3000 (30–900 kVA)](https://turkeyups.com/ru/product/stigma-30-900/): Модульный ИБП 3/3 с IGBT-выпрямителем
+- [STIGMA 250 (25–200 kVA)](https://turkeyups.com/ru/product/stigma-25-200/): Трёхфазный модульный ИБП 3/3 в стоечном исполнении
+- [STIGMA 500 (40–1500 kVA)](https://turkeyups.com/ru/product/stigma-40-1500/): Трёхфазный модульный ИБП 3/3 для крупных центров обработки данных
+- [ETA 100 (1–50 kVA)](https://turkeyups.com/ru/product/eta-100/): Однофазный полностью автоматический серво-стабилизатор напряжения
+- [ETA 30000 (10–4000 kVA)](https://turkeyups.com/ru/product/eta-30000/): Трёхфазный полностью автоматический серво-стабилизатор напряжения
+- [OMEGA 1000 (5–50 kVA)](https://turkeyups.com/ru/product/omega-1000/): Однофазный статический (тиристорный) стабилизатор напряжения
+- [OMEGA 30000 (8–4000 kVA)](https://turkeyups.com/ru/product/omega-30000/): Трёхфазный статический (тиристорный) стабилизатор напряжения
+- [ZETA (10–1000 kVA)](https://turkeyups.com/ru/product/zeta/): Трёхфазный преобразователь частоты
+- [SIGMA Solar (1–5 kVA)](https://turkeyups.com/ru/product/sigma-solar/): Однофазные солнечные инверторы/зарядные устройства с чистой синусоидой
+- [SIGMA (10–500 kVA)](https://turkeyups.com/ru/product/sigma-industrial/): Трёхуровневые промышленные инверторы DC/AC
+- [HETA (10–2000 A)](https://turkeyups.com/ru/product/heta/): Импульсные и тиристорные выпрямители-зарядные устройства для аккумуляторов, одно- и трёхфазные
+- [Cabinets & Spare Parts](https://turkeyups.com/ru/product/cabinets-spare-parts/): Шкафы, запасные части и аксессуары
+- [Transformers & Batteries](https://turkeyups.com/ru/product/transformers-batteries/): Трансформаторы и аккумуляторы для различных применений
 
 ## Français (French)
 

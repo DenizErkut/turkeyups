@@ -53,9 +53,9 @@ const featText = (f, lang) => {
 const sheetHref = (p, lang) => (fs.existsSync(path.join(ROOT, 'assets', 'datasheets', `${p.slug}.pdf`)) ? `/assets/datasheets/${p.slug}.pdf` : wa(lang, 'sheet', p.name));
 const waLink = (text) => `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(text)}`;
 const WA_HELLO = {
-  gen: ['السلام عليكم، أرغب في الحصول على عرض سعر.', 'Bonjour, je souhaite recevoir un devis.', 'Merhaba, fiyat teklifi almak istiyorum.'],
-  prod: ['السلام عليكم، أرغب في الحصول على عرض سعر للمنتج: {name}', 'Bonjour, je souhaite un devis pour le produit : {name}', 'Merhaba, şu ürün için fiyat teklifi almak istiyorum: {name}'],
-  sheet: ['السلام عليكم، أرجو إرسال الورقة الفنية (PDF) للمنتج: {name}', 'Bonjour, pourriez-vous m\'envoyer la fiche technique (PDF) du produit : {name} ?', 'Merhaba, şu ürünün teknik föyünü (PDF) rica ediyorum: {name}'],
+  gen: ['السلام عليكم، أرغب في الحصول على عرض سعر.', 'Bonjour, je souhaite recevoir un devis.', 'Merhaba, fiyat teklifi almak istiyorum.', 'Здравствуйте, я хотел бы получить коммерческое предложение.'],
+  prod: ['السلام عليكم، أرغب في الحصول على عرض سعر للمنتج: {name}', 'Bonjour, je souhaite un devis pour le produit : {name}', 'Merhaba, şu ürün için fiyat teklifi almak istiyorum: {name}', 'Здравствуйте, я хотел бы получить коммерческое предложение на продукт: {name}'],
+  sheet: ['السلام عليكم، أرجو إرسال الورقة الفنية (PDF) للمنتج: {name}', 'Bonjour, pourriez-vous m\'envoyer la fiche technique (PDF) du produit : {name} ?', 'Merhaba, şu ürünün teknik föyünü (PDF) rica ediyorum: {name}', 'Здравствуйте, пришлите, пожалуйста, техническое описание (PDF) продукта: {name}'],
 };
 const wa = (lang, kind = 'gen', name = '') => waLink(fill(WA_HELLO[kind][IDX[lang]], { name }));
 const telHref = (n) => 'tel:' + n.replace(/[^+\d]/g, '');
@@ -305,10 +305,11 @@ ${rel ? `<section class="section"><div class="wrap"><h2 class="h2s">${esc(u('pro
   const f0 = featText(p.feats[0], lang);
   const cta = PROD_DESC_CTA[IDX[lang]];
   const desc = fit([`${head} — ${kind}. ${f0}. ${cta}`, `${head} — ${kind}. ${cta}`, `${head} — ${kind}.`], 160);
-  const TITLE_CAT = { ups: ['جهاز UPS', 'Onduleur UPS', 'UPS cihazı'], stabilizers: ['منظم جهد', 'Stabilisateur de tension', 'Voltaj regülatörü'], inverters: ['عاكس', 'Onduleur DC/AC', 'İnverter'] }; // başlıkta dile özgü sözcük (UPS her dilde aynı yazıldığı için yinelenen başlık çıkıyordu)
+  const TITLE_CAT = { ups: ['جهاز UPS', 'Onduleur UPS', 'UPS cihazı', 'ИБП (UPS)'], stabilizers: ['منظم جهد', 'Stabilisateur de tension', 'Voltaj regülatörü', 'Стабилизатор напряжения'], inverters: ['عاكس', 'Onduleur DC/AC', 'İnverter', 'Инвертор'] }; // başlıkta dile özgü sözcük (UPS her dilde aynı yazıldığı için yinelenen başlık çıkıyordu)
   const catShort = p.cat === 'other' ? '' : (TITLE_CAT[p.cat] || CATS[p.cat].short)[IDX[lang]];
   const titles = [`${head} — ${kind} | ${CONFIG.brand}`, `${head} — ${kind}`];
   if (catShort) titles.push(`${head} — ${catShort} | ${CONFIG.brand}`, `${head} — ${catShort}`);
+  if (p.cat === 'other') titles.push(`${head} — ${CATS.other.short[IDX[lang]]} | ${CONFIG.brand}`);
   titles.push(`${head} | ${CONFIG.brand}`);
   return { title: fit(titles), desc, body, schema: sched, og: SHOW_PHOTOS ? `/assets/og/${p.slug}.jpg` : undefined };
 }
@@ -375,7 +376,7 @@ function layout(lang, p, page) {
   if (page.crumbs && page.crumbs.length > 1) graph.push(breadcrumbSchema(lang, page.crumbs, canonical));
   if (page.faq) graph.push(faqSchema(lang, page.faq));
   const schema = graph.map((g) => `<script type="application/ld+json">${JSON.stringify(g).replace(/</g, '\\u003c')}</script>`).join('');
-  const ogPath = page.og && fs.existsSync(path.join(ROOT, page.og.slice(1))) ? page.og : `/assets/og/default-${lang === 'fr' ? 'fr' : 'ar'}.jpg`;
+  const ogPath = page.og && fs.existsSync(path.join(ROOT, page.og.slice(1))) ? page.og : `/assets/og/default-${lang === 'fr' || lang === 'ru' ? lang : 'ar'}.jpg`;
   const ogImg = `${CONFIG.domain}${ogPath}`;
   const banner = hidden ? `<div class="trbar">${esc(u('tr.banner', lang))}</div>` : '';
   return `<!doctype html>
@@ -398,8 +399,8 @@ function write(rel, content) {
   fs.writeFileSync(f, content);
 }
 
-// Tarayıcı/cihaz dili Fransızcaysa (ve kullanıcı dili elle seçmediyse) Arapça sayfa yerine Fransızca karşılığı açılır.
-const LANG_REDIRECT = `<script>(function(){try{var s=localStorage.getItem('lang');var l=s||((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase();if(l.indexOf('fr')===0){var a=document.querySelector('link[rel=alternate][hreflang=fr]');if(a)location.replace(new URL(a.href).pathname+location.search+location.hash)}}catch(e){}})();</script>`;
+// Tarayıcı/cihaz dili Fransızca veya Rusçaysa (ve kullanıcı dili elle seçmediyse) Arapça sayfa yerine ilgili dildeki karşılığı açılır.
+const LANG_REDIRECT = `<script>(function(){try{var s=localStorage.getItem('lang');var l=s||((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase();var c=l.indexOf('fr')===0?'fr':l.indexOf('ru')===0?'ru':'';if(c){var a=document.querySelector('link[rel=alternate][hreflang='+c+']');if(a)location.replace(new URL(a.href).pathname+location.search+location.hash)}}catch(e){}})();</script>`;
 
 function emit(lang, p, fn) {
   LAST_CRUMBS = null;
@@ -427,7 +428,7 @@ export function buildAll() {
   write('assets/favicon.svg', faviconSvg);
 
   write('404.html', `<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>404 — ${esc(CONFIG.brand)}</title><meta name="robots" content="noindex"><link rel="stylesheet" href="/assets/styles.css?v=${CSS_HASH()}"></head>
-<body class="lang-ar nf"><main class="nf-box"><h1>404</h1><p>${esc(u('notfound.p', 'ar'))}</p><p dir="ltr">${esc(u('notfound.p', 'fr'))}</p><p><a class="btn" href="/">العربية</a> <a class="btn dark" href="/fr/">Français</a></p></main></body></html>`);
+<body class="lang-ar nf"><main class="nf-box"><h1>404</h1><p>${esc(u('notfound.p', 'ar'))}</p><p dir="ltr">${esc(u('notfound.p', 'fr'))}</p><p dir="ltr">${esc(u('notfound.p', 'ru'))}</p><p><a class="btn" href="/">العربية</a> <a class="btn dark" href="/fr/">Français</a> <a class="btn dark" href="/ru/">Русский</a></p></main></body></html>`);
   // sitemap (yalnızca herkese açık diller; /tr/ yok)
   const pub = pages.filter((x) => !isHidden(x.lang));
   const paths = [...new Set(pub.map((x) => x.p))];

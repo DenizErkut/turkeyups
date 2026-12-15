@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { CONFIG, ALL_LANGS } from './config.mjs';
-import { UI, CATS, CAT_ORDER, SERVICES } from './dict.mjs';
+import { UI, CATS, CAT_ORDER, SERVICES, IDX } from './dict.mjs';
 import { F, S, V } from './specdict.mjs';
 import { PRODUCTS, FEATURED } from './products.mjs';
 
@@ -23,19 +23,19 @@ export function runChecks() {
   const errors = [];
   const err = (m) => errors.push(m);
 
-  // 1) sözlükler: her girişte 3 dil, boş yok
+  // 1) sözlükler: her girişte tüm diller, boş yok
   const dicts = { UI, F, S, V };
   for (const [dn, d] of Object.entries(dicts)) {
     for (const [k, row] of Object.entries(d)) {
-      if (!Array.isArray(row) || row.length !== 3) { err(`${dn}.${k}: 3 dil girişi olmalı`); continue; }
-      row.forEach((s, i) => { if (!s && !(dn === 'UI' && ALLOW_EMPTY.has(k))) err(`${dn}.${k}: ${ALL_LANGS[i]} boş`); });
+      if (!Array.isArray(row) || row.length !== ALL_LANGS.length) { err(`${dn}.${k}: ${ALL_LANGS.length} dil girişi olmalı`); continue; }
+      row.forEach((s, i) => { if (!s && !(dn === 'UI' && ALLOW_EMPTY.has(k))) err(`${dn}.${k}: ${Object.keys(IDX)[i]} boş`); });
       // yer tutucu tutarlılığı
       const ph = row.map((s) => (String(s).match(/\{\w+\}/g) || []).sort().join(','));
       if (new Set(ph).size > 1 && !ALLOW_EMPTY.has(k)) err(`${dn}.${k}: yer tutucular diller arasında farklı (${ph.join(' | ')})`);
     }
   }
-  for (const [k, c] of Object.entries(CATS)) for (const f of ['name', 'short', 'desc']) if (c[f].length !== 3 || c[f].some((x) => !x)) err(`CATS.${k}.${f} eksik`);
-  for (const s of SERVICES) for (const f of ['t', 'd']) if (s[f].length !== 3 || s[f].some((x) => !x)) err(`SERVICES.${s.id}.${f} eksik`);
+  for (const [k, c] of Object.entries(CATS)) for (const f of ['name', 'short', 'desc']) if (c[f].length !== ALL_LANGS.length || c[f].some((x) => !x)) err(`CATS.${k}.${f} eksik`);
+  for (const s of SERVICES) for (const f of ['t', 'd']) if (s[f].length !== ALL_LANGS.length || s[f].some((x) => !x)) err(`SERVICES.${s.id}.${f} eksik`);
 
   // 2) ürün verisi
   const slugs = new Set();
@@ -43,7 +43,7 @@ export function runChecks() {
     if (slugs.has(p.slug)) err(`yinelenen slug: ${p.slug}`);
     slugs.add(p.slug);
     if (!CAT_ORDER.includes(p.cat)) err(`${p.slug}: bilinmeyen kategori`);
-    if (!p.kind || p.kind.length !== 3 || p.kind.some((x) => !x)) err(`${p.slug}: kind 3 dilde olmalı`);
+    if (!p.kind || p.kind.length !== ALL_LANGS.length || p.kind.some((x) => !x)) err(`${p.slug}: kind tüm dillerde olmalı`);
     for (const f of p.feats) { const k = Array.isArray(f) ? f[0] : f; if (!F[k]) err(`${p.slug}: özellik yok → ${k}`); }
     const checkVal = (v, where) => {
       if (v && typeof v === 'object' && v.t && !V[v.t]) err(`${where}: değer anahtarı yok → ${v.t}`);
@@ -85,7 +85,7 @@ export function runChecks() {
   for (const f of htmls) {
     const html = fs.readFileSync(f, 'utf8');
     const r = rel(f);
-    const lang = (r.match(/^\/(fr|tr)\//) || [])[1] || (r === '/404.html' ? undefined : 'ar');
+    const lang = (r.match(/^\/(fr|ru|tr)\//) || [])[1] || (r === '/404.html' ? undefined : 'ar');
     for (const m of html.matchAll(/(?:href|src)="(\/[^"]*)"/g)) if (!exists(m[1])) err(`${r}: kırık bağlantı ${m[1]}`);
     if (!lang) continue;
     const dir = lang === 'ar' ? 'rtl' : 'ltr';
@@ -108,11 +108,14 @@ export function runChecks() {
       const ld = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
       if (!ld.length) err(`${r}: JSON-LD yok`);
       for (const m of ld) { try { JSON.parse(m[1]); } catch { err(`${r}: JSON-LD geçersiz`); } }
-      if (!['/index.html', '/fr/index.html'].includes(r) && !html.includes('"BreadcrumbList"')) err(`${r}: BreadcrumbList yok`);
+      if (!['/index.html', '/fr/index.html', '/ru/index.html'].includes(r) && !html.includes('"BreadcrumbList"')) err(`${r}: BreadcrumbList yok`);
       for (const m of html.matchAll(/<img [^>]*>/g)) if (!/ alt="[^"]+"/.test(m[0])) err(`${r}: img alt boş/yok`);
     }
     if (lang === 'ar' && !/[؀-ۿ]/.test(html)) err(`${r}: Arapça metin yok`);
     if (lang === 'fr' && /[؀-ۿ]/.test(html)) err(`${r}: Fransızca sayfada Arapça karakter var`);
+    if (lang === 'ru' && /[؀-ۿ]/.test(html)) err(`${r}: Rusça sayfada Arapça karakter var`);
+    if (lang === 'ru' && !/[Ѐ-ӿ]/.test(html)) err(`${r}: Rusça (Kiril) metin yok`);
+    if (lang === 'fr' && /[Ѐ-ӿ]/.test(html)) err(`${r}: Fransızca sayfada Kiril karakter var`);
     if (/\{[a-z]+\}/.test(html.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<style[\s\S]*?<\/style>/g, ''))) err(`${r}: doldurulmamış yer tutucu`);
     if (/ogspower\.com\/wp-content/.test(html)) err(`${r}: OGS görseli referansı`);
     if (!/<h1[ >]/.test(html)) err(`${r}: h1 yok`);

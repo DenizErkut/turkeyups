@@ -28,7 +28,7 @@ lg = Image.new('RGBA', (512, 512), (0, 0, 0, 0)); d = ImageDraw.Draw(lg)
 d.ellipse([0, 0, 511, 511], fill=RED); bolt(d, 256, 256, 190, 'white'); lg.save(f'{R}/assets/logo.png')
 
 # varsayılan: marka + ürün ailesi (dil: ar/fr, yalnızca Latin yazı; Arapça metin görsele gömülmez)
-for lang, line in (('ar', 'UPS  •  Stabilizers  •  Converters  •  Inverters'), ('fr', 'UPS  •  Stabilisateurs  •  Convertisseurs  •  Onduleurs')):
+for lang, line in (('ar', 'UPS  •  Stabilizers  •  Converters  •  Inverters'), ('fr', 'UPS  •  Stabilisateurs  •  Convertisseurs  •  Onduleurs'), ('ru', 'UPS  •  Stabilizers  •  Converters  •  Inverters')):
     im, d = bg(); brand(d, 80, 90)
     d.text((80, 270), 'Power Protection', font=ImageFont.truetype(B, 76), fill='white')
     d.text((80, 365), 'Made in Türkiye', font=ImageFont.truetype(B, 76), fill=BLUE)
