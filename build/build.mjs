@@ -128,7 +128,7 @@ function header(lang, p) {
   const cats = CAT_ORDER.map((c) => `<a href="${catUrl(lang, c)}">${esc(CATS[c].name[IDX[lang]])}</a>`).join('');
   const link = (href, key, match) => `<a href="${url(lang, href)}"${p === match ? ' aria-current="page"' : ''}>${esc(u(key, lang))}</a>`;
   return `<a class="skip" href="#main">${esc(u('nav.skip', lang))}</a>
-<div class="util"><div class="wrap"><span class="util-l"><bdi dir="ltr">${esc(CONFIG.legalName)}</bdi></span><span class="util-r"><a href="tel:${CONFIG.phone.replace(/\s/g, '')}" dir="ltr">${esc(CONFIG.phone)}</a><a href="mailto:${CONFIG.emailInfo}" dir="ltr">${esc(CONFIG.emailInfo)}</a></span></div></div>
+<div class="util"><div class="wrap"><span class="util-l"><bdi dir="ltr">${esc(CONFIG.legalName)}</bdi></span><span class="util-r"><a href="tel:${CONFIG.phone.replace(/\s/g, '')}" dir="ltr">${esc(CONFIG.phone)}</a><a href="mailto:${CONFIG.emailExport}" dir="ltr" class="mail-x">${esc(CONFIG.emailExport)}</a><a href="mailto:${CONFIG.emailInfo}" dir="ltr" class="mail-i">${esc(CONFIG.emailInfo)}</a></span></div></div>
 <header class="top"><div class="wrap bar">
 <a class="brand" href="${url(lang, '/')}" aria-label="${esc(CONFIG.brand)}">${logoSvg()}<span class="bn">${esc(CONFIG.brand)}<small>${esc(CONFIG.brandSub)}</small></span></a>
 <nav id="nav" class="nav" aria-label="${esc(u('nav.menu', lang))}">
@@ -155,8 +155,8 @@ function footer(lang) {
 <div><h3>${esc(u('nav.contact', lang))}</h3><ul class="plain">
 <li><a href="${telHref(CONFIG.phone)}" dir="ltr">${esc(CONFIG.phone)}</a></li>
 <li><a href="${telHref(CONFIG.mobile)}" dir="ltr">${esc(CONFIG.mobile)}</a></li>
-<li><a href="mailto:${CONFIG.emailInfo}" dir="ltr">${esc(CONFIG.emailInfo)}</a></li>
-<li><a href="mailto:${CONFIG.emailExport}" dir="ltr">${esc(CONFIG.emailExport)}</a></li></ul></div>
+<li><a href="mailto:${CONFIG.emailExport}" dir="ltr" class="mail-x">${esc(CONFIG.emailExport)}</a></li>
+<li><a href="mailto:${CONFIG.emailInfo}" dir="ltr" class="mail-i">${esc(CONFIG.emailInfo)}</a></li></ul></div>
 </div>
 <div class="foot-bottom"><span>© ${new Date().getFullYear()} <bdi dir="ltr">${esc(CONFIG.legalName)}</bdi> · ${esc(u('footer.rights', lang))}</span><span class="soc">${social}</span><a href="#top">${esc(u('footer.top', lang))} ↑</a></div>
 </div></footer>
@@ -204,7 +204,7 @@ function contactBlock(lang) {
   return `${item('contact.tel', `<a href="${telHref(CONFIG.phone)}" dir="ltr">${esc(CONFIG.phone)}</a>`)}
 ${item('contact.mobile', `<a href="${telHref(CONFIG.mobile)}" dir="ltr">${esc(CONFIG.mobile)}</a> · <a href="${wa(lang)}" target="_blank" rel="noopener">${esc(u('cta.whatsapp', lang))}</a>`)}
 ${item('contact.fax', `<span dir="ltr">${esc(CONFIG.fax)}</span>`)}
-${item('contact.email', `<a href="mailto:${CONFIG.emailInfo}" dir="ltr">${esc(CONFIG.emailInfo)}</a><br><a href="mailto:${CONFIG.emailExport}" dir="ltr">${esc(CONFIG.emailExport)}</a>`)}
+${item('contact.email', `<a href="mailto:${CONFIG.emailExport}" dir="ltr" class="mail-x">${esc(CONFIG.emailExport)}</a><br><a href="mailto:${CONFIG.emailInfo}" dir="ltr" class="mail-i">${esc(CONFIG.emailInfo)}</a>`)}
 ${item('contact.address', `<address><bdi dir="ltr">${esc(CONFIG.legalName)}</bdi><br>${addr}</address>`)}
 ${item('contact.hours', esc(u('contact.hours.v', lang)))}
 ${social ? item('contact.social', social) : ''}`;
