@@ -38,6 +38,7 @@ for lang, line in (('ar', 'UPS  •  Stabilizers  •  Converters  •  Inverter
 # ürün başına
 photos = json.load(open(f'{R}/build/photos.json'))
 for slug in photos:
+    if not os.path.exists(f'{R}/assets/img/products/{slug}.webp'): continue  # Faz-1: ürün fotoğrafı yok
     im, d = bg(); brand(d, 60, 50)
     p = Image.open(f'{R}/assets/img/products/{slug}.webp').convert('RGBA')
     box = Image.new('RGBA', (500, 500), (255, 255, 255, 255))

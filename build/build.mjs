@@ -9,11 +9,13 @@ import { F, S, V } from './specdict.mjs';
 import { PRODUCTS, FEATURED } from './products.mjs';
 import { art, logoSvg, sprite, factorySvg, icon, faviconSvg } from './art.mjs';
 import { PAGE_SEO, CAT_TITLE_SUFFIX, PROD_DESC_CTA, FAQ_TITLE, FAQ, fit, organizationSchema, websiteSchema, breadcrumbSchema, faqSchema, itemListSchema, llmsTxt } from './seo.mjs';
-const PHOTOS = JSON.parse(fs.readFileSync(new URL('./photos.json', import.meta.url), 'utf8'));
+const SHOW_PHOTOS = CONFIG.productPhotos === true;
+const PHOTOS = SHOW_PHOTOS ? JSON.parse(fs.readFileSync(new URL('./photos.json', import.meta.url), 'utf8')) : {};
 const CAT_PHOTO = { ups: 'alfa-3000-10-160', stabilizers: 'eta-30000', converters: 'zeta', inverters: 'sigma-industrial', chargers: 'heta', other: 'cabinets-spare-parts' };
 // Ürün fotoğrafı varsa <img>, yoksa vektör yer tutucu
 function photo(p, large = false, slug = p.slug, alt = p.name) {
   const d = PHOTOS[slug];
+  if (!SHOW_PHOTOS) return '';
   if (!d) return art(p, large);
   return `<img class="photo" src="/assets/img/products/${slug}.webp" width="${d[0]}" height="${d[1]}" alt="${esc(alt || '')}"${large ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async">`;
 }
@@ -177,7 +179,7 @@ function faqSection(lang, key) {
 
 function prodCard(p, lang) {
   return `<article class="card prod"><a class="cardlink" href="${prodUrl(lang, p.slug)}" aria-label="${esc(prodName(p))}"></a>
-<div class="card-art">${photo(p, false, p.slug, `${p.name} — ${prodKind(p, lang)}`)}</div>
+${SHOW_PHOTOS ? `<div class="card-art">${photo(p, false, p.slug, `${p.name} — ${prodKind(p, lang)}`)}</div>` : ''}
 <div class="card-body"><span class="tag">${esc(CATS[p.cat].short[IDX[lang]])}</span><h3>${esc(prodName(p))}</h3><p class="kind">${esc(prodKind(p, lang))}</p>${p.range ? `<p class="range" dir="ltr">${esc(p.range)}</p>` : ''}<span class="more">${esc(u('cta.more', lang))} ${arrow(lang)}</span></div></article>`;
 }
 
@@ -213,7 +215,7 @@ function homePage(lang) {
   const ar = arrow(lang);
   const cats = CAT_ORDER.map((c) => {
     const list = byCat(c);
-    return `<a class="catcard" href="${catUrl(lang, c)}"><div class="catart">${photo(list[0], false, CAT_PHOTO[c], CATS[c].name[IDX[lang]])}</div><div class="catinfo"><h3>${esc(CATS[c].name[IDX[lang]])}</h3><p>${esc(CATS[c].desc[IDX[lang]])}</p><span class="more">${list.length} ${esc(u('products.series', lang))} ${ar}</span></div></a>`;
+    return `<a class="catcard" href="${catUrl(lang, c)}">${SHOW_PHOTOS ? `<div class="catart">${photo(list[0], false, CAT_PHOTO[c], CATS[c].name[IDX[lang]])}</div>` : ''}<div class="catinfo"><h3>${esc(CATS[c].name[IDX[lang]])}</h3><p>${esc(CATS[c].desc[IDX[lang]])}</p><span class="more">${list.length} ${esc(u('products.series', lang))} ${ar}</span></div></a>`;
   }).join('');
   const featured = FEATURED.map((s) => prodCard(PRODUCTS.find((p) => p.slug === s), lang)).join('');
   const after = [1, 2, 3, 4, 5, 6].map((i) => `<li>${icon('check')}<span>${esc(u('after.' + i, lang))}</span></li>`).join('');
@@ -222,12 +224,12 @@ function homePage(lang) {
   const refs = REFS.map((r) => `<b>${esc(r)}</b>`).join('');
   const tests = [1, 2, 3].map((i) => `<figure class="test"><blockquote>${esc(u('test.' + i, lang))}</blockquote><figcaption>${esc(u('test.' + i + 'a', lang))}</figcaption></figure>`).join('');
   const body = `
-<section class="hero" id="top"><div class="hero-bg"></div><div class="wrap hero-grid">
+<section class="hero" id="top"><div class="hero-bg"></div><div class="wrap hero-grid${SHOW_PHOTOS ? '' : ' nophoto'}">
 <div class="hero-copy">${eyebrow(esc(u('hero.eyebrow', lang)))}<h1>${u('hero.h1', lang)}</h1><p>${esc(u('hero.p', lang))}</p>
 <div class="actions">${btn(url(lang, '/products/'), u('cta.discover', lang), lang)}<a class="textlink" href="${url(lang, '/about/')}">${esc(u('cta.knowus', lang))} <span>${ar}</span></a></div>
 <div class="proof"><div><strong>${bidi(u('hero.proof1', lang), lang)}</strong><small>${esc(u('hero.proof1s', lang))}</small></div><div class="proofline"></div><div><strong>${bidi(u('hero.proof2', lang), lang)}</strong><small>${esc(u('hero.proof2s', lang))}</small></div></div></div>
-<div class="hero-visual" aria-hidden="true"><div class="hero-art">${photo({ slug: 'alfa-3000-10-160', name: 'ALFA 3000' }, true)}</div>
-<div class="hero-cap"><span>${esc(u('hero.card1b', lang))}</span><span>${esc(u('hero.card2b', lang))}</span></div></div>
+${SHOW_PHOTOS ? `<div class="hero-visual" aria-hidden="true"><div class="hero-art">${photo({ slug: 'alfa-3000-10-160', name: 'ALFA 3000' }, true)}</div>
+<div class="hero-cap"><span>${esc(u('hero.card1b', lang))}</span><span>${esc(u('hero.card2b', lang))}</span></div></div>` : ''}
 </div></section>
 <section class="certstrip"><div class="wrap"><span class="cs-l">${esc(u('sec.certs', lang))}</span><ul>${certs}</ul></div></section>
 <section class="section"><div class="wrap"><div class="section-head"><div>${eyebrow(esc(u('sec.range.eyebrow', lang)), true)}<h2>${u('sec.range.h', lang)}</h2></div><p>${esc(u('sec.range.p', lang))}</p></div>
@@ -273,7 +275,7 @@ function categoryPage(lang, c) {
 ${faqSection(lang, c)}`;
   const list = byCat(c);
   return {
-    title: fit([name + CAT_TITLE_SUFFIX[IDX[lang]], `${name} | ${CONFIG.brand}`, name]), desc: CATS[c].desc[IDX[lang]], body, faq: FAQ[c], og: `/assets/og/${CAT_PHOTO[c]}.jpg`,
+    title: fit([name + CAT_TITLE_SUFFIX[IDX[lang]], `${name} | ${CONFIG.brand}`, name]), desc: CATS[c].desc[IDX[lang]], body, faq: FAQ[c], og: SHOW_PHOTOS ? `/assets/og/${CAT_PHOTO[c]}.jpg` : undefined,
     schema: itemListSchema(lang, name, list, (x) => abs(lang, `/product/${x.slug}/`)),
   };
 }
@@ -284,7 +286,7 @@ function productPage(lang, p) {
   const rel = byCat(p.cat).filter((x) => x.slug !== p.slug).slice(0, 3).map((x) => prodCard(x, lang)).join('');
   const kind = prodKind(p, lang);
   const body = `${pageHead(esc(p.name), esc(kind), lang, [crumbHome(lang), [url(lang, '/products/'), u('products.h1', lang)], [catUrl(lang, p.cat), cat], [null, p.name]])}
-<section class="section"><div class="wrap prod-hero"><div class="prod-art">${PHOTOS[p.slug] ? `<button type="button" class="zoom" data-zoom="/assets/img/products/${p.slug}.webp" data-alt="${esc(p.name)}" data-close="${esc(u('prod.zoomclose', lang))}" aria-label="${esc(u('prod.zoom', lang))}: ${esc(p.name)}">${photo(p, true, p.slug, `${p.name} — ${kind}`)}</button>` : photo(p, true, p.slug, `${p.name} — ${kind}`)}</div>
+<section class="section"><div class="wrap prod-hero${SHOW_PHOTOS ? '' : ' nophoto'}">${SHOW_PHOTOS ? `<div class="prod-art">${PHOTOS[p.slug] ? `<button type="button" class="zoom" data-zoom="/assets/img/products/${p.slug}.webp" data-alt="${esc(p.name)}" data-close="${esc(u('prod.zoomclose', lang))}" aria-label="${esc(u('prod.zoom', lang))}: ${esc(p.name)}">${photo(p, true, p.slug, `${p.name} — ${kind}`)}</button>` : photo(p, true, p.slug, `${p.name} — ${kind}`)}</div>` : ''}
 <div class="prod-sum"><dl class="facts"><div><dt>${esc(u('prod.category', lang))}</dt><dd>${esc(cat)}</dd></div>${p.range ? `<div><dt>${esc(u('prod.range', lang))}</dt><dd dir="ltr">${esc(p.range)}</dd></div>` : ''}</dl>
 <h2 class="mini2">${esc(u('prod.features', lang))}</h2><ul class="checks light">${feats}</ul>
 <div class="actions">${btn(wa(lang, 'prod', p.name + (p.range ? ' ' + p.range : '')), u('cta.askprice', lang), lang, '', true)}<a class="btn dark" href="${sheetHref(p, lang)}" target="_blank" rel="noopener">${esc(u('cta.datasheet', lang))} <span aria-hidden="true">↗</span></a></div></div></div></section>
@@ -308,7 +310,7 @@ ${rel ? `<section class="section"><div class="wrap"><h2 class="h2s">${esc(u('pro
   const titles = [`${head} — ${kind} | ${CONFIG.brand}`, `${head} — ${kind}`];
   if (catShort) titles.push(`${head} — ${catShort} | ${CONFIG.brand}`, `${head} — ${catShort}`);
   titles.push(`${head} | ${CONFIG.brand}`);
-  return { title: fit(titles), desc, body, schema: sched, og: `/assets/og/${p.slug}.jpg` };
+  return { title: fit(titles), desc, body, schema: sched, og: SHOW_PHOTOS ? `/assets/og/${p.slug}.jpg` : undefined };
 }
 
 function servicesPage(lang) {

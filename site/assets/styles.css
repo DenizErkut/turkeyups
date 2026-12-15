@@ -192,3 +192,6 @@ table.spec{border-collapse:collapse;width:100%;font-size:14px;min-width:560px}
 .dots button{width:10px;height:10px;border-radius:50%;border:0;padding:0;background:#c3ccd6;cursor:pointer}
 .dots button[aria-current=true]{background:var(--red);transform:scale(1.25)}
 .chip.dl{background:#fff;color:var(--ink);border:1px solid var(--ink);padding:4px 12px;margin-inline-start:6px}.chip.dl:hover{background:var(--red);border-color:var(--red);color:#fff}
+
+/* Faz-1: ürün fotoğrafı yok */
+.hero-grid.nophoto{grid-template-columns:1fr;max-width:820px}.prod-hero.nophoto{grid-template-columns:1fr;max-width:820px;margin-inline:auto}

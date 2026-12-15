@@ -19,6 +19,7 @@ export const CONFIG = {
     tr: ['Yelken Plaza, Kurtköy Mah., Ankara Cad. No:289/21', 'B Blok Kat:2, Pendik, İstanbul, Türkiye'],
   },
   social: [], // şimdilik gösterilmiyor (hesaplar doğrulanınca doldurulur)
+  productPhotos: false, // Faz-1: ürün fotoğrafları kapalı (yalnızca ürün bilgisi). Geri açmak için true + assets/img/products/*.webp gerekir
   publicLangs: ['ar', 'fr'], // herkese açık diller (ilk = varsayılan)
   hiddenLangs: ['tr'], // yalnızca /tr/ adresinden, indekslenmez
   geo: { lat: 40.8963, lon: 29.2297 }, // Pendik/Kurtköy yaklaşık
