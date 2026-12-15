@@ -11,7 +11,7 @@ export const CONFIG = {
   fax: '+90 216 706 32 26',
   mobile: '+90 537 780 01 76',
   whatsapp: '905377800176',
-  indexNowKey: '6ba22725e5f89ecffa96e4347046ff7f',
+  indexNowKey: 'af27028e0b434271a235ecbeeb94333e',
   emailInfo: 'info@ogspower.com',
   emailExport: 'export@ogspower.com',
   addressLines: {
