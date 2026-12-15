@@ -228,7 +228,7 @@ function homePage(lang) {
 <div class="hero-copy">${eyebrow(esc(u('hero.eyebrow', lang)))}<h1>${u('hero.h1', lang)}</h1><p>${esc(u('hero.p', lang))}</p>
 <div class="actions">${btn(url(lang, '/products/'), u('cta.discover', lang), lang)}<a class="textlink" href="${url(lang, '/about/')}">${esc(u('cta.knowus', lang))} <span>${ar}</span></a></div>
 <div class="proof"><div><strong>${bidi(u('hero.proof1', lang), lang)}</strong><small>${esc(u('hero.proof1s', lang))}</small></div><div class="proofline"></div><div><strong>${bidi(u('hero.proof2', lang), lang)}</strong><small>${esc(u('hero.proof2s', lang))}</small></div></div></div>
-${SHOW_PHOTOS ? `<div class="hero-visual" aria-hidden="true"><div class="hero-art">${photo({ slug: 'alfa-3000-10-160', name: 'ALFA 3000' }, true)}</div>
+${SHOW_PHOTOS ? `<div class="hero-visual" aria-hidden="true"><div class="hero-art"><img class="photo" src="/assets/img/hero-products.webp" width="1561" height="1005" alt="${esc(u('hero.card1b', lang))}" fetchpriority="high" decoding="async"></div>
 <div class="hero-cap"><span>${esc(u('hero.card1b', lang))}</span><span>${esc(u('hero.card2b', lang))}</span></div></div>` : ''}
 </div></section>
 <section class="certstrip"><div class="wrap"><span class="cs-l">${esc(u('sec.certs', lang))}</span><ul>${certs}</ul></div></section>
