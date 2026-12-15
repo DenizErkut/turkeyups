@@ -113,7 +113,7 @@ export const RU = new Map([
   ["Hızlı yedek parça", "Быстрые запчасти"],
   ["Yedek parça stoğu depoda hazır.", "Запас запасных частей всегда на складе."],
   ["Sertifikalı kalite", "Сертифицированное качество"],
-  ["CE, SASO, GOST-R, PVOC, SONCAP.", "CE, SASO, GOST-R, PVOC, SONCAP."],
+  ["ISO 9001, ISO 14001, CE, SASO, GOST-R, PVOC, SONCAP.", "ISO 9001, ISO 14001, CE, SASO, GOST-R, PVOC, SONCAP."],
   ["GÜVENİLİR İŞ ORTAKLARI", "НАДЁЖНЫЕ ПАРТНЁРЫ"],
   ["Güvenle çalışan<br><em>güç sistemleri.</em>", "Энергосистемы,<br><em>которым можно доверять.</em>"],
   ["Enerjinin kritik olduğu her yerde iş ortaklarımızla birlikteyiz.", "Везде, где энергия критически важна, мы рядом с нашими партнёрами."],
