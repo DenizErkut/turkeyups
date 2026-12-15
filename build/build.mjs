@@ -11,6 +11,7 @@ import { art, logoSvg, sprite, factorySvg, icon, faviconSvg } from './art.mjs';
 import { PAGE_SEO, CAT_TITLE_SUFFIX, PROD_DESC_CTA, FAQ_TITLE, FAQ, fit, organizationSchema, websiteSchema, breadcrumbSchema, faqSchema, itemListSchema, llmsTxt } from './seo.mjs';
 const SHOW_PHOTOS = CONFIG.productPhotos === true;
 const PHOTOS = SHOW_PHOTOS ? JSON.parse(fs.readFileSync(new URL('./photos.json', import.meta.url), 'utf8')) : {};
+const PHOTOS_XS = SHOW_PHOTOS ? JSON.parse(fs.readFileSync(new URL('./photos-xs.json', import.meta.url), 'utf8')) : {};
 const PHOTOS_SM = SHOW_PHOTOS ? JSON.parse(fs.readFileSync(new URL('./photos-sm.json', import.meta.url), 'utf8')) : {};
 const CAT_PHOTO = { ups: 'alfa-3000-10-160', stabilizers: 'eta-30000', converters: 'zeta', inverters: 'sigma-industrial', chargers: 'heta', other: 'cabinets-spare-parts' };
 // Ürün fotoğrafı varsa <img>, yoksa vektör yer tutucu
@@ -19,7 +20,8 @@ function photo(p, large = false, slug = p.slug, alt = p.name) {
   if (!SHOW_PHOTOS) return '';
   if (!d) return art(p, large);
   const smw = PHOTOS_SM[slug];
-  const set = !large && smw ? ` srcset="/assets/img/products/${slug}-sm.webp ${smw}w, /assets/img/products/${slug}.webp ${d[0]}w" sizes="(max-width: 700px) 60vw, 380px"` : '';
+  const xsw = PHOTOS_XS[slug];
+  const set = !large && smw ? ` srcset="${xsw ? `/assets/img/products/${slug}-xs.webp ${xsw}w, ` : ''}/assets/img/products/${slug}-sm.webp ${smw}w, /assets/img/products/${slug}.webp ${d[0]}w" sizes="(max-width: 700px) 60vw, 380px"` : '';
   return `<img class="photo" src="/assets/img/products/${slug}.webp"${set} width="${d[0]}" height="${d[1]}" alt="${esc(alt || '')}"${large ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async">`;
 }
 
@@ -371,7 +373,7 @@ function layout(lang, p, page) {
   const canonical = abs(lang, p);
   const alts = hidden ? '' : CONFIG.publicLangs.map((l) => `<link rel="alternate" hreflang="${LANG_META[l].hreflang}" href="${abs(l, p)}">`).join('') + `<link rel="alternate" hreflang="x-default" href="${abs(CONFIG.publicLangs[0], p)}">`;
   const pre = (f) => `<link rel="preload" href="/assets/fonts/${f}.woff2" as="font" type="font/woff2" crossorigin>`;
-  const fontPreload = lang === 'ar' ? pre('cairo-arabic') + pre('cairo-latin') : lang === 'ru' ? pre('manrope-cyrillic') + pre('manrope-latin') : pre('manrope-latin') + pre('dmsans-latin');
+  const fontPreload = lang === 'ar' ? pre('cairo-arabic') + pre('cairo-latin') + pre('cairo-latin-ext') : lang === 'ru' ? pre('manrope-cyrillic') + pre('manrope-latin') : pre('manrope-latin') + pre('dmsans-latin');
   const v = CSS_HASH();
   const title = fill(page.title, PARAMS());
   const desc = fill(page.desc, PARAMS());
