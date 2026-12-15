@@ -392,6 +392,13 @@ function layout(lang, p, page) {
 <body class="lang-${lang}">${sprite()}${banner}${header(lang, p)}<main id="main">${page.body}</main>${footer(lang)}<script src="/assets/app.js?v=${v}" defer></script></body></html>`;
 }
 
+// Rusça sayfalarda sayıdan sonra gelen ölçü birimlerini Kiril yazıma çevirir (yalnızca metin düğümleri; etiket, script ve stil dokunulmaz; Kiril içermeyen İngilizce cümleler — ör. katalog sayfası başlıkları — olduğu gibi bırakılır).
+const RU_UNITS = { kVA: 'кВА', kW: 'кВт', VA: 'ВА', Hz: 'Гц', VAC: 'В AC', Vdc: 'В DC', VDC: 'В DC', mm: 'мм', kg: 'кг', dB: 'дБ', Ah: 'А·ч', kV: 'кВ', V: 'В', W: 'Вт', A: 'А' };
+function ruUnits(html) {
+  const re = /(\d)(\s?)(kVA|kW|kV|VAC|VDC|Vdc|VA|Hz|mm|kg|dB|Ah|V|W|A)(?![A-Za-z0-9])/g;
+  return html.split(/(<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<[^>]+>)/).map((part, i) => (i % 2 ? part : (/[Ѐ-ӿ]/.test(part) || !/[a-z]{4,}/.test(part.replace(/Solar/g, '')) ? part.replace(re, (m, d, sp, u) => `${d}${sp || ' '}${RU_UNITS[u]}`) : part))).join('');
+}
+
 // ───────── üretim ─────────
 function write(rel, content) {
   const f = path.join(OUT, rel);
@@ -406,7 +413,8 @@ function emit(lang, p, fn) {
   LAST_CRUMBS = null;
   const page = fn();
   page.crumbs = LAST_CRUMBS;
-  write(`${langPrefix(lang) ? langPrefix(lang).slice(1) + '/' : ''}${p.replace(/^\//, '')}index.html`, layout(lang, p, page));
+  const out = layout(lang, p, page);
+  write(`${langPrefix(lang) ? langPrefix(lang).slice(1) + '/' : ''}${p.replace(/^\//, '')}index.html`, lang === 'ru' ? ruUnits(out) : out);
 }
 
 export function buildAll() {
