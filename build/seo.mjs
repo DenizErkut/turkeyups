@@ -1,7 +1,7 @@
 // SEO + GEO içeriği: sayfa başlık/açıklamaları, SSS (soru-cevap) ve yapılandırılmış veri üreticileri.
 // Girdiler [ar, fr, tr] sırasındadır (dict.mjs ile aynı). /tr/ gizli sürüm yalnızca metin kontrolü içindir.
 import { CONFIG } from './config.mjs';
-import { IDX } from './dict.mjs';
+import { IDX, CERTS } from './dict.mjs';
 import { applyRu } from './ru.mjs';
 
 const pick = (arr, lang) => arr[IDX[lang]];
@@ -11,43 +11,43 @@ export const PAGE_SEO = {
   home: {
     t: ['TURKEY UPS | مصنّع UPS ومنظمات جهد وشواحن بطاريات', 'TURKEY UPS | Onduleurs UPS et stabilisateurs – Turquie', 'TURKEY UPS | UPS, voltaj regülatörü ve akü şarj üreticisi'],
     d: ['مصنّع تركي لأنظمة UPS ومنظمات الجهد ومحوّلات التردد والعاكسات وشواحن البطاريات. خبرة 30 عامًا وتصدير إلى أكثر من 50 دولة ودعم فني 24/7.',
-      'Fabricant turc d\'onduleurs UPS, stabilisateurs de tension, convertisseurs de fréquence, onduleurs et chargeurs de batterie. 30 ans d\'expérience, export dans plus de 50 pays.',
+      'Fabricant turc d\'onduleurs UPS, stabilisateurs, convertisseurs de fréquence et chargeurs de batterie. 30 ans d\'expérience, export dans 50+ pays.',
       'UPS, voltaj regülatörü, frekans konvertörü, inverter ve akü şarj redresörü üreten Türk üretici. 30 yıllık tecrübe, 50\'den fazla ülkeye ihracat, 7/24 teknik destek.'],
   },
   about: {
     t: ['من نحن | TURKEY UPS — إحدى شركات OGS POWER', 'À propos | TURKEY UPS, une entreprise OGS POWER', 'Hakkımızda | TURKEY UPS, bir OGS POWER kuruluşu'],
     d: ['تعرّف على TURKEY UPS إحدى شركات OGS POWER في إسطنبول: رسالتنا ورؤيتنا وخبرتنا في تطوير وتصنيع أنظمة UPS ومنظمات الجهد وإلكترونيات القدرة.',
-      'Découvrez TURKEY UPS, entreprise OGS POWER basée à Istanbul : notre mission, notre vision et notre expertise en UPS, stabilisateurs de tension et électronique de puissance.',
+      'TURKEY UPS, entreprise OGS POWER basée à Istanbul : notre mission, notre vision et notre expertise en UPS, stabilisateurs et électronique de puissance.',
       'İstanbul merkezli OGS POWER kuruluşu TURKEY UPS: misyonumuz, vizyonumuz ve UPS, voltaj regülatörü ve güç elektroniği alanındaki tecrübemiz.'],
   },
   products: {
     t: ['منتجاتنا | UPS ومنظمات جهد وشواحن — TURKEY UPS', 'Nos produits | UPS, stabilisateurs, chargeurs – TURKEY UPS', 'Ürünlerimiz | UPS, regülatör, şarj — TURKEY UPS'],
     d: ['جميع منتجات TURKEY UPS: أنظمة UPS ومنظمات الجهد ومحوّلات التردد والعاكسات ومقوّمات شحن البطاريات والخزائن وقطع الغيار، مع المواصفات الفنية.',
-      'Toute la gamme TURKEY UPS : UPS, stabilisateurs de tension, convertisseurs de fréquence, onduleurs DC/AC, chargeurs de batterie, armoires et pièces, avec fiches techniques.',
+      'Gamme TURKEY UPS : UPS, stabilisateurs, convertisseurs de fréquence, onduleurs DC/AC, chargeurs, armoires et pièces, avec fiches techniques.',
       'TURKEY UPS ürün gamı: UPS, voltaj regülatörü, frekans konvertörü, inverter, akü şarj redresörü, kabin ve yedek parçalar; teknik özelliklerle.'],
   },
   services: {
     t: ['خدماتنا | تركيب وصيانة ودعم فني UPS — TURKEY UPS', 'Services | Installation, maintenance et support UPS', 'Hizmetler | UPS montaj, bakım ve teknik destek'],
     d: ['خدمات TURKEY UPS: دراسة واختيار الجهاز، التركيب والتشغيل، الصيانة الدورية والميدانية، قطع الغيار والدعم الفني على مدار الساعة لأنظمة UPS ومنظمات الجهد.',
-      'Services TURKEY UPS : étude et choix de l\'équipement, installation, mise en service, maintenance préventive et sur site, pièces de rechange et assistance technique 24h/24.',
+      'Services TURKEY UPS : étude et choix, installation, mise en service, maintenance préventive et sur site, pièces de rechange, assistance 24h/24.',
       'TURKEY UPS hizmetleri: ürün seçimi ve etüt, montaj ve devreye alma, periyodik ve yerinde bakım, yedek parça ve 7/24 teknik destek.'],
   },
   catalog: {
     t: ['الكتالوج | جداول المواصفات الفنية — TURKEY UPS', 'Catalogue | Fiches techniques UPS – TURKEY UPS', 'Katalog | Teknik veri föyleri — TURKEY UPS'],
     d: ['كتالوج TURKEY UPS: قائمة بجميع سلاسل UPS ومنظمات الجهد ومحوّلات التردد والعاكسات والشواحن مع نطاق القدرة، واطلبوا ملفات PDF الفنية عبر واتساب.',
-      'Catalogue TURKEY UPS : toutes les séries d\'UPS, stabilisateurs, convertisseurs, onduleurs DC/AC et chargeurs avec plage de puissance ; fiches PDF sur demande par WhatsApp.',
+      'Catalogue TURKEY UPS : séries d\'UPS, stabilisateurs, convertisseurs, onduleurs DC/AC et chargeurs avec plages de puissance ; fiches PDF via WhatsApp.',
       'TURKEY UPS kataloğu: tüm UPS, regülatör, konvertör, inverter ve şarj serileri güç aralıklarıyla; PDF föyleri WhatsApp\'tan isteyin.'],
   },
   contact: {
     t: ['اتصل بنا | اطلب عرض سعر — TURKEY UPS', 'Contact | Demander un devis – TURKEY UPS', 'İletişim | Teklif isteyin — TURKEY UPS'],
     d: ['تواصلوا مع TURKEY UPS في إسطنبول عبر الهاتف أو واتساب +90 537 780 01 76 أو النموذج لطلب عرض سعر على أنظمة UPS ومنظمات الجهد وشواحن البطاريات.',
-      'Contactez TURKEY UPS à Istanbul par téléphone, WhatsApp +90 537 780 01 76 ou formulaire pour un devis sur onduleurs UPS, stabilisateurs de tension et chargeurs de batterie.',
+      'Contactez TURKEY UPS à Istanbul par téléphone, WhatsApp +90 537 780 01 76 ou formulaire pour un devis : UPS, stabilisateurs, chargeurs de batterie.',
       'İstanbul\'daki TURKEY UPS ile telefon, WhatsApp +90 537 780 01 76 veya form üzerinden UPS, regülatör ve akü şarj teklifi için iletişime geçin.'],
   },
   privacy: {
     t: ['الخصوصية وملفات تعريف الارتباط | TURKEY UPS', 'Confidentialité et cookies | TURKEY UPS', 'Gizlilik ve çerezler | TURKEY UPS'],
     d: ['سياسة الخصوصية في موقع TURKEY UPS: لا نستخدم ملفات تتبّع ولا نحفظ بيانات نموذج عرض السعر؛ الرسائل تُرسل عبر واتساب أو البريد الإلكتروني.',
-      'Politique de confidentialité de TURKEY UPS : aucun cookie de suivi, aucune donnée du formulaire de devis n\'est conservée ; les messages passent par WhatsApp ou e-mail.',
+      'Confidentialité TURKEY UPS : aucun cookie de suivi, aucune donnée du formulaire de devis conservée ; messages via WhatsApp ou e-mail.',
       'TURKEY UPS gizlilik politikası: izleme çerezi kullanılmaz, teklif formu verileri saklanmaz; mesajlar WhatsApp veya e-posta ile iletilir.'],
   },
 };
@@ -168,6 +168,7 @@ export function organizationSchema() {
     telephone: CONFIG.phone, email: CONFIG.emailInfo,
     address: { '@type': 'PostalAddress', streetAddress: 'Kurtköy Mah. Ankara Cad. No:289/21, Yelken Plaza', addressLocality: 'Pendik', addressRegion: 'İstanbul', addressCountry: 'TR' },
     contactPoint: [{ '@type': 'ContactPoint', contactType: 'sales', telephone: CONFIG.mobile, email: CONFIG.emailExport, url: `https://wa.me/${CONFIG.whatsapp}` }],
+    hasCertification: CERTS.map((c) => ({ '@type': 'Certification', name: c })),
     knowsAbout: ['Uninterruptible power supply (UPS)', 'Voltage stabilizer', 'Frequency converter', 'Power inverter', 'Battery charger rectifier', 'Modular UPS', 'Solar inverter'],
     ...(CONFIG.social.length ? { sameAs: CONFIG.social.map((s) => s.url) } : {}),
   };
@@ -210,6 +211,7 @@ export function llmsTxt({ cats, products, prodKind, catName, prodPath }) {
 
 Contact: ${CONFIG.phone} · WhatsApp ${CONFIG.mobile} · ${CONFIG.emailInfo} · ${CONFIG.emailExport}
 Address: Yelken Plaza, Kurtköy Mah. Ankara Cad. No:289/21 B Blok Kat:2, Pendik, Istanbul, Türkiye
+Full text of all pages: ${CONFIG.domain}/llms-full.txt
 Quotes: send power requirement, application and quantity via WhatsApp or the contact form. Prices are provided on request; no public price list.
 
 ${L('ar', 'العربية (Arabic)', 'الموقع الرئيسي باللغة العربية.', { home: 'الرئيسية', about: 'من نحن', products: 'المنتجات', services: 'الخدمات', catalog: 'الكتالوج', contact: 'اتصل بنا', cats: 'الفئات', prods: 'المنتجات' })}

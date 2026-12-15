@@ -228,7 +228,7 @@ function homePage(lang) {
 <div class="hero-copy">${eyebrow(esc(u('hero.eyebrow', lang)))}<h1>${u('hero.h1', lang)}</h1><p>${esc(u('hero.p', lang))}</p>
 <div class="actions">${btn(url(lang, '/products/'), u('cta.discover', lang), lang)}<a class="textlink" href="${url(lang, '/about/')}">${esc(u('cta.knowus', lang))} <span>${ar}</span></a></div>
 <div class="proof"><div><strong>${bidi(u('hero.proof1', lang), lang)}</strong><small>${esc(u('hero.proof1s', lang))}</small></div><div class="proofline"></div><div><strong>${bidi(u('hero.proof2', lang), lang)}</strong><small>${esc(u('hero.proof2s', lang))}</small></div></div></div>
-${SHOW_PHOTOS ? `<div class="hero-visual" aria-hidden="true"><div class="hero-art"><img class="photo" src="/assets/img/hero-products.webp" width="1561" height="1005" alt="${esc(u('hero.card1b', lang))}" fetchpriority="high" decoding="async"></div>
+${SHOW_PHOTOS ? `<div class="hero-visual" aria-hidden="true"><div class="hero-art"><img class="photo" src="/assets/img/hero-products.webp" srcset="/assets/img/hero-products-900.webp 900w, /assets/img/hero-products.webp 1561w" sizes="(max-width: 900px) 92vw, 640px" width="1561" height="1005" alt="${esc(u('hero.card1b', lang))}" fetchpriority="high" decoding="async"></div>
 <div class="hero-cap"><span>${esc(u('hero.card1b', lang))}</span><span>${esc(u('hero.card2b', lang))}</span></div></div>` : ''}
 </div></section>
 <section class="certstrip"><div class="wrap"><span class="cs-l">${esc(u('sec.certs', lang))}</span><ul>${certs}</ul></div></section>
@@ -409,12 +409,16 @@ function write(rel, content) {
 // Tarayıcı/cihaz dili Fransızca veya Rusçaysa (ve kullanıcı dili elle seçmediyse) Arapça sayfa yerine ilgili dildeki karşılığı açılır.
 const LANG_REDIRECT = `<script>(function(){try{var s=localStorage.getItem('lang');var l=s||((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase();var c=l.indexOf('fr')===0?'fr':l.indexOf('ru')===0?'ru':'';if(c){var a=document.querySelector('link[rel=alternate][hreflang='+c+']');if(a)location.replace(new URL(a.href).pathname+location.search+location.hash)}}catch(e){}})();</script>`;
 
+const PAGE_HASH = new Map();
 function emit(lang, p, fn) {
   LAST_CRUMBS = null;
   const page = fn();
   page.crumbs = LAST_CRUMBS;
   const out = layout(lang, p, page);
-  write(`${langPrefix(lang) ? langPrefix(lang).slice(1) + '/' : ''}${p.replace(/^\//, '')}index.html`, lang === 'ru' ? ruUnits(out) : out);
+  const rel = `${langPrefix(lang) ? langPrefix(lang).slice(1) + '/' : ''}${p.replace(/^\//, '')}index.html`;
+  const final = lang === 'ru' ? ruUnits(out) : out;
+  PAGE_HASH.set(rel, crypto.createHash('sha1').update(final.replace(/\?v=[0-9a-f]+/g, '')).digest('hex').slice(0, 12));
+  write(rel, final);
 }
 
 export function buildAll() {
@@ -440,11 +444,27 @@ export function buildAll() {
   // sitemap (yalnızca herkese açık diller; /tr/ yok)
   const pub = pages.filter((x) => !isHidden(x.lang));
   const paths = [...new Set(pub.map((x) => x.p))];
+  // lastmod: sayfa içeriği (CSS sürüm eki hariç) değiştiyse bugün, değişmediyse önceki tarih. build/lastmod.json depoda tutulur.
   const today = new Date().toISOString().slice(0, 10);
+  const LM_FILE = path.join(path.dirname(fileURLToPath(import.meta.url)), 'lastmod.json');
+  const lm = fs.existsSync(LM_FILE) ? JSON.parse(fs.readFileSync(LM_FILE, 'utf8')) : {};
+  for (const [rel, h] of PAGE_HASH) if (!lm[rel] || lm[rel].h !== h) lm[rel] = { h, d: today };
+  const relOf = (lang, p) => `${langPrefix(lang) ? langPrefix(lang).slice(1) + '/' : ''}${p.replace(/^\//, '')}index.html`;
+  const lastmodOf = (lang, p) => (lm[relOf(lang, p)] || { d: today }).d;
+  fs.writeFileSync(LM_FILE, JSON.stringify(Object.fromEntries(Object.entries(lm).filter(([k]) => PAGE_HASH.has(k)).sort(([a], [b]) => a.localeCompare(b))), null, 1) + '\n');
   write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${paths
-    .flatMap((p) => CONFIG.publicLangs.map((lang) => `<url><loc>${abs(lang, p)}</loc><lastmod>${today}</lastmod>${CONFIG.publicLangs.map((l) => `<xhtml:link rel="alternate" hreflang="${l}" href="${abs(l, p)}"/>`).join('')}<xhtml:link rel="alternate" hreflang="x-default" href="${abs(CONFIG.publicLangs[0], p)}"/></url>`))
+    .flatMap((p) => CONFIG.publicLangs.map((lang) => `<url><loc>${abs(lang, p)}</loc><lastmod>${lastmodOf(lang, p)}</lastmod>${CONFIG.publicLangs.map((l) => `<xhtml:link rel="alternate" hreflang="${l}" href="${abs(l, p)}"/>`).join('')}<xhtml:link rel="alternate" hreflang="x-default" href="${abs(CONFIG.publicLangs[0], p)}"/></url>`))
     .join('\n')}\n</urlset>\n`);
   write('llms.txt', llmsTxt({ cats: CAT_ORDER, products: PRODUCTS, prodKind, catName: (c, l) => CATS[c].name[IDX[l]], prodPath: (x) => `/product/${x.slug}/` }));
+  // llms-full.txt: herkese açık sayfaların düz metni (yapay zekâ okuyucuları için tek dosya)
+  const plain = (h) => h.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<svg[\s\S]*?<\/svg>/g, ' ').replace(/<\/(p|h[1-6]|li|tr|div|section|dt|dd)>/g, '\n').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&#39;|&apos;/g, "'").replace(/&quot;/g, '"').replace(/&nbsp;/g, ' ').replace(/[ \t]+/g, ' ').replace(/ *\n[ \n]*/g, '\n').trim();
+  const fullParts = [`# ${CONFIG.brand} — full text\n\nPlain-text copy of the public pages (Arabic, French, Russian). See /llms.txt for the index.\n`];
+  for (const lang of CONFIG.publicLangs) for (const p of paths) {
+    const h = fs.readFileSync(path.join(OUT, relOf(lang, p)), 'utf8');
+    const m = h.match(/<main[\s\S]*?<\/main>/);
+    if (m) fullParts.push(`\n---\n\n## ${abs(lang, p)}\n\n${plain(m[0])}\n`);
+  }
+  write('llms-full.txt', fullParts.join(''));
   write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${CONFIG.domain}/sitemap.xml\n`);
   return pages;
 }

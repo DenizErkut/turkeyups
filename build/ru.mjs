@@ -560,13 +560,13 @@ export const RU = new Map([
   ["Ürünlerimiz | UPS, regülatör, şarj — TURKEY UPS", "Наша продукция | ИБП, стабилизаторы, зарядные — TURKEY UPS"],
   ["TURKEY UPS ürün gamı: UPS, voltaj regülatörü, frekans konvertörü, inverter, akü şarj redresörü, kabin ve yedek parçalar; teknik özelliklerle.", "Продукция TURKEY UPS: ИБП, стабилизаторы, преобразователи частоты, инверторы, зарядные устройства, шкафы и запчасти — с техническими характеристиками."],
   ["Hizmetler | UPS montaj, bakım ve teknik destek", "Услуги | Монтаж, обслуживание и техподдержка ИБП"],
-  ["TURKEY UPS hizmetleri: ürün seçimi ve etüt, montaj ve devreye alma, periyodik ve yerinde bakım, yedek parça ve 7/24 teknik destek.", "Услуги TURKEY UPS: подбор продукции и обследование, монтаж и пусконаладка, периодическое обслуживание и обслуживание на месте, запасные части и техподдержка 24/7."],
+  ["TURKEY UPS hizmetleri: ürün seçimi ve etüt, montaj ve devreye alma, periyodik ve yerinde bakım, yedek parça ve 7/24 teknik destek.", "Услуги TURKEY UPS: подбор и обследование, монтаж и пусконаладка, плановое и выездное обслуживание, запчасти и техподдержка 24/7."],
   ["Katalog | Teknik veri föyleri — TURKEY UPS", "Каталог | Технические описания — TURKEY UPS"],
-  ["TURKEY UPS kataloğu: tüm UPS, regülatör, konvertör, inverter ve şarj serileri güç aralıklarıyla; PDF föyleri WhatsApp'tan isteyin.", "Каталог TURKEY UPS: все серии ИБП, стабилизаторов, преобразователей, инверторов и зарядных устройств с диапазонами мощности; PDF-описания запрашивайте в WhatsApp."],
+  ["TURKEY UPS kataloğu: tüm UPS, regülatör, konvertör, inverter ve şarj serileri güç aralıklarıyla; PDF föyleri WhatsApp'tan isteyin.", "Каталог TURKEY UPS: серии ИБП, стабилизаторов, преобразователей, инверторов и зарядных устройств с диапазонами мощности; PDF — через WhatsApp."],
   ["İletişim | Teklif isteyin — TURKEY UPS", "Контакты | Запросить предложение — TURKEY UPS"],
-  ["İstanbul'daki TURKEY UPS ile telefon, WhatsApp +90 537 780 01 76 veya form üzerinden UPS, regülatör ve akü şarj teklifi için iletişime geçin.", "Свяжитесь с TURKEY UPS в Стамбуле по телефону, WhatsApp +90 537 780 01 76 или через форму, чтобы получить предложение на ИБП, стабилизаторы и зарядные устройства."],
+  ["İstanbul'daki TURKEY UPS ile telefon, WhatsApp +90 537 780 01 76 veya form üzerinden UPS, regülatör ve akü şarj teklifi için iletişime geçin.", "Свяжитесь с TURKEY UPS в Стамбуле: телефон, WhatsApp +90 537 780 01 76 или форма — предложение на ИБП, стабилизаторы и зарядные устройства."],
   ["Gizlilik ve çerezler | TURKEY UPS", "Конфиденциальность и cookie | TURKEY UPS"],
-  ["TURKEY UPS gizlilik politikası: izleme çerezi kullanılmaz, teklif formu verileri saklanmaz; mesajlar WhatsApp veya e-posta ile iletilir.", "Политика конфиденциальности TURKEY UPS: cookie для отслеживания не используются, данные формы запроса не сохраняются; сообщения передаются через WhatsApp или e-mail."],
+  ["TURKEY UPS gizlilik politikası: izleme çerezi kullanılmaz, teklif formu verileri saklanmaz; mesajlar WhatsApp veya e-posta ile iletilir.", "Конфиденциальность TURKEY UPS: cookie для отслеживания не используются, данные формы не сохраняются; сообщения идут через WhatsApp или e-mail."],
   ["TURKEY UPS'ten teklif isteyin.", "Запросите предложение у TURKEY UPS."],
 ]);
 
