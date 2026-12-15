@@ -19,7 +19,7 @@ export const CONFIG = {
     tr: ['Yelken Plaza, Kurtköy Mah., Ankara Cad. No:289/21', 'B Blok Kat:2, Pendik, İstanbul, Türkiye'],
   },
   social: [], // şimdilik gösterilmiyor (hesaplar doğrulanınca doldurulur)
-  productPhotos: false, // Faz-1: ürün fotoğrafları kapalı (yalnızca ürün bilgisi). Geri açmak için true + assets/img/products/*.webp gerekir
+  productPhotos: true, // Innovasis tabanlı, OGS logolu ürün fotoğrafları (logosuz/markasız); lambda, lota, kappa, cabinets-spare-parts için fotoğraf yok (vektör yer tutucu)
   publicLangs: ['ar', 'fr'], // herkese açık diller (ilk = varsayılan)
   hiddenLangs: ['tr'], // yalnızca /tr/ adresinden, indekslenmez
   geo: { lat: 40.8963, lon: 29.2297 }, // Pendik/Kurtköy yaklaşık
