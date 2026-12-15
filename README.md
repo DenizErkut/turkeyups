@@ -39,7 +39,7 @@ Sunucu tarafı yok; form mesajı hazırlar, WhatsApp (`+90 537 780 01 76`) veya 
 
 ## Ürün fotoğrafları
 
-Ürün fotoğrafları (`assets/img/products`) Innovasis görsellerinden türetilmiştir: marka/model yazıları temizlenmiş, OGS logosu eklenmiştir. Lota ve kappa kullanıcının sağladığı görsellerden (damga/marka temizlenmiş, OGS logolu), cabinets-spare-parts ise kodla çizilmiş render. Fotoğrafı olmayan tek ürün: lambda.
+Ürün fotoğrafları (`assets/img/products`) Innovasis görsellerinden türetilmiştir: marka/model yazıları temizlenmiş, OGS logosu eklenmiştir. Lambda, lota ve kappa kullanıcının sağladığı görsellerden (damga/marka temizlenmiş, OGS logolu), cabinets-spare-parts ise kodla çizilmiş render. Tüm ürünlerin fotoğrafı vardır.
 
 `assets/img/products/*.webp` dosyaları OGS ürün kataloglarındaki fotoğraflardan kırpılıp optimize edilmiştir (26 ürün). Çoğunun çözünürlüğü düşüktür (kaynak 300–900 px). Yeni/daha net bir fotoğraf eklemek için aynı adla (`<slug>.webp`) dosyayı değiştirip `build/photos.json` içine boyutunu yazın; fotoğrafı olmayan ürün otomatik olarak vektör yer tutucuya döner.
 
