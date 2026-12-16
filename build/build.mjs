@@ -415,13 +415,17 @@ function write(rel, content) {
 const LANG_REDIRECT = `<script>(function(){try{var s=localStorage.getItem('lang');var l=s||((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase();var c=l.indexOf('fr')===0?'fr':l.indexOf('ru')===0?'ru':'';if(c){var a=document.querySelector('link[rel=alternate][hreflang='+c+']');if(a)location.replace(new URL(a.href).pathname+location.search+location.hash)}}catch(e){}})();</script>`;
 
 const PAGE_HASH = new Map();
+// Görsel adresleri değişmez önbellekte (1 yıl) olduğundan içerik özetiyle sürümlenir
+const IMG_V = new Map();
+const imgVer = (u) => { if (!IMG_V.has(u)) { const f = path.join(ROOT, u); IMG_V.set(u, fs.existsSync(f) ? crypto.createHash('md5').update(fs.readFileSync(f)).digest('hex').slice(0, 8) : ''); } return IMG_V.get(u); };
+const versionImgs = (html) => html.replace(/(?<=["\s,])(\/assets\/img\/[\w\/.-]+?\.(?:webp|jpg|png))(?=["\s,])/g, (m) => { const v = imgVer(m); return v ? `${m}?v=${v}` : m; });
 function emit(lang, p, fn) {
   LAST_CRUMBS = null;
   const page = fn();
   page.crumbs = LAST_CRUMBS;
   const out = layout(lang, p, page);
   const rel = `${langPrefix(lang) ? langPrefix(lang).slice(1) + '/' : ''}${p.replace(/^\//, '')}index.html`;
-  const final = lang === 'ru' ? ruUnits(out) : out;
+  const final = versionImgs(lang === 'ru' ? ruUnits(out) : out);
   PAGE_HASH.set(rel, crypto.createHash('sha1').update(final.replace(/\?v=[0-9a-f]+/g, '')).digest('hex').slice(0, 12));
   write(rel, final);
 }
