@@ -276,7 +276,7 @@ function productsPage(lang) {
 function categoryPage(lang, c) {
   const name = CATS[c].name[IDX[lang]];
   const body = `${pageHead(esc(name), esc(CATS[c].desc[IDX[lang]]), lang, [crumbHome(lang), [url(lang, '/products/'), u('products.h1', lang)], [null, name]])}
-<section class="section"><div class="wrap"><div class="prod-grid">${byCat(c).map((p) => prodCard(p, lang)).join('')}</div>${CAT_ALIASES[c] ? `<p class="aliases"><b>${esc(u('cat.alias', lang))}:</b> <span dir="ltr">${CAT_ALIASES[c].map(esc).join(' · ')}</span></p>` : ''}</div></section>
+<section class="section"><div class="wrap"><div class="prod-grid">${byCat(c).map((p) => prodCard(p, lang)).join('')}</div>${CAT_ALIASES[c]?.[lang] ? `<p class="aliases"><b>${esc(u('cat.alias', lang))}:</b> <span>${CAT_ALIASES[c][lang].map(esc).join(' · ')}</span></p>` : ''}</div></section>
 ${faqSection(lang, c)}`;
   const list = byCat(c);
   return {

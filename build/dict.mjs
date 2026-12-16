@@ -261,14 +261,214 @@ export const UI = {
 };
 
 // Ürün kategorileri
-// Pazarda sık aranan İngilizce teknik adlar (arama eş anlamlıları); çevrilmez
+// Pazarda sık aranan teknik adlar (arama eş anlamlıları), her dilde yerelleştirilmiş
 export const CAT_ALIASES = {
-  ups: ['Uninterruptible Power Supply', 'Industrial UPS', 'Online UPS', 'Modular UPS', 'Static UPS', 'Three Phase UPS', 'Single Phase UPS', 'Customized UPS'],
-  converters: ['Frequency Converter', 'Industrial Frequency Converter', 'Static Frequency Converter', 'Three Phase Frequency Converter', 'Customized Frequency Converter'],
-  stabilizers: ['Static Voltage Stabilizer', 'Servo Voltage Stabilizer', 'Static Voltage Regulator', 'Servo Voltage Regulator', 'Industrial Voltage Stabilizer', 'Three Phase Voltage Stabilizer'],
-  chargers: ['Battery Charger', 'Battery Charging Rectifier', 'DC Battery Charger', 'Industrial Battery Charger'],
-  inverters: ['Power Inverter', 'Solar Inverter', 'OnGrid Solar Inverter', 'OffGrid Solar Inverter', 'Industrial Inverter'],
-  other: ['Diesel Generator', 'Power Generator', 'Industrial Generator', 'Power Transformer', 'Industrial Transformer', 'VRLA Battery', 'Stationary Battery', 'Battery Cabinets', 'Battery Shelves', 'Distribution Boards', 'UPS Spare Parts'],
+ "ups": {
+  "ar": [
+   "مصدر طاقة غير منقطع",
+   "UPS صناعي",
+   "UPS أونلاين",
+   "UPS معياري",
+   "UPS ثلاثي الطور",
+   "UPS أحادي الطور",
+   "UPS حسب الطلب"
+  ],
+  "fr": [
+   "Alimentation sans interruption",
+   "Onduleur industriel",
+   "Onduleur online",
+   "Onduleur modulaire",
+   "Onduleur triphasé",
+   "Onduleur monophasé",
+   "Onduleur sur mesure"
+  ],
+  "tr": [
+   "Kesintisiz güç kaynağı",
+   "Endüstriyel UPS",
+   "Online UPS",
+   "Modüler UPS",
+   "Üç fazlı UPS",
+   "Tek fazlı UPS",
+   "Özel üretim UPS"
+  ],
+  "ru": [
+   "Источник бесперебойного питания",
+   "Промышленный ИБП",
+   "Онлайн-ИБП",
+   "Модульный ИБП",
+   "Трёхфазный ИБП",
+   "Однофазный ИБП",
+   "ИБП под заказ"
+  ]
+ },
+ "converters": {
+  "ar": [
+   "محوّل تردد",
+   "محوّل تردد صناعي",
+   "محوّل تردد ساكن",
+   "محوّل تردد ثلاثي الطور",
+   "محوّل تردد حسب الطلب"
+  ],
+  "fr": [
+   "Convertisseur de fréquence",
+   "Convertisseur de fréquence industriel",
+   "Convertisseur de fréquence statique",
+   "Convertisseur de fréquence triphasé",
+   "Convertisseur de fréquence sur mesure"
+  ],
+  "tr": [
+   "Frekans konvertörü",
+   "Endüstriyel frekans konvertörü",
+   "Statik frekans konvertörü",
+   "Üç fazlı frekans konvertörü",
+   "Özel üretim frekans konvertörü"
+  ],
+  "ru": [
+   "Преобразователь частоты",
+   "Промышленный преобразователь частоты",
+   "Статический преобразователь частоты",
+   "Трёхфазный преобразователь частоты",
+   "Преобразователь частоты под заказ"
+  ]
+ },
+ "stabilizers": {
+  "ar": [
+   "منظم جهد ساكن",
+   "منظم جهد سيرفو",
+   "منظم جهد صناعي",
+   "منظم جهد ثلاثي الطور",
+   "منظم جهد أوتوماتيكي"
+  ],
+  "fr": [
+   "Stabilisateur de tension statique",
+   "Stabilisateur de tension à servomoteur",
+   "Régulateur de tension statique",
+   "Régulateur de tension servo",
+   "Stabilisateur de tension industriel",
+   "Stabilisateur triphasé"
+  ],
+  "tr": [
+   "Statik voltaj regülatörü",
+   "Servo voltaj regülatörü",
+   "Endüstriyel voltaj regülatörü",
+   "Üç fazlı voltaj regülatörü",
+   "Voltaj stabilizatörü"
+  ],
+  "ru": [
+   "Статический стабилизатор напряжения",
+   "Серво-стабилизатор напряжения",
+   "Промышленный стабилизатор напряжения",
+   "Трёхфазный стабилизатор напряжения"
+  ]
+ },
+ "chargers": {
+  "ar": [
+   "شاحن بطاريات",
+   "مقوّم شحن بطاريات",
+   "شاحن بطاريات تيار مستمر",
+   "شاحن بطاريات صناعي"
+  ],
+  "fr": [
+   "Chargeur de batterie",
+   "Redresseur chargeur de batterie",
+   "Chargeur de batterie DC",
+   "Chargeur de batterie industriel"
+  ],
+  "tr": [
+   "Akü şarj cihazı",
+   "Akü şarj redresörü",
+   "DC akü şarj cihazı",
+   "Endüstriyel akü şarj cihazı"
+  ],
+  "ru": [
+   "Зарядное устройство для аккумуляторов",
+   "Выпрямитель-зарядное устройство",
+   "Промышленное зарядное устройство",
+   "Зарядное устройство постоянного тока"
+  ]
+ },
+ "inverters": {
+  "ar": [
+   "عاكس",
+   "عاكس طاقة",
+   "عاكس شمسي",
+   "عاكس شمسي متصل بالشبكة",
+   "عاكس شمسي مستقل عن الشبكة",
+   "عاكس صناعي"
+  ],
+  "fr": [
+   "Onduleur DC/AC",
+   "Onduleur solaire",
+   "Onduleur solaire raccordé au réseau",
+   "Onduleur solaire autonome",
+   "Onduleur industriel DC/AC"
+  ],
+  "tr": [
+   "İnverter",
+   "Solar inverter",
+   "Şebeke bağlantılı solar inverter",
+   "Şebekeden bağımsız solar inverter",
+   "Endüstriyel inverter"
+  ],
+  "ru": [
+   "Инвертор",
+   "Солнечный инвертор",
+   "Сетевой солнечный инвертор",
+   "Автономный солнечный инвертор",
+   "Промышленный инвертор"
+  ]
+ },
+ "other": {
+  "ar": [
+   "مولد ديزل",
+   "مولد كهرباء",
+   "مولد صناعي",
+   "محوّل قدرة",
+   "محوّل كهربائي صناعي",
+   "بطارية VRLA",
+   "بطارية ثابتة",
+   "خزائن بطاريات",
+   "أرفف بطاريات",
+   "لوحات توزيع",
+   "قطع غيار UPS"
+  ],
+  "fr": [
+   "Groupe électrogène diesel",
+   "Générateur électrique",
+   "Transformateur de puissance",
+   "Transformateur industriel",
+   "Batterie VRLA",
+   "Batterie stationnaire",
+   "Armoires de batteries",
+   "Étagères de batteries",
+   "Tableaux de distribution",
+   "Pièces de rechange UPS"
+  ],
+  "tr": [
+   "Dizel jeneratör",
+   "Güç jeneratörü",
+   "Güç transformatörü",
+   "Endüstriyel transformatör",
+   "VRLA akü",
+   "Stasyoner akü",
+   "Akü kabinleri",
+   "Akü rafları",
+   "Dağıtım panoları",
+   "UPS yedek parçaları"
+  ],
+  "ru": [
+   "Дизель-генератор",
+   "Электрогенератор",
+   "Силовой трансформатор",
+   "Промышленный трансформатор",
+   "Аккумулятор VRLA",
+   "Стационарный аккумулятор",
+   "Батарейные шкафы",
+   "Стеллажи для аккумуляторов",
+   "Распределительные щиты",
+   "Запчасти для ИБП"
+  ]
+ }
 };
 
 export const CATS = {
