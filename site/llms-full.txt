@@ -516,7 +516,7 @@ UPS STIGMA 500
 UPS معياري 3/3 طور لمراكز البيانات الكبيرة
 40–1500 kVA
 اقرأ المزيد ←
-تُبحث أيضًا بهذه الأسماء: مصدر طاقة غير منقطع · UPS صناعي · UPS أونلاين · UPS معياري · UPS ثلاثي الطور · UPS أحادي الطور · UPS حسب الطلب
+تُبحث أيضًا بهذه الأسماء: مصدر طاقة غير منقطع · UPS صناعي · UPS أونلاين · UPS معياري · UPS ثلاثي الطور · UPS أحادي الطور · UPS حسب الطلب · UPS ديناميكي
 أسئلة شائعة
 ما هو UPS (مصدر الطاقة غير المنقطعة)؟ UPS هو مصدر طاقة غير منقطعة يواصل تغذية الأجهزة المتصلة من البطارية عند انقطاع الشبكة أو اضطرابها، كما يحميها من تذبذب الجهد والتشويش. له أنواع منها الأونلاين والتفاعلي والأوفلاين، ويعتمد الاختيار على الحمل ومستوى الحماية المطلوب.
 كيف أحسب مدة التشغيل الاحتياطي لبطاريات UPS؟ تُقدَّر المدة بالساعات تقريبًا = جهد البطاريات (فولت) × السعة الإجمالية (أمبير-ساعة) × الكفاءة ÷ الحمل (واط)، ويمكن اعتبار الكفاءة نحو 80–90%. تتغير المدة الفعلية بعمر البطاريات ودرجة الحرارة وتيار التفريغ؛ لذا اعتمدوا على البيانات الفنية للطراز والبطارية، وأرسلوا لنا حملكم لمساعدتكم في الحساب.
@@ -547,7 +547,7 @@ UPS معياري 3/3 طور لمراكز البيانات الكبيرة
 منظم جهد ساكن (ثايرستور) ثلاثي الطور
 8–4000 kVA
 اقرأ المزيد ←
-تُبحث أيضًا بهذه الأسماء: منظم جهد ساكن · منظم جهد سيرفو · منظم جهد صناعي · منظم جهد ثلاثي الطور · منظم جهد أوتوماتيكي
+تُبحث أيضًا بهذه الأسماء: منظم جهد ساكن · منظم جهد سيرفو · منظم جهد صناعي · منظم جهد ثلاثي الطور · منظم جهد أوتوماتيكي · محوّل جهد ساكن · محوّل جهد سيرفو
 أسئلة شائعة
 ما هو منظم الجهد؟ منظم الجهد جهاز يُبقي جهد الخرج عند قيمته الاسمية عندما ينخفض جهد الشبكة أو يرتفع. من أنواعه السيرفو (بمحرك) والساكن (ثايرستور)، ولا يوفر طاقة احتياطية عند انقطاع الكهرباء.
 ما الفرق بين منظم الجهد السيرفو والساكن (ثايرستور)؟ المنظم السيرفو يستخدم محرّكًا يحرّك محوّلًا متغيّرًا لتصحيح الجهد بدقة وتحمّل عالٍ وتكلفة مناسبة للقدرات الكبيرة، لكن سرعة تصحيحه أقل. أما الساكن فيعتمد على ثايرستورات بلا أجزاء متحركة ويصحّح الجهد خلال أجزاء من الثانية، ويناسب الأحمال الحساسة.
@@ -583,7 +583,7 @@ UPS معياري 3/3 طور لمراكز البيانات الكبيرة
 عاكسات صناعية ثلاثية المستويات (DC/AC)
 10–500 kVA
 اقرأ المزيد ←
-تُبحث أيضًا بهذه الأسماء: عاكس · عاكس طاقة · عاكس شمسي · عاكس شمسي متصل بالشبكة · عاكس شمسي مستقل عن الشبكة · عاكس صناعي
+تُبحث أيضًا بهذه الأسماء: عاكس · عاكس طاقة · عاكس شمسي · عاكس شمسي متصل بالشبكة · عاكس شمسي مستقل عن الشبكة · عاكس صناعي · عاكس منزلي
 أسئلة شائعة
 ما الفرق بين العاكس (Inverter) وUPS؟ العاكس يحوّل التيار المستمر (من البطاريات أو الألواح الشمسية) إلى تيار متناوب. أما UPS فيجمع الشاحن والعاكس ودائرة التحويل لضمان استمرار التغذية عند انقطاع الشبكة. بعض عاكساتنا الشمسية تعمل أيضًا كشاحن للبطاريات.
 ما المقصود بتقنية MPPT في العاكسات الشمسية؟ MPPT هو متتبّع نقطة القدرة القصوى؛ يضبط نقطة تشغيل الألواح الشمسية باستمرار لاستخلاص أكبر قدر ممكن من الطاقة وشحن البطاريات بكفاءة أعلى مقارنة بالشواحن التقليدية. تتوفر هذه التقنية في بعض عاكسات/شواحن SIGMA الشمسية.
@@ -624,7 +624,7 @@ UPS معياري 3/3 طور لمراكز البيانات الكبيرة
 أخرى Batteries
 بطاريات VRLA جافة وبطاريات جر صناعية
 اقرأ المزيد ←
-تُبحث أيضًا بهذه الأسماء: مولد ديزل · مولد كهرباء · مولد صناعي · محوّل قدرة · محوّل كهربائي صناعي · بطارية VRLA · بطارية ثابتة · خزائن بطاريات · أرفف بطاريات · لوحات توزيع · قطع غيار UPS
+تُبحث أيضًا بهذه الأسماء: مولد ديزل · مولد كهرباء · مولد صناعي · محوّل قدرة · محوّل كهربائي صناعي · بطارية VRLA · بطارية ثابتة · خزائن بطاريات · أرفف بطاريات · لوحات توزيع · قطع غيار UPS · مولد محمول · محوّل خافض للجهد · بطارية نيكل-كادميوم · بطارية شمسية · بطارية جيل
 
 ---
 
@@ -2945,7 +2945,7 @@ UPS STIGMA 500
 UPS modulaire 3/3 pour grands data centers
 40–1500 kVA
 En savoir plus →
-Également recherché sous les noms: Alimentation sans interruption · Onduleur industriel · Onduleur online · Onduleur modulaire · Onduleur triphasé · Onduleur monophasé · Onduleur sur mesure
+Également recherché sous les noms: Alimentation sans interruption · Onduleur industriel · Onduleur online · Onduleur modulaire · Onduleur triphasé · Onduleur monophasé · Onduleur sur mesure · Onduleur dynamique
 Questions fréquentes
 Qu'est-ce qu'un UPS (alimentation sans interruption) ? Un UPS est une alimentation sans interruption qui continue d'alimenter les équipements raccordés depuis la batterie lorsque le réseau est coupé ou perturbé ; il les protège aussi des variations de tension et des parasites. Il existe plusieurs types (online, line-interactive, offline) ; le choix dépend de la charge et du niveau de protection requis.
 Comment calculer l'autonomie des batteries d'un UPS ? L'autonomie approximative (en heures) ≈ tension des batteries (V) × capacité totale (Ah) × rendement ÷ charge (W), avec un rendement d'environ 80 à 90 %. La durée réelle varie selon l'âge des batteries, la température et le courant de décharge ; référez-vous aux données techniques du modèle et des batteries, et envoyez-nous votre charge pour vous aider au calcul.
@@ -2976,7 +2976,7 @@ Stabilisateur OMEGA 30000
 Stabilisateur statique (thyristors) triphasé
 8–4000 kVA
 En savoir plus →
-Également recherché sous les noms: Stabilisateur de tension statique · Stabilisateur de tension à servomoteur · Régulateur de tension statique · Régulateur de tension servo · Stabilisateur de tension industriel · Stabilisateur triphasé
+Également recherché sous les noms: Stabilisateur de tension statique · Stabilisateur de tension à servomoteur · Régulateur de tension statique · Régulateur de tension servo · Stabilisateur de tension industriel · Stabilisateur triphasé · Transformateur de tension statique · Transformateur de tension servo
 Questions fréquentes
 Qu'est-ce qu'un stabilisateur de tension ? Un stabilisateur de tension maintient la tension de sortie à sa valeur nominale lorsque la tension du réseau baisse ou monte. Il existe des modèles à servomoteur et statiques (thyristors) ; il ne fournit pas d'énergie de secours en cas de coupure.
 Quelle différence entre stabilisateur à servomoteur et statique (thyristors) ? Le stabilisateur à servomoteur utilise un moteur qui déplace un transformateur variable pour corriger la tension avec précision et robustesse, à coût avantageux pour les fortes puissances, mais avec une vitesse de correction plus faible. Le statique, à thyristors sans pièces mobiles, corrige la tension en quelques millisecondes et convient aux charges sensibles.
@@ -3012,7 +3012,7 @@ Inverter SIGMA
 Onduleurs industriels DC/AC à 3 niveaux
 10–500 kVA
 En savoir plus →
-Également recherché sous les noms: Onduleur DC/AC · Onduleur solaire · Onduleur solaire raccordé au réseau · Onduleur solaire autonome · Onduleur industriel DC/AC
+Également recherché sous les noms: Onduleur DC/AC · Onduleur solaire · Onduleur solaire raccordé au réseau · Onduleur solaire autonome · Onduleur industriel DC/AC · Onduleur domestique
 Questions fréquentes
 Quelle différence entre un onduleur DC/AC (inverter) et un UPS ? Un onduleur DC/AC convertit le courant continu (batteries ou panneaux solaires) en courant alternatif. Un UPS combine chargeur, onduleur et commutation pour assurer la continuité en cas de coupure du réseau. Certains de nos onduleurs solaires font aussi office de chargeur de batterie.
 Que signifie MPPT dans un onduleur solaire ? Le MPPT (suivi du point de puissance maximale) ajuste en continu le point de fonctionnement des panneaux pour extraire un maximum d'énergie et charger les batteries plus efficacement qu'un régulateur classique. Cette technologie est disponible sur certains onduleurs/chargeurs solaires SIGMA.
@@ -3053,7 +3053,7 @@ En savoir plus →
 Autres Batteries
 Batteries VRLA sèches et batteries de traction industrielles
 En savoir plus →
-Également recherché sous les noms: Groupe électrogène diesel · Générateur électrique · Transformateur de puissance · Transformateur industriel · Batterie VRLA · Batterie stationnaire · Armoires de batteries · Étagères de batteries · Tableaux de distribution · Pièces de rechange UPS
+Également recherché sous les noms: Groupe électrogène diesel · Générateur électrique · Transformateur de puissance · Transformateur industriel · Batterie VRLA · Batterie stationnaire · Armoires de batteries · Étagères de batteries · Tableaux de distribution · Pièces de rechange UPS · Groupe électrogène portable · Transformateur abaisseur · Batterie Ni-Cd · Batterie solaire · Batterie GEL
 
 ---
 
@@ -5374,7 +5374,7 @@ E-mail
 Трёхфазный модульный ИБП 3/3 для крупных центров обработки данных
 40–1500 кВА
 Подробнее →
-Также ищут как: Источник бесперебойного питания · Промышленный ИБП · Онлайн-ИБП · Модульный ИБП · Трёхфазный ИБП · Однофазный ИБП · ИБП под заказ
+Также ищут как: Источник бесперебойного питания · Промышленный ИБП · Онлайн-ИБП · Модульный ИБП · Трёхфазный ИБП · Однофазный ИБП · ИБП под заказ · Динамический ИБП
 Часто задаваемые вопросы
 Что такое ИБП (источник бесперебойного питания)? ИБП — источник бесперебойного питания: при отключении или сбое сети он продолжает питать подключённое оборудование от аккумуляторов, а также защищает от скачков напряжения и помех. Бывают online, line-interactive и offline; выбор зависит от нагрузки и требуемой защиты.
 Как рассчитать время автономии ИБП? Ориентировочное время (ч) ≈ напряжение батарей (В) × суммарная ёмкость (А·ч) × КПД ÷ нагрузка (Вт); КПД можно принять около 80–90 %. Фактическое время зависит от возраста батарей, температуры и тока разряда; опирайтесь на технические данные модели и батарей, а для расчёта пришлите нам вашу нагрузку.
@@ -5405,7 +5405,7 @@ E-mail
 Трёхфазный статический (тиристорный) стабилизатор напряжения
 8–4000 кВА
 Подробнее →
-Также ищут как: Статический стабилизатор напряжения · Серво-стабилизатор напряжения · Промышленный стабилизатор напряжения · Трёхфазный стабилизатор напряжения
+Также ищут как: Статический стабилизатор напряжения · Серво-стабилизатор напряжения · Промышленный стабилизатор напряжения · Трёхфазный стабилизатор напряжения · Статический трансформатор напряжения · Серво-трансформатор напряжения
 Часто задаваемые вопросы
 Что такое стабилизатор напряжения? Стабилизатор напряжения поддерживает выходное напряжение на номинальном уровне при понижении или повышении напряжения сети. Бывают серво- (с двигателем) и статические (тиристорные); при отключении сети резервное питание он не обеспечивает.
 В чём разница между серво- и статическим (тиристорным) стабилизатором напряжения? Серво-стабилизатор корректирует напряжение с помощью переменного трансформатора, перемещаемого двигателем, с высокой точностью и стойкостью; он экономичен при больших мощностях, но скорость коррекции ниже. Статический стабилизатор корректирует напряжение за миллисекунды с помощью тиристоров без подвижных частей; подходит для чувствительных нагрузок.
@@ -5441,7 +5441,7 @@ E-mail
 Трёхуровневые промышленные инверторы DC/AC
 10–500 кВА
 Подробнее →
-Также ищут как: Инвертор · Солнечный инвертор · Сетевой солнечный инвертор · Автономный солнечный инвертор · Промышленный инвертор
+Также ищут как: Инвертор · Солнечный инвертор · Сетевой солнечный инвертор · Автономный солнечный инвертор · Промышленный инвертор · Бытовой инвертор
 Часто задаваемые вопросы
 В чём разница между инвертором и ИБП? Инвертор преобразует постоянный ток (от аккумулятора или солнечной панели) в переменный. ИБП объединяет зарядное устройство, инвертор и цепь переключения и обеспечивает непрерывность питания при отключении сети. Часть наших солнечных инверторов одновременно работает как зарядное устройство для аккумуляторов.
 Что означает MPPT в солнечных инверторах? MPPT (отслеживание точки максимальной мощности) непрерывно подстраивает рабочую точку панелей, получая максимум энергии, и заряжает аккумуляторы эффективнее, чем обычные контроллеры заряда. Эта технология есть в части солнечных инверторов/зарядных устройств SIGMA.
@@ -5482,7 +5482,7 @@ E-mail
 Прочее Batteries
 Сухие аккумуляторы VRLA и тяговые промышленные аккумуляторы
 Подробнее →
-Также ищут как: Дизель-генератор · Электрогенератор · Силовой трансформатор · Промышленный трансформатор · Аккумулятор VRLA · Стационарный аккумулятор · Батарейные шкафы · Стеллажи для аккумуляторов · Распределительные щиты · Запчасти для ИБП
+Также ищут как: Дизель-генератор · Электрогенератор · Силовой трансформатор · Промышленный трансформатор · Аккумулятор VRLA · Стационарный аккумулятор · Батарейные шкафы · Стеллажи для аккумуляторов · Распределительные щиты · Запчасти для ИБП · Переносной генератор · Понижающий трансформатор · Никель-кадмиевый аккумулятор · Солнечный аккумулятор · GEL-аккумулятор
 
 ---
 

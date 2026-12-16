@@ -271,7 +271,8 @@ export const CAT_ALIASES = {
    "UPS معياري",
    "UPS ثلاثي الطور",
    "UPS أحادي الطور",
-   "UPS حسب الطلب"
+   "UPS حسب الطلب",
+   "UPS ديناميكي"
   ],
   "fr": [
    "Alimentation sans interruption",
@@ -280,7 +281,8 @@ export const CAT_ALIASES = {
    "Onduleur modulaire",
    "Onduleur triphasé",
    "Onduleur monophasé",
-   "Onduleur sur mesure"
+   "Onduleur sur mesure",
+   "Onduleur dynamique"
   ],
   "tr": [
    "Kesintisiz güç kaynağı",
@@ -289,7 +291,8 @@ export const CAT_ALIASES = {
    "Modüler UPS",
    "Üç fazlı UPS",
    "Tek fazlı UPS",
-   "Özel üretim UPS"
+   "Özel üretim UPS",
+   "Dinamik UPS"
   ],
   "ru": [
    "Источник бесперебойного питания",
@@ -298,7 +301,8 @@ export const CAT_ALIASES = {
    "Модульный ИБП",
    "Трёхфазный ИБП",
    "Однофазный ИБП",
-   "ИБП под заказ"
+   "ИБП под заказ",
+   "Динамический ИБП"
   ]
  },
  "converters": {
@@ -337,7 +341,9 @@ export const CAT_ALIASES = {
    "منظم جهد سيرفو",
    "منظم جهد صناعي",
    "منظم جهد ثلاثي الطور",
-   "منظم جهد أوتوماتيكي"
+   "منظم جهد أوتوماتيكي",
+   "محوّل جهد ساكن",
+   "محوّل جهد سيرفو"
   ],
   "fr": [
    "Stabilisateur de tension statique",
@@ -345,20 +351,26 @@ export const CAT_ALIASES = {
    "Régulateur de tension statique",
    "Régulateur de tension servo",
    "Stabilisateur de tension industriel",
-   "Stabilisateur triphasé"
+   "Stabilisateur triphasé",
+   "Transformateur de tension statique",
+   "Transformateur de tension servo"
   ],
   "tr": [
    "Statik voltaj regülatörü",
    "Servo voltaj regülatörü",
    "Endüstriyel voltaj regülatörü",
    "Üç fazlı voltaj regülatörü",
-   "Voltaj stabilizatörü"
+   "Voltaj stabilizatörü",
+   "Statik voltaj transformatörü",
+   "Servo voltaj transformatörü"
   ],
   "ru": [
    "Статический стабилизатор напряжения",
    "Серво-стабилизатор напряжения",
    "Промышленный стабилизатор напряжения",
-   "Трёхфазный стабилизатор напряжения"
+   "Трёхфазный стабилизатор напряжения",
+   "Статический трансформатор напряжения",
+   "Серво-трансформатор напряжения"
   ]
  },
  "chargers": {
@@ -394,28 +406,32 @@ export const CAT_ALIASES = {
    "عاكس شمسي",
    "عاكس شمسي متصل بالشبكة",
    "عاكس شمسي مستقل عن الشبكة",
-   "عاكس صناعي"
+   "عاكس صناعي",
+   "عاكس منزلي"
   ],
   "fr": [
    "Onduleur DC/AC",
    "Onduleur solaire",
    "Onduleur solaire raccordé au réseau",
    "Onduleur solaire autonome",
-   "Onduleur industriel DC/AC"
+   "Onduleur industriel DC/AC",
+   "Onduleur domestique"
   ],
   "tr": [
    "İnverter",
    "Solar inverter",
    "Şebeke bağlantılı solar inverter",
    "Şebekeden bağımsız solar inverter",
-   "Endüstriyel inverter"
+   "Endüstriyel inverter",
+   "Ev tipi inverter"
   ],
   "ru": [
    "Инвертор",
    "Солнечный инвертор",
    "Сетевой солнечный инвертор",
    "Автономный солнечный инвертор",
-   "Промышленный инвертор"
+   "Промышленный инвертор",
+   "Бытовой инвертор"
   ]
  },
  "other": {
@@ -430,7 +446,12 @@ export const CAT_ALIASES = {
    "خزائن بطاريات",
    "أرفف بطاريات",
    "لوحات توزيع",
-   "قطع غيار UPS"
+   "قطع غيار UPS",
+   "مولد محمول",
+   "محوّل خافض للجهد",
+   "بطارية نيكل-كادميوم",
+   "بطارية شمسية",
+   "بطارية جيل"
   ],
   "fr": [
    "Groupe électrogène diesel",
@@ -442,7 +463,12 @@ export const CAT_ALIASES = {
    "Armoires de batteries",
    "Étagères de batteries",
    "Tableaux de distribution",
-   "Pièces de rechange UPS"
+   "Pièces de rechange UPS",
+   "Groupe électrogène portable",
+   "Transformateur abaisseur",
+   "Batterie Ni-Cd",
+   "Batterie solaire",
+   "Batterie GEL"
   ],
   "tr": [
    "Dizel jeneratör",
@@ -454,7 +480,12 @@ export const CAT_ALIASES = {
    "Akü kabinleri",
    "Akü rafları",
    "Dağıtım panoları",
-   "UPS yedek parçaları"
+   "UPS yedek parçaları",
+   "Portatif jeneratör",
+   "Düşürücü transformatör",
+   "Ni-Cd akü",
+   "Solar akü",
+   "Jel akü"
   ],
   "ru": [
    "Дизель-генератор",
@@ -466,7 +497,12 @@ export const CAT_ALIASES = {
    "Батарейные шкафы",
    "Стеллажи для аккумуляторов",
    "Распределительные щиты",
-   "Запчасти для ИБП"
+   "Запчасти для ИБП",
+   "Переносной генератор",
+   "Понижающий трансформатор",
+   "Никель-кадмиевый аккумулятор",
+   "Солнечный аккумулятор",
+   "GEL-аккумулятор"
   ]
  }
 };
