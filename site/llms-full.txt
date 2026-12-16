@@ -516,7 +516,10 @@ UPS STIGMA 500
 UPS معياري 3/3 طور لمراكز البيانات الكبيرة
 40–1500 kVA
 اقرأ المزيد ←
+تُبحث أيضًا بهذه الأسماء: Uninterruptible Power Supply · Industrial UPS · Online UPS · Modular UPS · Static UPS · Three Phase UPS · Single Phase UPS · Customized UPS
 أسئلة شائعة
+ما هو UPS (مصدر الطاقة غير المنقطعة)؟ UPS هو مصدر طاقة غير منقطعة يواصل تغذية الأجهزة المتصلة من البطارية عند انقطاع الشبكة أو اضطرابها، كما يحميها من تذبذب الجهد والتشويش. له أنواع منها الأونلاين والتفاعلي والأوفلاين، ويعتمد الاختيار على الحمل ومستوى الحماية المطلوب.
+كيف أحسب مدة التشغيل الاحتياطي لبطاريات UPS؟ تُقدَّر المدة بالساعات تقريبًا = جهد البطاريات (فولت) × السعة الإجمالية (أمبير-ساعة) × الكفاءة ÷ الحمل (واط)، ويمكن اعتبار الكفاءة نحو 80–90%. تتغير المدة الفعلية بعمر البطاريات ودرجة الحرارة وتيار التفريغ؛ لذا اعتمدوا على البيانات الفنية للطراز والبطارية، وأرسلوا لنا حملكم لمساعدتكم في الحساب.
 ما الفرق بين UPS أونلاين وخطي تفاعلي وأوفلاين؟ في UPS الأونلاين (التحويل المزدوج) يغذّي العاكس الحمل باستمرار، فلا يوجد زمن تحويل ويبقى الخرج معزولًا عن اضطرابات الشبكة؛ لذلك يناسب الخوادم والمعدات الطبية والصناعية. أما الخطي التفاعلي فيعدّل الجهد ويتحول إلى البطارية عند الانقطاع بزمن تحويل قصير، ويناسب الحواسيب والمعدات المكتبية. والأوفلاين يمرّر الشبكة مباشرة ويتحول عند الانقطاع وهو الأبسط.
 ما الفرق بين UPS بمحوّل وبدون محوّل؟ الأجهزة ذات المحوّل توفّر عزلًا جلفانيًا وتتحمل الأحمال الحثية والظروف القاسية وجودة الشبكة الضعيفة. أما الأجهزة بدون محوّل (بمقوّم IGBT) فهي أخف وزنًا وأصغر حجمًا وأعلى كفاءة وأقل تكلفة، وتناسب بيئات مراكز البيانات والمكاتب.
 كيف أختار قدرة UPS المناسبة؟ اجمع قدرات الأجهزة التي ستغذّيها (بالواط، أو ك.ف.أ مضروبة في معامل القدرة)، وأضف هامشًا للنمو يقارب 20–30%، وتأكد أن قدرة الخرج الفعلية بالكيلوواط تغطي الحمل. ثم حدّد زمن التشغيل المطلوب عند الانقطاع لاختيار سعة البطاريات. للأحمال الكبيرة اختر نظامًا ثلاثي الطور، ويمكننا مساعدتكم بعد دراسة الحمل.
@@ -544,7 +547,9 @@ UPS معياري 3/3 طور لمراكز البيانات الكبيرة
 منظم جهد ساكن (ثايرستور) ثلاثي الطور
 8–4000 kVA
 اقرأ المزيد ←
+تُبحث أيضًا بهذه الأسماء: Static Voltage Stabilizer · Servo Voltage Stabilizer · Static Voltage Regulator · Servo Voltage Regulator · Industrial Voltage Stabilizer · Three Phase Voltage Stabilizer
 أسئلة شائعة
+ما هو منظم الجهد؟ منظم الجهد جهاز يُبقي جهد الخرج عند قيمته الاسمية عندما ينخفض جهد الشبكة أو يرتفع. من أنواعه السيرفو (بمحرك) والساكن (ثايرستور)، ولا يوفر طاقة احتياطية عند انقطاع الكهرباء.
 ما الفرق بين منظم الجهد السيرفو والساكن (ثايرستور)؟ المنظم السيرفو يستخدم محرّكًا يحرّك محوّلًا متغيّرًا لتصحيح الجهد بدقة وتحمّل عالٍ وتكلفة مناسبة للقدرات الكبيرة، لكن سرعة تصحيحه أقل. أما الساكن فيعتمد على ثايرستورات بلا أجزاء متحركة ويصحّح الجهد خلال أجزاء من الثانية، ويناسب الأحمال الحساسة.
 متى أحتاج إلى منظم جهد بدل UPS؟ منظم الجهد يحمي الأجهزة من انخفاض الجهد وارتفاعه وتذبذبه، لكنه لا يوفّر طاقة أثناء الانقطاع الكامل. إذا كانت مشكلتكم تذبذب الجهد فقط فالمنظم كافٍ، وإذا احتجتم إلى استمرار التشغيل عند الانقطاع فاختاروا UPS، وكثيرًا ما يُستخدم الاثنان معًا.
 كيف أحدد قدرة منظم الجهد؟ اجمع قدرة الأجهزة المراد حمايتها بالك.ف.أ وأضف هامشًا مناسبًا. إذا كانت الأحمال محرّكات أو مكيفات أو ضواغط فاحسب تيار الإقلاع الأعلى من التيار العادي. اذكروا نطاق جهد الدخل المتوقع وعدد الأطوار عند طلب السعر.
@@ -559,6 +564,7 @@ UPS معياري 3/3 طور لمراكز البيانات الكبيرة
 محوّل تردد ثلاثي الطور
 10–1000 kVA
 اقرأ المزيد ←
+تُبحث أيضًا بهذه الأسماء: Frequency Converter · Industrial Frequency Converter · Static Frequency Converter · Three Phase Frequency Converter · Customized Frequency Converter
 أسئلة شائعة
 ما هو محوّل التردد ومتى أحتاجه؟ محوّل التردد يحوّل تردد الشبكة (مثل 50 هرتز) إلى تردد آخر (مثل 60 هرتز) أو العكس، ويقدّم خرجًا ثابتًا ومستقرًا. تحتاجه عند تشغيل معدات مصمّمة لتردد مختلف عن شبكة الموقع، كما في التطبيقات الصناعية والبحرية والعسكرية.
 هل يمكن تصنيع محوّلات بجهد وتردد خاصين؟ نعم، نصنّع حسب الطلب جهودًا وترددات وقدرات خاصة وفق احتياج المشروع. أرسلوا لنا جهد وتردد الدخل والخرج والقدرة المطلوبة لنقدّم لكم الحل المناسب.
@@ -577,6 +583,7 @@ UPS معياري 3/3 طور لمراكز البيانات الكبيرة
 عاكسات صناعية ثلاثية المستويات (DC/AC)
 10–500 kVA
 اقرأ المزيد ←
+تُبحث أيضًا بهذه الأسماء: Power Inverter · Solar Inverter · OnGrid Solar Inverter · OffGrid Solar Inverter · Industrial Inverter
 أسئلة شائعة
 ما الفرق بين العاكس (Inverter) وUPS؟ العاكس يحوّل التيار المستمر (من البطاريات أو الألواح الشمسية) إلى تيار متناوب. أما UPS فيجمع الشاحن والعاكس ودائرة التحويل لضمان استمرار التغذية عند انقطاع الشبكة. بعض عاكساتنا الشمسية تعمل أيضًا كشاحن للبطاريات.
 ما المقصود بتقنية MPPT في العاكسات الشمسية؟ MPPT هو متتبّع نقطة القدرة القصوى؛ يضبط نقطة تشغيل الألواح الشمسية باستمرار لاستخلاص أكبر قدر ممكن من الطاقة وشحن البطاريات بكفاءة أعلى مقارنة بالشواحن التقليدية. تتوفر هذه التقنية في بعض عاكسات/شواحن SIGMA الشمسية.
@@ -591,6 +598,7 @@ UPS معياري 3/3 طور لمراكز البيانات الكبيرة
 مقوّمات شحن بطاريات أحادية وثلاثية الطور (نمط التبديل / ثايرستور)
 10–2000 A
 اقرأ المزيد ←
+تُبحث أيضًا بهذه الأسماء: Battery Charger · Battery Charging Rectifier · DC Battery Charger · Industrial Battery Charger
 أسئلة شائعة
 ما هي مقوّمات شحن البطاريات وأين تُستخدم؟ المقوّم الشاحن يحوّل التيار المتناوب إلى مستمر لشحن بنوك البطاريات وتغذية الأحمال المستمرة في آن واحد. يُستخدم في محطات التحويل ومراكز الاتصالات ولوحات التحكم الصناعية وأنظمة الطوارئ، بجهود مستمرة شائعة مثل 12 و24 و48 و110 و220 فولت.
 
@@ -616,6 +624,7 @@ UPS معياري 3/3 طور لمراكز البيانات الكبيرة
 أخرى Batteries
 بطاريات VRLA جافة وبطاريات جر صناعية
 اقرأ المزيد ←
+تُبحث أيضًا بهذه الأسماء: Diesel Generator · Power Generator · Industrial Generator · Power Transformer · Industrial Transformer · VRLA Battery · Stationary Battery · Battery Cabinets · Battery Shelves · Distribution Boards · UPS Spare Parts
 
 ---
 
@@ -2936,7 +2945,10 @@ UPS STIGMA 500
 UPS modulaire 3/3 pour grands data centers
 40–1500 kVA
 En savoir plus →
+Également recherché sous les noms: Uninterruptible Power Supply · Industrial UPS · Online UPS · Modular UPS · Static UPS · Three Phase UPS · Single Phase UPS · Customized UPS
 Questions fréquentes
+Qu'est-ce qu'un UPS (alimentation sans interruption) ? Un UPS est une alimentation sans interruption qui continue d'alimenter les équipements raccordés depuis la batterie lorsque le réseau est coupé ou perturbé ; il les protège aussi des variations de tension et des parasites. Il existe plusieurs types (online, line-interactive, offline) ; le choix dépend de la charge et du niveau de protection requis.
+Comment calculer l'autonomie des batteries d'un UPS ? L'autonomie approximative (en heures) ≈ tension des batteries (V) × capacité totale (Ah) × rendement ÷ charge (W), avec un rendement d'environ 80 à 90 %. La durée réelle varie selon l'âge des batteries, la température et le courant de décharge ; référez-vous aux données techniques du modèle et des batteries, et envoyez-nous votre charge pour vous aider au calcul.
 Quelle différence entre UPS online, line-interactive et offline ? Dans un UPS online (double conversion), l'onduleur alimente en permanence la charge : aucun temps de transfert et une sortie isolée des perturbations du réseau, idéal pour serveurs, équipements médicaux et industriels. Le line-interactive régule la tension et bascule sur batterie en cas de coupure avec un très court temps de transfert, adapté aux ordinateurs et à la bureautique. L'offline laisse passer le réseau et bascule à la coupure : c'est le plus simple.
 Quelle différence entre UPS avec et sans transformateur ? Les UPS à transformateur offrent une isolation galvanique et supportent mieux les charges inductives, les environnements sévères et les réseaux de mauvaise qualité. Les UPS sans transformateur (redresseur IGBT) sont plus légers, plus compacts, plus efficaces et moins coûteux, adaptés aux data centers et aux bureaux.
 Comment choisir la puissance d'un UPS ? Additionnez les puissances des équipements à protéger (en watts, ou kVA multiplié par le facteur de puissance), prévoyez environ 20 à 30 % de marge de croissance et vérifiez que la puissance active de sortie en kW couvre la charge. Définissez ensuite l'autonomie voulue pour dimensionner les batteries. Pour les fortes charges, choisissez un UPS triphasé ; nous pouvons vous aider après étude de la charge.
@@ -2964,7 +2976,9 @@ Stabilisateur OMEGA 30000
 Stabilisateur statique (thyristors) triphasé
 8–4000 kVA
 En savoir plus →
+Également recherché sous les noms: Static Voltage Stabilizer · Servo Voltage Stabilizer · Static Voltage Regulator · Servo Voltage Regulator · Industrial Voltage Stabilizer · Three Phase Voltage Stabilizer
 Questions fréquentes
+Qu'est-ce qu'un stabilisateur de tension ? Un stabilisateur de tension maintient la tension de sortie à sa valeur nominale lorsque la tension du réseau baisse ou monte. Il existe des modèles à servomoteur et statiques (thyristors) ; il ne fournit pas d'énergie de secours en cas de coupure.
 Quelle différence entre stabilisateur à servomoteur et statique (thyristors) ? Le stabilisateur à servomoteur utilise un moteur qui déplace un transformateur variable pour corriger la tension avec précision et robustesse, à coût avantageux pour les fortes puissances, mais avec une vitesse de correction plus faible. Le statique, à thyristors sans pièces mobiles, corrige la tension en quelques millisecondes et convient aux charges sensibles.
 Quand choisir un stabilisateur plutôt qu'un UPS ? Un stabilisateur protège contre les baisses, hausses et fluctuations de tension, mais ne fournit pas d'énergie lors d'une coupure totale. Si votre problème se limite aux variations de tension, il suffit ; si vous devez continuer à fonctionner pendant une coupure, choisissez un UPS. Les deux sont souvent associés.
 Comment dimensionner un stabilisateur de tension ? Additionnez la puissance des équipements à protéger en kVA et prévoyez une marge. Pour des moteurs, climatiseurs ou compresseurs, tenez compte du courant de démarrage, supérieur au courant nominal. Indiquez la plage de tension d'entrée attendue et le nombre de phases dans votre demande.
@@ -2979,6 +2993,7 @@ Convertisseur ZETA
 Convertisseur de fréquence triphasé
 10–1000 kVA
 En savoir plus →
+Également recherché sous les noms: Frequency Converter · Industrial Frequency Converter · Static Frequency Converter · Three Phase Frequency Converter · Customized Frequency Converter
 Questions fréquentes
 Qu'est-ce qu'un convertisseur de fréquence et quand en avoir besoin ? Un convertisseur de fréquence transforme la fréquence du réseau (par exemple 50 Hz) en une autre (par exemple 60 Hz), ou inversement, avec une sortie stable. Il est nécessaire pour alimenter des équipements conçus pour une fréquence différente de celle du site, notamment en applications industrielles, navales et militaires.
 Peut-on fabriquer des convertisseurs à tension et fréquence spécifiques ? Oui, nous fabriquons sur demande des tensions, fréquences et puissances spécifiques selon le projet. Envoyez-nous les tension et fréquence d'entrée et de sortie ainsi que la puissance requise pour une proposition adaptée.
@@ -2997,6 +3012,7 @@ Inverter SIGMA
 Onduleurs industriels DC/AC à 3 niveaux
 10–500 kVA
 En savoir plus →
+Également recherché sous les noms: Power Inverter · Solar Inverter · OnGrid Solar Inverter · OffGrid Solar Inverter · Industrial Inverter
 Questions fréquentes
 Quelle différence entre un onduleur DC/AC (inverter) et un UPS ? Un onduleur DC/AC convertit le courant continu (batteries ou panneaux solaires) en courant alternatif. Un UPS combine chargeur, onduleur et commutation pour assurer la continuité en cas de coupure du réseau. Certains de nos onduleurs solaires font aussi office de chargeur de batterie.
 Que signifie MPPT dans un onduleur solaire ? Le MPPT (suivi du point de puissance maximale) ajuste en continu le point de fonctionnement des panneaux pour extraire un maximum d'énergie et charger les batteries plus efficacement qu'un régulateur classique. Cette technologie est disponible sur certains onduleurs/chargeurs solaires SIGMA.
@@ -3011,6 +3027,7 @@ Chargeur HETA
 Redresseurs-chargeurs de batterie mono et triphasés (découpage / thyristors)
 10–2000 A
 En savoir plus →
+Également recherché sous les noms: Battery Charger · Battery Charging Rectifier · DC Battery Charger · Industrial Battery Charger
 Questions fréquentes
 À quoi servent les redresseurs-chargeurs de batterie ? Le redresseur-chargeur convertit le courant alternatif en courant continu pour charger les parcs de batteries et alimenter simultanément les charges DC. Il est utilisé dans les postes électriques, les télécommunications, les armoires de commande industrielles et les systèmes de secours, avec des tensions continues courantes comme 12, 24, 48, 110 et 220 V.
 
@@ -3036,6 +3053,7 @@ En savoir plus →
 Autres Batteries
 Batteries VRLA sèches et batteries de traction industrielles
 En savoir plus →
+Également recherché sous les noms: Diesel Generator · Power Generator · Industrial Generator · Power Transformer · Industrial Transformer · VRLA Battery · Stationary Battery · Battery Cabinets · Battery Shelves · Distribution Boards · UPS Spare Parts
 
 ---
 
@@ -5356,7 +5374,10 @@ E-mail
 Трёхфазный модульный ИБП 3/3 для крупных центров обработки данных
 40–1500 кВА
 Подробнее →
+Также ищут как: Uninterruptible Power Supply · Industrial UPS · Online UPS · Modular UPS · Static UPS · Three Phase UPS · Single Phase UPS · Customized UPS
 Часто задаваемые вопросы
+Что такое ИБП (источник бесперебойного питания)? ИБП — источник бесперебойного питания: при отключении или сбое сети он продолжает питать подключённое оборудование от аккумуляторов, а также защищает от скачков напряжения и помех. Бывают online, line-interactive и offline; выбор зависит от нагрузки и требуемой защиты.
+Как рассчитать время автономии ИБП? Ориентировочное время (ч) ≈ напряжение батарей (В) × суммарная ёмкость (А·ч) × КПД ÷ нагрузка (Вт); КПД можно принять около 80–90 %. Фактическое время зависит от возраста батарей, температуры и тока разряда; опирайтесь на технические данные модели и батарей, а для расчёта пришлите нам вашу нагрузку.
 В чём разница между online, line-interactive и offline ИБП? В online-ИБП (с двойным преобразованием) инвертор постоянно питает нагрузку: времени переключения нет, а выход изолирован от сетевых помех — подходит для серверов, медицинского и промышленного оборудования. Линейно-интерактивный ИБП корректирует напряжение и при пропадании сети переходит на аккумулятор с коротким временем переключения; подходит для компьютеров и офисной техники. Offline-ИБП пропускает сеть напрямую и включается при отключении; это самый простой тип.
 В чём разница между ИБП с трансформатором и без трансформатора? ИБП с трансформатором обеспечивают гальваническую изоляцию; они более устойчивы к индуктивным нагрузкам, тяжёлым условиям и плохому качеству сети. ИБП без трансформатора (с IGBT-выпрямителем) легче, компактнее, эффективнее и экономичнее; подходят для центров обработки данных и офисов.
 Как выбрать мощность ИБП? Сложите мощность подключаемых устройств (в ваттах или кВА × коэффициент мощности), добавьте запас на рост около 20–30 % и убедитесь, что реальная выходная мощность в кВт покрывает нагрузку. Затем определите ёмкость аккумуляторов исходя из нужного времени резервирования. Для больших нагрузок выбирайте трёхфазную систему; после анализа нагрузки мы можем вам помочь.
@@ -5384,7 +5405,9 @@ E-mail
 Трёхфазный статический (тиристорный) стабилизатор напряжения
 8–4000 кВА
 Подробнее →
+Также ищут как: Static Voltage Stabilizer · Servo Voltage Stabilizer · Static Voltage Regulator · Servo Voltage Regulator · Industrial Voltage Stabilizer · Three Phase Voltage Stabilizer
 Часто задаваемые вопросы
+Что такое стабилизатор напряжения? Стабилизатор напряжения поддерживает выходное напряжение на номинальном уровне при понижении или повышении напряжения сети. Бывают серво- (с двигателем) и статические (тиристорные); при отключении сети резервное питание он не обеспечивает.
 В чём разница между серво- и статическим (тиристорным) стабилизатором напряжения? Серво-стабилизатор корректирует напряжение с помощью переменного трансформатора, перемещаемого двигателем, с высокой точностью и стойкостью; он экономичен при больших мощностях, но скорость коррекции ниже. Статический стабилизатор корректирует напряжение за миллисекунды с помощью тиристоров без подвижных частей; подходит для чувствительных нагрузок.
 Когда вместо ИБП нужен стабилизатор напряжения? Стабилизатор защищает от пониженного, повышенного и нестабильного напряжения, но не обеспечивает питание при полном отключении сети. Если проблема только в колебаниях напряжения, стабилизатора достаточно; если нужно продолжать работу при отключении, выбирайте ИБП. Часто используют оба устройства вместе.
 Как подобрать мощность стабилизатора напряжения? Сложите мощность защищаемых устройств в кВА и добавьте подходящий запас. Для нагрузок вроде двигателей, кондиционеров или компрессоров учитывайте пусковой ток, превышающий номинальный. При запросе предложения укажите ожидаемый диапазон входного напряжения и число фаз.
@@ -5399,6 +5422,7 @@ E-mail
 Трёхфазный преобразователь частоты
 10–1000 кВА
 Подробнее →
+Также ищут как: Frequency Converter · Industrial Frequency Converter · Static Frequency Converter · Three Phase Frequency Converter · Customized Frequency Converter
 Часто задаваемые вопросы
 Что такое преобразователь частоты и когда он нужен? Преобразователь частоты меняет частоту сети (например, 50 Гц) на другую (например, 60 Гц) или наоборот и обеспечивает стабильный выход. Он нужен для питания оборудования, рассчитанного на частоту, отличную от частоты местной сети, особенно в промышленных, морских и военных применениях.
 Можно ли изготовить преобразователь с особым напряжением и частотой? Да, мы изготавливаем значения напряжения, частоты и мощности под конкретный проект. Чтобы мы могли предложить подходящее решение, сообщите входное/выходное напряжение, частоту и необходимую мощность.
@@ -5417,6 +5441,7 @@ E-mail
 Трёхуровневые промышленные инверторы DC/AC
 10–500 кВА
 Подробнее →
+Также ищут как: Power Inverter · Solar Inverter · OnGrid Solar Inverter · OffGrid Solar Inverter · Industrial Inverter
 Часто задаваемые вопросы
 В чём разница между инвертором и ИБП? Инвертор преобразует постоянный ток (от аккумулятора или солнечной панели) в переменный. ИБП объединяет зарядное устройство, инвертор и цепь переключения и обеспечивает непрерывность питания при отключении сети. Часть наших солнечных инверторов одновременно работает как зарядное устройство для аккумуляторов.
 Что означает MPPT в солнечных инверторах? MPPT (отслеживание точки максимальной мощности) непрерывно подстраивает рабочую точку панелей, получая максимум энергии, и заряжает аккумуляторы эффективнее, чем обычные контроллеры заряда. Эта технология есть в части солнечных инверторов/зарядных устройств SIGMA.
@@ -5431,6 +5456,7 @@ E-mail
 Импульсные и тиристорные выпрямители-зарядные устройства для аккумуляторов, одно- и трёхфазные
 10–2000 А
 Подробнее →
+Также ищут как: Battery Charger · Battery Charging Rectifier · DC Battery Charger · Industrial Battery Charger
 Часто задаваемые вопросы
 Что такое выпрямители-зарядные устройства для аккумуляторов и где их применяют? Выпрямитель-зарядное устройство преобразует переменный ток в постоянный, заряжает группы аккумуляторов и одновременно питает нагрузки постоянного тока. Применяется на подстанциях, в телекоммуникациях, промышленных шкафах управления и системах аварийного питания, при распространённых напряжениях постоянного тока — 12, 24, 48, 110 и 220 В.
 
@@ -5456,6 +5482,7 @@ E-mail
 Прочее Batteries
 Сухие аккумуляторы VRLA и тяговые промышленные аккумуляторы
 Подробнее →
+Также ищут как: Diesel Generator · Power Generator · Industrial Generator · Power Transformer · Industrial Transformer · VRLA Battery · Stationary Battery · Battery Cabinets · Battery Shelves · Distribution Boards · UPS Spare Parts
 
 ---
 

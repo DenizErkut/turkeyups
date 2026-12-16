@@ -6,6 +6,7 @@ export const IDX = { ar: 0, fr: 1, tr: 2, ru: 3 };
 
 export const UI = {
   // gezinme
+  'cat.alias': ['تُبحث أيضًا بهذه الأسماء', 'Également recherché sous les noms', 'Şu adlarla da aranır'],
   'nav.home': ['الرئيسية', 'Accueil', 'Ana Sayfa'],
   'nav.about': ['من نحن', 'À propos', 'Hakkımızda'],
   'nav.products': ['المنتجات', 'Produits', 'Ürünler'],
@@ -260,6 +261,16 @@ export const UI = {
 };
 
 // Ürün kategorileri
+// Pazarda sık aranan İngilizce teknik adlar (arama eş anlamlıları); çevrilmez
+export const CAT_ALIASES = {
+  ups: ['Uninterruptible Power Supply', 'Industrial UPS', 'Online UPS', 'Modular UPS', 'Static UPS', 'Three Phase UPS', 'Single Phase UPS', 'Customized UPS'],
+  converters: ['Frequency Converter', 'Industrial Frequency Converter', 'Static Frequency Converter', 'Three Phase Frequency Converter', 'Customized Frequency Converter'],
+  stabilizers: ['Static Voltage Stabilizer', 'Servo Voltage Stabilizer', 'Static Voltage Regulator', 'Servo Voltage Regulator', 'Industrial Voltage Stabilizer', 'Three Phase Voltage Stabilizer'],
+  chargers: ['Battery Charger', 'Battery Charging Rectifier', 'DC Battery Charger', 'Industrial Battery Charger'],
+  inverters: ['Power Inverter', 'Solar Inverter', 'OnGrid Solar Inverter', 'OffGrid Solar Inverter', 'Industrial Inverter'],
+  other: ['Diesel Generator', 'Power Generator', 'Industrial Generator', 'Power Transformer', 'Industrial Transformer', 'VRLA Battery', 'Stationary Battery', 'Battery Cabinets', 'Battery Shelves', 'Distribution Boards', 'UPS Spare Parts'],
+};
+
 export const CATS = {
   ups: {
     name: ['مصادر الطاقة غير المنقطعة (UPS)', 'Onduleurs (UPS)', 'UPS'],

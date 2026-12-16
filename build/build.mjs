@@ -4,7 +4,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { CONFIG, LANG_META, ALL_LANGS } from './config.mjs';
-import { UI, CATS, CAT_ORDER, SERVICES, CERTS, REFS, IDX } from './dict.mjs';
+import { UI, CATS, CAT_ALIASES, CAT_ORDER, SERVICES, CERTS, REFS, IDX } from './dict.mjs';
 import { F, S, V } from './specdict.mjs';
 import { PRODUCTS, FEATURED } from './products.mjs';
 import { art, logoSvg, sprite, factorySvg, icon, faviconSvg } from './art.mjs';
@@ -276,7 +276,7 @@ function productsPage(lang) {
 function categoryPage(lang, c) {
   const name = CATS[c].name[IDX[lang]];
   const body = `${pageHead(esc(name), esc(CATS[c].desc[IDX[lang]]), lang, [crumbHome(lang), [url(lang, '/products/'), u('products.h1', lang)], [null, name]])}
-<section class="section"><div class="wrap"><div class="prod-grid">${byCat(c).map((p) => prodCard(p, lang)).join('')}</div></div></section>
+<section class="section"><div class="wrap"><div class="prod-grid">${byCat(c).map((p) => prodCard(p, lang)).join('')}</div>${CAT_ALIASES[c] ? `<p class="aliases"><b>${esc(u('cat.alias', lang))}:</b> <span dir="ltr">${CAT_ALIASES[c].map(esc).join(' · ')}</span></p>` : ''}</div></section>
 ${faqSection(lang, c)}`;
   const list = byCat(c);
   return {

@@ -2,6 +2,13 @@
 // applyRu() her [ar, fr, tr] girişine 4. öğe olarak Rusçayı ekler (IDX.ru = 3).
 // NOT: Rusça metinler anadili Rusça olan biri tarafından gözden geçirilmelidir.
 export const RU = new Map([
+  ["UPS (kesintisiz güç kaynağı) nedir?", "Что такое ИБП (источник бесперебойного питания)?"],
+  ["UPS, şebeke kesildiğinde veya bozulduğunda bağlı cihazları aküden beslemeye devam eden kesintisiz güç kaynağıdır; ayrıca gerilim dalgalanmalarına ve parazitlere karşı korur. Online, line-interactive ve offline gibi türleri vardır; seçim yüke ve gereken korumaya bağlıdır.", "ИБП — источник бесперебойного питания: при отключении или сбое сети он продолжает питать подключённое оборудование от аккумуляторов, а также защищает от скачков напряжения и помех. Бывают online, line-interactive и offline; выбор зависит от нагрузки и требуемой защиты."],
+  ["UPS akü yedekleme süresi nasıl hesaplanır?", "Как рассчитать время автономии ИБП?"],
+  ["Yaklaşık süre (saat) ≈ akü gerilimi (V) × toplam kapasite (Ah) × verim ÷ yük (W) olarak tahmin edilir; verim için yaklaşık %80–90 alınabilir. Gerçek süre akü yaşına, sıcaklığa ve deşarj akımına göre değişir; kesin değer için modelin ve akünün teknik verilerini kullanın, hesap için yükünüzü bize iletebilirsiniz.", "Ориентировочное время (ч) ≈ напряжение батарей (В) × суммарная ёмкость (А·ч) × КПД ÷ нагрузка (Вт); КПД можно принять около 80–90 %. Фактическое время зависит от возраста батарей, температуры и тока разряда; опирайтесь на технические данные модели и батарей, а для расчёта пришлите нам вашу нагрузку."],
+  ["Voltaj regülatörü (gerilim dengeleyici) nedir?", "Что такое стабилизатор напряжения?"],
+  ["Voltaj regülatörü, şebeke gerilimi düştüğünde veya yükseldiğinde çıkışı nominal değerde tutan cihazdır. Servo (motorlu) ve statik (tristörlü) türleri vardır; enerji kesintisinde yedek güç sağlamaz.", "Стабилизатор напряжения поддерживает выходное напряжение на номинальном уровне при понижении или повышении напряжения сети. Бывают серво- (с двигателем) и статические (тиристорные); при отключении сети резервное питание он не обеспечивает."],
+  ["Şu adlarla da aranır", "Также ищут как"],
   ["UPS", "ИБП (UPS)"],
   ["500 VA'dan 1500 kVA'ya tek ve üç fazlı UPS'ler: line-interactive, online, trafolu/trafosuz ve modüler.", "Однофазные и трёхфазные ИБП от 500 ВА до 1500 кВА: линейно-интерактивные, онлайн, с трансформатором и без, а также модульные."],
   ["Voltaj regülatörleri", "Стабилизаторы напряжения"],

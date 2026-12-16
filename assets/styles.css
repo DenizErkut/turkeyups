@@ -206,3 +206,4 @@ table.spec{border-collapse:collapse;width:100%;font-size:14px;min-width:560px}
 
 .mail-x{font-weight:700;color:#fff}.mail-i{font-weight:400;opacity:.72}.util .mail-x{font-size:13px}.contact-info .mail-x,.info-item .mail-x{font-size:1.12em}
 @media(max-width:700px){.util .mail-i{display:none}.util .wrap{padding-block:6px}}
+.aliases{margin:28px 0 0;font-size:14px;color:#566474}.aliases b{color:#0b1b2e}
