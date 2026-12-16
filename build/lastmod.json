@@ -4,136 +4,148 @@
   "d": "2026-12-15"
  },
  "catalog/index.html": {
-  "h": "6a04fefef20b",
-  "d": "2026-12-15"
+  "h": "fa8cfa81706a",
+  "d": "2026-12-16"
  },
  "contact/index.html": {
-  "h": "48cfa475a2de",
-  "d": "2026-12-15"
+  "h": "9ada5a841a01",
+  "d": "2026-12-16"
  },
  "fr/about/index.html": {
   "h": "25baf4127948",
   "d": "2026-12-15"
  },
  "fr/catalog/index.html": {
-  "h": "27ffc455aae5",
-  "d": "2026-12-15"
+  "h": "c7ac40b29606",
+  "d": "2026-12-16"
  },
  "fr/contact/index.html": {
-  "h": "0a1bee744963",
-  "d": "2026-12-15"
+  "h": "e50745f0394f",
+  "d": "2026-12-16"
  },
  "fr/index.html": {
-  "h": "edcf1214382e",
-  "d": "2026-12-15"
+  "h": "b5cb15c15b45",
+  "d": "2026-12-16"
  },
  "fr/privacy/index.html": {
   "h": "180db1b406db",
   "d": "2026-12-15"
  },
  "fr/product/alfa-100-rack/index.html": {
-  "h": "7ef4739c8927",
-  "d": "2026-12-15"
+  "h": "4cc0639d04e1",
+  "d": "2026-12-16"
  },
  "fr/product/alfa-100/index.html": {
-  "h": "355d955a3f99",
-  "d": "2026-12-15"
+  "h": "78ad1baa3ee0",
+  "d": "2026-12-16"
  },
  "fr/product/alfa-200/index.html": {
-  "h": "3725e1ef1939",
-  "d": "2026-12-15"
+  "h": "111483131a61",
+  "d": "2026-12-16"
  },
  "fr/product/alfa-3000-10-160/index.html": {
-  "h": "050f0dfe3978",
-  "d": "2026-12-15"
+  "h": "d220e1a1e82d",
+  "d": "2026-12-16"
  },
  "fr/product/alfa-3000-200-650/index.html": {
-  "h": "52963478dae1",
-  "d": "2026-12-15"
+  "h": "373cff14dd66",
+  "d": "2026-12-16"
+ },
+ "fr/product/batteries/index.html": {
+  "h": "40f9d991f753",
+  "d": "2026-12-16"
  },
  "fr/product/beta-100/index.html": {
-  "h": "1597d58914b2",
-  "d": "2026-12-15"
+  "h": "6b27392504c7",
+  "d": "2026-12-16"
  },
  "fr/product/beta-200/index.html": {
-  "h": "5db94cd05846",
-  "d": "2026-12-15"
+  "h": "967a147220d2",
+  "d": "2026-12-16"
  },
  "fr/product/cabinets-spare-parts/index.html": {
-  "h": "420c81e5c41d",
-  "d": "2026-12-15"
+  "h": "fab8b9bffe94",
+  "d": "2026-12-16"
  },
  "fr/product/eta-100/index.html": {
-  "h": "10580ab2ace0",
-  "d": "2026-12-15"
+  "h": "73da9c1ba96a",
+  "d": "2026-12-16"
  },
  "fr/product/eta-30000/index.html": {
-  "h": "8ec97871b862",
-  "d": "2026-12-15"
+  "h": "e160abcdfd74",
+  "d": "2026-12-16"
  },
  "fr/product/gama-3000-10-80/index.html": {
-  "h": "db51f75ca388",
-  "d": "2026-12-15"
+  "h": "e4e55593b922",
+  "d": "2026-12-16"
  },
  "fr/product/gama-3000-100-300/index.html": {
-  "h": "14e401a1a5f9",
-  "d": "2026-12-15"
+  "h": "a4ac80609e42",
+  "d": "2026-12-16"
  },
  "fr/product/heta/index.html": {
-  "h": "9dadc71bac3d",
-  "d": "2026-12-15"
+  "h": "60ee523d1b3c",
+  "d": "2026-12-16"
  },
  "fr/product/kappa/index.html": {
-  "h": "58496411a0e8",
-  "d": "2026-12-15"
+  "h": "809c5ee1fa3e",
+  "d": "2026-12-16"
  },
  "fr/product/lambda/index.html": {
-  "h": "793e9601823a",
-  "d": "2026-12-15"
+  "h": "b29ddbae546c",
+  "d": "2026-12-16"
  },
  "fr/product/lota/index.html": {
-  "h": "dda09eda963b",
-  "d": "2026-12-15"
+  "h": "783eb1527ba3",
+  "d": "2026-12-16"
  },
  "fr/product/omega-1000/index.html": {
-  "h": "38ecac42581b",
-  "d": "2026-12-15"
+  "h": "2deae3d7b5cf",
+  "d": "2026-12-16"
  },
  "fr/product/omega-30000/index.html": {
-  "h": "176b94dc2114",
-  "d": "2026-12-15"
+  "h": "21054e4cb747",
+  "d": "2026-12-16"
+ },
+ "fr/product/penta-3000/index.html": {
+  "h": "aeaf5cd930af",
+  "d": "2026-12-16"
+ },
+ "fr/product/reactors/index.html": {
+  "h": "069531f225b0",
+  "d": "2026-12-16"
  },
  "fr/product/sigma-industrial/index.html": {
-  "h": "4dd16b871b58",
-  "d": "2026-12-15"
+  "h": "9e0f2e32d1e1",
+  "d": "2026-12-16"
  },
  "fr/product/sigma-solar/index.html": {
-  "h": "c770c3c0dc31",
-  "d": "2026-12-15"
+  "h": "1863ca8bdb6d",
+  "d": "2026-12-16"
  },
  "fr/product/stigma-10-90/index.html": {
-  "h": "f3697551e0e0",
-  "d": "2026-12-15"
+  "h": "f5e28b8ff166",
+  "d": "2026-12-16"
  },
  "fr/product/stigma-25-200/index.html": {
-  "h": "2a750b9d7f99",
-  "d": "2026-12-15"
+  "h": "64a990e9e02a",
+  "d": "2026-12-16"
  },
  "fr/product/stigma-30-900/index.html": {
-  "h": "505883f3401c",
-  "d": "2026-12-15"
+  "h": "8cd815944a8d",
+  "d": "2026-12-16"
  },
  "fr/product/stigma-40-1500/index.html": {
-  "h": "bf95c0f87562",
-  "d": "2026-12-15"
+  "h": "eb060b068961",
+  "d": "2026-12-16"
  },
- "fr/product/transformers-batteries/index.html": {
-  "h": "8933e3fd6972",
-  "d": "2026-12-15"
+ "fr/product/transformers/index.html": {
+  "h": "247bb7d80aa1",
+  "d": "2026-12-16"
  },
  "fr/product/zeta/index.html": {
-  "h": "bf08ee960bd2",
-  "d": "2026-12-15"
+  "h": "57bb3a3bbce7",
+  "d": "2026-12-16"
  },
  "fr/products/chargers/index.html": {
   "h": "a5dc7a0b3331",
@@ -144,16 +156,16 @@
   "d": "2026-12-15"
  },
  "fr/products/index.html": {
-  "h": "f68eeb593bb8",
-  "d": "2026-12-15"
+  "h": "4a88c78ca027",
+  "d": "2026-12-16"
  },
  "fr/products/inverters/index.html": {
   "h": "4cc725079d13",
   "d": "2026-12-15"
  },
  "fr/products/other/index.html": {
-  "h": "10face2398a0",
-  "d": "2026-12-15"
+  "h": "77c87a81b3c6",
+  "d": "2026-12-16"
  },
  "fr/products/stabilizers/index.html": {
   "h": "52f1db186684",
@@ -168,116 +180,128 @@
   "d": "2026-12-15"
  },
  "index.html": {
-  "h": "90eb585123c6",
-  "d": "2026-12-15"
+  "h": "8e1a4914aced",
+  "d": "2026-12-16"
  },
  "privacy/index.html": {
   "h": "65b5c2a41f00",
   "d": "2026-12-15"
  },
  "product/alfa-100-rack/index.html": {
-  "h": "968e2bbd3334",
-  "d": "2026-12-15"
+  "h": "836019055211",
+  "d": "2026-12-16"
  },
  "product/alfa-100/index.html": {
-  "h": "b2646e74bd77",
-  "d": "2026-12-15"
+  "h": "526cf3491727",
+  "d": "2026-12-16"
  },
  "product/alfa-200/index.html": {
-  "h": "b284a35cf00e",
-  "d": "2026-12-15"
+  "h": "455ddcbd8c00",
+  "d": "2026-12-16"
  },
  "product/alfa-3000-10-160/index.html": {
-  "h": "0601a7189b99",
-  "d": "2026-12-15"
+  "h": "4ce353f5ea34",
+  "d": "2026-12-16"
  },
  "product/alfa-3000-200-650/index.html": {
-  "h": "8eeb1f537a51",
-  "d": "2026-12-15"
+  "h": "5bec292c4f71",
+  "d": "2026-12-16"
+ },
+ "product/batteries/index.html": {
+  "h": "7707e54e1698",
+  "d": "2026-12-16"
  },
  "product/beta-100/index.html": {
-  "h": "2a9acbdf83cb",
-  "d": "2026-12-15"
+  "h": "d0c505af58d5",
+  "d": "2026-12-16"
  },
  "product/beta-200/index.html": {
-  "h": "f91a216d5bec",
-  "d": "2026-12-15"
+  "h": "8dd2191ce43d",
+  "d": "2026-12-16"
  },
  "product/cabinets-spare-parts/index.html": {
-  "h": "5f22d013b962",
-  "d": "2026-12-15"
+  "h": "b0154c300fc4",
+  "d": "2026-12-16"
  },
  "product/eta-100/index.html": {
-  "h": "f04479c5494b",
-  "d": "2026-12-15"
+  "h": "b3e1666e4c3d",
+  "d": "2026-12-16"
  },
  "product/eta-30000/index.html": {
-  "h": "a8599373b249",
-  "d": "2026-12-15"
+  "h": "24cbe19cc91a",
+  "d": "2026-12-16"
  },
  "product/gama-3000-10-80/index.html": {
-  "h": "8d222e2b9b6d",
-  "d": "2026-12-15"
+  "h": "1cbb48b14efb",
+  "d": "2026-12-16"
  },
  "product/gama-3000-100-300/index.html": {
-  "h": "9acbf1b8b996",
-  "d": "2026-12-15"
+  "h": "a13a38412772",
+  "d": "2026-12-16"
  },
  "product/heta/index.html": {
-  "h": "a5734390e372",
-  "d": "2026-12-15"
+  "h": "013c1c73aba2",
+  "d": "2026-12-16"
  },
  "product/kappa/index.html": {
-  "h": "499795c77da2",
-  "d": "2026-12-15"
+  "h": "e73dc191f300",
+  "d": "2026-12-16"
  },
  "product/lambda/index.html": {
-  "h": "bd9b6dcbc64d",
-  "d": "2026-12-15"
+  "h": "4d06a16efad4",
+  "d": "2026-12-16"
  },
  "product/lota/index.html": {
-  "h": "d9dbedee15f7",
-  "d": "2026-12-15"
+  "h": "1e3b28a06b01",
+  "d": "2026-12-16"
  },
  "product/omega-1000/index.html": {
-  "h": "3b0a89eb993c",
-  "d": "2026-12-15"
+  "h": "c706259f1f53",
+  "d": "2026-12-16"
  },
  "product/omega-30000/index.html": {
-  "h": "c1e61181d0c9",
-  "d": "2026-12-15"
+  "h": "be7f43d69158",
+  "d": "2026-12-16"
+ },
+ "product/penta-3000/index.html": {
+  "h": "1b611d8a154b",
+  "d": "2026-12-16"
+ },
+ "product/reactors/index.html": {
+  "h": "c46cfb8eb8c1",
+  "d": "2026-12-16"
  },
  "product/sigma-industrial/index.html": {
-  "h": "2078f18c9ad8",
-  "d": "2026-12-15"
+  "h": "7dc436cf8e25",
+  "d": "2026-12-16"
  },
  "product/sigma-solar/index.html": {
-  "h": "5b9a890a3a30",
-  "d": "2026-12-15"
+  "h": "ed5850d38f9a",
+  "d": "2026-12-16"
  },
  "product/stigma-10-90/index.html": {
-  "h": "072229aaef46",
-  "d": "2026-12-15"
+  "h": "85bd8c2cadbd",
+  "d": "2026-12-16"
  },
  "product/stigma-25-200/index.html": {
-  "h": "b047da61d1b4",
-  "d": "2026-12-15"
+  "h": "b98af7bf7dd4",
+  "d": "2026-12-16"
  },
  "product/stigma-30-900/index.html": {
-  "h": "9daa4309f5e4",
-  "d": "2026-12-15"
+  "h": "d71303b92b7c",
+  "d": "2026-12-16"
  },
  "product/stigma-40-1500/index.html": {
-  "h": "01062a29a399",
-  "d": "2026-12-15"
+  "h": "f06a1b19248a",
+  "d": "2026-12-16"
  },
- "product/transformers-batteries/index.html": {
-  "h": "70c13317920f",
-  "d": "2026-12-15"
+ "product/transformers/index.html": {
+  "h": "80d75278f55f",
+  "d": "2026-12-16"
  },
  "product/zeta/index.html": {
-  "h": "44ccc36ec4de",
-  "d": "2026-12-15"
+  "h": "e50f4d6e6fd3",
+  "d": "2026-12-16"
  },
  "products/chargers/index.html": {
   "h": "8d43bfd5a035",
@@ -288,16 +312,16 @@
   "d": "2026-12-15"
  },
  "products/index.html": {
-  "h": "e87c9428a32e",
-  "d": "2026-12-15"
+  "h": "b2ccc6115847",
+  "d": "2026-12-16"
  },
  "products/inverters/index.html": {
   "h": "a3c28e941db8",
   "d": "2026-12-15"
  },
  "products/other/index.html": {
-  "h": "1922d16271a4",
-  "d": "2026-12-15"
+  "h": "7e8f6e856a3b",
+  "d": "2026-12-16"
  },
  "products/stabilizers/index.html": {
   "h": "7e000944d9f4",
@@ -312,124 +336,136 @@
   "d": "2026-12-15"
  },
  "ru/catalog/index.html": {
-  "h": "5f41615e06a7",
-  "d": "2026-12-15"
+  "h": "9612eaee886d",
+  "d": "2026-12-16"
  },
  "ru/contact/index.html": {
-  "h": "84698b92f277",
-  "d": "2026-12-15"
+  "h": "ae9560a273ac",
+  "d": "2026-12-16"
  },
  "ru/index.html": {
-  "h": "0c721fdb997b",
-  "d": "2026-12-15"
+  "h": "de41991a1e8e",
+  "d": "2026-12-16"
  },
  "ru/privacy/index.html": {
   "h": "87f0b8651c0f",
   "d": "2026-12-15"
  },
  "ru/product/alfa-100-rack/index.html": {
-  "h": "c2f351d550ba",
-  "d": "2026-12-15"
+  "h": "9cafa03b1da2",
+  "d": "2026-12-16"
  },
  "ru/product/alfa-100/index.html": {
-  "h": "84a300e8f7c1",
-  "d": "2026-12-15"
+  "h": "9b09f07c6c97",
+  "d": "2026-12-16"
  },
  "ru/product/alfa-200/index.html": {
-  "h": "32a576386389",
-  "d": "2026-12-15"
+  "h": "2f5789af44a8",
+  "d": "2026-12-16"
  },
  "ru/product/alfa-3000-10-160/index.html": {
-  "h": "dd9885cd1a0f",
-  "d": "2026-12-15"
+  "h": "6d707339b723",
+  "d": "2026-12-16"
  },
  "ru/product/alfa-3000-200-650/index.html": {
-  "h": "361c0c88de7d",
-  "d": "2026-12-15"
+  "h": "af047e35c743",
+  "d": "2026-12-16"
+ },
+ "ru/product/batteries/index.html": {
+  "h": "2e026da68547",
+  "d": "2026-12-16"
  },
  "ru/product/beta-100/index.html": {
-  "h": "58dfb7084d46",
-  "d": "2026-12-15"
+  "h": "344b5cc52379",
+  "d": "2026-12-16"
  },
  "ru/product/beta-200/index.html": {
-  "h": "2aa8f4405f5f",
-  "d": "2026-12-15"
+  "h": "a52794e18e5a",
+  "d": "2026-12-16"
  },
  "ru/product/cabinets-spare-parts/index.html": {
-  "h": "16416442d706",
-  "d": "2026-12-15"
+  "h": "1124170a190a",
+  "d": "2026-12-16"
  },
  "ru/product/eta-100/index.html": {
-  "h": "c22c20248c9d",
-  "d": "2026-12-15"
+  "h": "7663dbbf1266",
+  "d": "2026-12-16"
  },
  "ru/product/eta-30000/index.html": {
-  "h": "c4f53de44ce4",
-  "d": "2026-12-15"
+  "h": "58f66b26ed40",
+  "d": "2026-12-16"
  },
  "ru/product/gama-3000-10-80/index.html": {
-  "h": "24ca4022a03a",
-  "d": "2026-12-15"
+  "h": "35fb5cf81768",
+  "d": "2026-12-16"
  },
  "ru/product/gama-3000-100-300/index.html": {
-  "h": "a56a4a7000c5",
-  "d": "2026-12-15"
+  "h": "b227d9dd3557",
+  "d": "2026-12-16"
  },
  "ru/product/heta/index.html": {
-  "h": "539e9ef70de1",
-  "d": "2026-12-15"
+  "h": "0b290fc24378",
+  "d": "2026-12-16"
  },
  "ru/product/kappa/index.html": {
-  "h": "8b25164a6e02",
-  "d": "2026-12-15"
+  "h": "b3d67600d1ec",
+  "d": "2026-12-16"
  },
  "ru/product/lambda/index.html": {
-  "h": "8c317db8b5b3",
-  "d": "2026-12-15"
+  "h": "48f8cbf84670",
+  "d": "2026-12-16"
  },
  "ru/product/lota/index.html": {
-  "h": "639582913898",
-  "d": "2026-12-15"
+  "h": "2c7686c89380",
+  "d": "2026-12-16"
  },
  "ru/product/omega-1000/index.html": {
-  "h": "e3acc36d345a",
-  "d": "2026-12-15"
+  "h": "b72707819102",
+  "d": "2026-12-16"
  },
  "ru/product/omega-30000/index.html": {
-  "h": "c3b54fb09820",
-  "d": "2026-12-15"
+  "h": "8c13b9cb6ac5",
+  "d": "2026-12-16"
+ },
+ "ru/product/penta-3000/index.html": {
+  "h": "a15ac3836021",
+  "d": "2026-12-16"
+ },
+ "ru/product/reactors/index.html": {
+  "h": "d445fb2e5e6c",
+  "d": "2026-12-16"
  },
  "ru/product/sigma-industrial/index.html": {
-  "h": "892b54893cac",
-  "d": "2026-12-15"
+  "h": "cd287fb4dd74",
+  "d": "2026-12-16"
  },
  "ru/product/sigma-solar/index.html": {
-  "h": "04a052964c28",
-  "d": "2026-12-15"
+  "h": "b1ce9ace3339",
+  "d": "2026-12-16"
  },
  "ru/product/stigma-10-90/index.html": {
-  "h": "bbed09d7503a",
-  "d": "2026-12-15"
+  "h": "d3b95e85e830",
+  "d": "2026-12-16"
  },
  "ru/product/stigma-25-200/index.html": {
-  "h": "b48f7bd55135",
-  "d": "2026-12-15"
+  "h": "24ddcc96b97a",
+  "d": "2026-12-16"
  },
  "ru/product/stigma-30-900/index.html": {
-  "h": "04b43cb68b80",
-  "d": "2026-12-15"
+  "h": "bb59b2ea71a2",
+  "d": "2026-12-16"
  },
  "ru/product/stigma-40-1500/index.html": {
-  "h": "d0e0cc29a9bb",
-  "d": "2026-12-15"
+  "h": "4ade6dfedb01",
+  "d": "2026-12-16"
  },
- "ru/product/transformers-batteries/index.html": {
-  "h": "d18816d4de2e",
-  "d": "2026-12-15"
+ "ru/product/transformers/index.html": {
+  "h": "5f88aa49d461",
+  "d": "2026-12-16"
  },
  "ru/product/zeta/index.html": {
-  "h": "11974f460970",
-  "d": "2026-12-15"
+  "h": "b4a7db5a0180",
+  "d": "2026-12-16"
  },
  "ru/products/chargers/index.html": {
   "h": "c2da7963b0fd",
@@ -440,16 +476,16 @@
   "d": "2026-12-15"
  },
  "ru/products/index.html": {
-  "h": "20efb47c4c93",
-  "d": "2026-12-15"
+  "h": "91b72b161875",
+  "d": "2026-12-16"
  },
  "ru/products/inverters/index.html": {
   "h": "cba0328bbbd2",
   "d": "2026-12-15"
  },
  "ru/products/other/index.html": {
-  "h": "bdcd74352b2e",
-  "d": "2026-12-15"
+  "h": "d06ac89ca215",
+  "d": "2026-12-16"
  },
  "ru/products/stabilizers/index.html": {
   "h": "847ca68b3806",
@@ -472,124 +508,136 @@
   "d": "2026-12-15"
  },
  "tr/catalog/index.html": {
-  "h": "14d884f7c750",
-  "d": "2026-12-15"
+  "h": "cff9f224bd0a",
+  "d": "2026-12-16"
  },
  "tr/contact/index.html": {
-  "h": "0809901dc22a",
-  "d": "2026-12-15"
+  "h": "e6301b9e55eb",
+  "d": "2026-12-16"
  },
  "tr/index.html": {
-  "h": "519c305ef5e8",
-  "d": "2026-12-15"
+  "h": "7de147c81ee1",
+  "d": "2026-12-16"
  },
  "tr/privacy/index.html": {
   "h": "ecad6af8eb39",
   "d": "2026-12-15"
  },
  "tr/product/alfa-100-rack/index.html": {
-  "h": "c3356f329708",
-  "d": "2026-12-15"
+  "h": "30e0874b79c6",
+  "d": "2026-12-16"
  },
  "tr/product/alfa-100/index.html": {
-  "h": "40a97a3ba1eb",
-  "d": "2026-12-15"
+  "h": "bbf2521bbb4f",
+  "d": "2026-12-16"
  },
  "tr/product/alfa-200/index.html": {
-  "h": "56cf01107c7d",
-  "d": "2026-12-15"
+  "h": "27b2c28756b6",
+  "d": "2026-12-16"
  },
  "tr/product/alfa-3000-10-160/index.html": {
-  "h": "2a26574010c5",
-  "d": "2026-12-15"
+  "h": "686df62656c2",
+  "d": "2026-12-16"
  },
  "tr/product/alfa-3000-200-650/index.html": {
-  "h": "b60da9b09158",
-  "d": "2026-12-15"
+  "h": "2e1dfbf33915",
+  "d": "2026-12-16"
+ },
+ "tr/product/batteries/index.html": {
+  "h": "0a1465619090",
+  "d": "2026-12-16"
  },
  "tr/product/beta-100/index.html": {
-  "h": "8576fe421c7e",
-  "d": "2026-12-15"
+  "h": "eaa2f80d6fe9",
+  "d": "2026-12-16"
  },
  "tr/product/beta-200/index.html": {
-  "h": "b8f56829ed55",
-  "d": "2026-12-15"
+  "h": "f0de9689b3a8",
+  "d": "2026-12-16"
  },
  "tr/product/cabinets-spare-parts/index.html": {
-  "h": "1a638d5ea45d",
-  "d": "2026-12-15"
+  "h": "777d7e4914e0",
+  "d": "2026-12-16"
  },
  "tr/product/eta-100/index.html": {
-  "h": "45316c155949",
-  "d": "2026-12-15"
+  "h": "2f46dcd5da88",
+  "d": "2026-12-16"
  },
  "tr/product/eta-30000/index.html": {
-  "h": "802eb78ce336",
-  "d": "2026-12-15"
+  "h": "7160bc1cc209",
+  "d": "2026-12-16"
  },
  "tr/product/gama-3000-10-80/index.html": {
-  "h": "92330fb87057",
-  "d": "2026-12-15"
+  "h": "d2e8a897e8a6",
+  "d": "2026-12-16"
  },
  "tr/product/gama-3000-100-300/index.html": {
-  "h": "a76730ab6489",
-  "d": "2026-12-15"
+  "h": "4bd3ad577f31",
+  "d": "2026-12-16"
  },
  "tr/product/heta/index.html": {
-  "h": "93529ba9ca09",
-  "d": "2026-12-15"
+  "h": "552891c7417e",
+  "d": "2026-12-16"
  },
  "tr/product/kappa/index.html": {
-  "h": "ef6fb1f63651",
-  "d": "2026-12-15"
+  "h": "fb478d3e705a",
+  "d": "2026-12-16"
  },
  "tr/product/lambda/index.html": {
-  "h": "7c74fe85e43e",
-  "d": "2026-12-15"
+  "h": "6725e2e41b38",
+  "d": "2026-12-16"
  },
  "tr/product/lota/index.html": {
-  "h": "803f07446d6e",
-  "d": "2026-12-15"
+  "h": "5b0bf39a3157",
+  "d": "2026-12-16"
  },
  "tr/product/omega-1000/index.html": {
-  "h": "ecb8ff56bf1a",
-  "d": "2026-12-15"
+  "h": "23c9f0d7ae09",
+  "d": "2026-12-16"
  },
  "tr/product/omega-30000/index.html": {
-  "h": "403a9567ddc1",
-  "d": "2026-12-15"
+  "h": "bbb1759d6c69",
+  "d": "2026-12-16"
+ },
+ "tr/product/penta-3000/index.html": {
+  "h": "1636ddd92bb2",
+  "d": "2026-12-16"
+ },
+ "tr/product/reactors/index.html": {
+  "h": "7b64fdce4bae",
+  "d": "2026-12-16"
  },
  "tr/product/sigma-industrial/index.html": {
-  "h": "847d8b0d029e",
-  "d": "2026-12-15"
+  "h": "9d501263716c",
+  "d": "2026-12-16"
  },
  "tr/product/sigma-solar/index.html": {
-  "h": "4e5f9fef4981",
-  "d": "2026-12-15"
+  "h": "cbccad9e94e5",
+  "d": "2026-12-16"
  },
  "tr/product/stigma-10-90/index.html": {
-  "h": "0c822113c9c8",
-  "d": "2026-12-15"
+  "h": "79d8a1c42b0c",
+  "d": "2026-12-16"
  },
  "tr/product/stigma-25-200/index.html": {
-  "h": "5c14c01e5cb3",
-  "d": "2026-12-15"
+  "h": "195589b1f2ee",
+  "d": "2026-12-16"
  },
  "tr/product/stigma-30-900/index.html": {
-  "h": "a2170dc22c97",
-  "d": "2026-12-15"
+  "h": "58e014dba2a1",
+  "d": "2026-12-16"
  },
  "tr/product/stigma-40-1500/index.html": {
-  "h": "7af0c69b969e",
-  "d": "2026-12-15"
+  "h": "a708012510cf",
+  "d": "2026-12-16"
  },
- "tr/product/transformers-batteries/index.html": {
-  "h": "11fcb4440595",
-  "d": "2026-12-15"
+ "tr/product/transformers/index.html": {
+  "h": "f1f70e7a5558",
+  "d": "2026-12-16"
  },
  "tr/product/zeta/index.html": {
-  "h": "30577983c60e",
-  "d": "2026-12-15"
+  "h": "b7f7ea3746a2",
+  "d": "2026-12-16"
  },
  "tr/products/chargers/index.html": {
   "h": "9f63a81938e2",
@@ -600,16 +648,16 @@
   "d": "2026-12-15"
  },
  "tr/products/index.html": {
-  "h": "400ef07a8787",
-  "d": "2026-12-15"
+  "h": "d7a1a548717d",
+  "d": "2026-12-16"
  },
  "tr/products/inverters/index.html": {
   "h": "c99384431360",
   "d": "2026-12-15"
  },
  "tr/products/other/index.html": {
-  "h": "6cb99f71f201",
-  "d": "2026-12-15"
+  "h": "23c407ba3517",
+  "d": "2026-12-16"
  },
  "tr/products/stabilizers/index.html": {
   "h": "527555b7b688",

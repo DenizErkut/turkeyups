@@ -289,7 +289,7 @@ export const CATS = {
   other: {
     name: ['منتجات أخرى', 'Autres produits', 'Diğer ürünler'],
     short: ['أخرى', 'Autres', 'Diğer'],
-    desc: ['خزائن وأرفف بطاريات، قطع غيار وملحقات، محولات وبطاريات لتطبيقات متنوعة.', 'Armoires et étagères de batteries, pièces de rechange et accessoires, transformateurs et batteries pour applications variées.', 'Akü kabinleri ve rafları, yedek parça ve aksesuarlar, çeşitli uygulamalar için trafolar ve aküler.'],
+    desc: ['مولدات ديزل، محوّلات، مفاعلات، بطاريات، خزائن وأرفف بطاريات، وقطع غيار مثل البطاقات الإلكترونية والمكثفات.', 'Groupes électrogènes diesel, transformateurs, réactances, batteries, armoires et étagères de batteries, et pièces de rechange (cartes électroniques, condensateurs).', 'Dizel jeneratörler, trafolar, reaktörler, aküler, akü kabinleri ve rafları ile elektronik kart ve kondansatör gibi yedek parçalar.'],
   },
 };
 export const CAT_ORDER = ['ups', 'stabilizers', 'converters', 'inverters', 'chargers', 'other'];

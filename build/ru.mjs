@@ -568,6 +568,23 @@ export const RU = new Map([
   ["Gizlilik ve çerezler | TURKEY UPS", "Конфиденциальность и cookie | TURKEY UPS"],
   ["TURKEY UPS gizlilik politikası: izleme çerezi kullanılmaz, teklif formu verileri saklanmaz; mesajlar WhatsApp veya e-posta ile iletilir.", "Конфиденциальность TURKEY UPS: cookie для отслеживания не используются, данные формы не сохраняются; сообщения идут через WhatsApp или e-mail."],
   ["TURKEY UPS'ten teklif isteyin.", "Запросите предложение у TURKEY UPS."],
+  ["4 zamanlı, 1500 d/d, su soğutmalı ağır hizmet dizel motor", "4-тактный водоохлаждаемый дизельный двигатель для тяжёлых режимов, 1500 об/мин"],
+  ["4 kutuplu, tek yataklı, fırçasız senkron alternatör", "4-полюсный бесщёточный синхронный генератор на одном подшипнике"],
+  ["Elektrostatik boyalı, kaynaklı çelik şase; şase içinde yakıt deposu ve endüstriyel susturucu", "Сварная стальная рама с электростатической покраской, топливный бак в раме и промышленный глушитель"],
+  ["128×64 grafik LCD ekranlı kontrol paneli; 400 olay kaydı, otomatik test programları, 3 seviyeli şifre", "Панель управления с графическим ЖК-дисплеем 128×64, журнал на 400 событий, автоматические тесты, 3 уровня паролей"],
+  ["Opsiyonel: ses yalıtımlı kabin, otomatik transfer anahtarı (ATS), kesici, römork, harici yakıt deposu, uzaktan izleme", "Опции: шумозащитный кожух, АВР (ATS), автомат, прицеп, внешний топливный бак, дистанционный мониторинг"],
+  ["2 yıl garanti", "Гарантия 2 года"],
+  ["Şönt, hat, motor sürücü ve harmonik filtre reaktörleri", "Шунтирующие, сетевые, моторные и фильтровые реакторы гармоник"],
+  ["Optimum manyetik geçirgenlikli sac nüve; opsiyonel bakır veya alüminyum sargı", "Сердечник из листовой стали с оптимальной магнитной проницаемостью; обмотка медь или алюминий — опция"],
+  ["UK = %2 ve %4 gerilim düşümlü tipler", "Исполнения с падением напряжения UK = 2 % и 4 %"],
+  ["Neme karşı vakumlu verniklenme, sessiz çalışma", "Вакуумная пропитка лаком от влаги, бесшумная работа"],
+  ["CE uyumlu; ISO 9001 kalite yönetim sistemiyle üretim", "Соответствие CE; производство по системе качества ISO 9001"],
+  ["UPS için elektronik kartlar ve kondansatörler", "Электронные платы и конденсаторы для ИБП"],
+  ["Üç fazlı dizel jeneratör grupları, 4000 kVA'ya kadar", "Трёхфазные дизель-генераторные установки до 4000 кВА"],
+  ["Çeşitli trafolar: oto, izolasyon, orta gerilim ve kontrol", "Трансформаторы различного назначения: авто-, разделительные, средневольтные и управления"],
+  ["Çeşitli reaktörler: şönt, hat, motor sürücü ve harmonik filtre reaktörleri", "Реакторы различного назначения: шунтирующие, сетевые, для приводов и фильтров гармоник"],
+  ["Kuru tip VRLA aküler ve endüstriyel çekiş aküleri", "Сухие аккумуляторы VRLA и тяговые промышленные аккумуляторы"],
+  ["Dizel jeneratörler, trafolar, reaktörler, aküler, akü kabinleri ve rafları ile elektronik kart ve kondansatör gibi yedek parçalar.", "Дизель-генераторы, трансформаторы, реакторы, аккумуляторы, шкафы и стеллажи для АКБ, запасные части: электронные платы и конденсаторы."],
 ]);
 
 const SKIP_KEYS = new Set(['feats']); // çeviri değil, özellik anahtarı listeleri

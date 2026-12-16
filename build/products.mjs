@@ -650,22 +650,44 @@ export const PRODUCTS = [
   {
     slug: 'cabinets-spare-parts', cat: 'other', name: 'Cabinets & Spare Parts', range: '',
     kind: ['خزائن وقطع غيار وملحقات', 'Armoires, pièces de rechange et accessoires', 'Kabinler, yedek parça ve aksesuarlar'],
-    feats: ['cabinets', 'custcab', 'spareparts'],
+    feats: ['cabinets', 'custcab', 'spareparts', 'boards'],
     table: null,
   },
   {
-    slug: 'transformers-batteries', cat: 'other', name: 'Transformers & Batteries', range: '',
-    kind: ['محوّلات وبطاريات لتطبيقات متنوعة', 'Transformateurs et batteries pour applications variées', 'Çeşitli uygulamalar için trafolar ve aküler'],
-    feats: ['vrla', 'traction', 'trafos'],
+    slug: 'penta-3000', cat: 'other', name: 'PENTA 3000', range: '≤ 4000 kVA',
+    kind: ['مجموعات مولدات ديزل ثلاثية الطور حتى 4000 ك.ف.أ', 'Groupes électrogènes diesel triphasés jusqu\'à 4000 kVA', 'Üç fazlı dizel jeneratör grupları, 4000 kVA\'ya kadar'],
+    feats: ['pg_engine', 'pg_alt', 'pg_chassis', 'pg_panel', 'pg_opt'],
+    table: null,
+  },
+  {
+    slug: 'transformers', cat: 'other', name: 'Transformers', range: '',
+    kind: ['محوّلات متنوعة: ذاتية وعزل وجهد متوسط وتحكم', 'Transformateurs variés : auto, isolement, moyenne tension et commande', 'Çeşitli trafolar: oto, izolasyon, orta gerilim ve kontrol'],
+    feats: ['trafos', 'warr2'],
+    matrix: {
+      head: ['type', 'application'],
+      rows: [
+        [T('t_auto'), T('a_auto')],
+        [T('t_iso'), T('a_iso')],
+        [T('t_mv'), T('a_mv')],
+        [T('t_ctl'), T('a_ctl')],
+      ],
+    },
+  },
+  {
+    slug: 'reactors', cat: 'other', name: 'Reactors', range: '',
+    kind: ['مفاعلات متنوعة: تحويلية وخطية ولمحركات ومرشحات توافقيات', 'Réactances variées : shunt, de ligne, pour variateurs et filtres d\'harmoniques', 'Çeşitli reaktörler: şönt, hat, motor sürücü ve harmonik filtre reaktörleri'],
+    feats: ['rc_types', 'rc_core', 'rc_uk', 'rc_var', 'rc_cert'],
+    table: null,
+  },
+  {
+    slug: 'batteries', cat: 'other', name: 'Batteries', range: '',
+    kind: ['بطاريات VRLA جافة وبطاريات جر صناعية', 'Batteries VRLA sèches et batteries de traction industrielles', 'Kuru tip VRLA aküler ve endüstriyel çekiş aküleri'],
+    feats: ['vrla', 'traction', 'warr2'],
     matrix: {
       head: ['type', 'application'],
       rows: [
         [T('t_dry'), T('a_dry')],
         [T('t_trac'), T('a_trac')],
-        [T('t_auto'), T('a_auto')],
-        [T('t_iso'), T('a_iso')],
-        [T('t_mv'), T('a_mv')],
-        [T('t_ctl'), T('a_ctl')],
       ],
     },
   },

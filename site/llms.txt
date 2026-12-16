@@ -54,7 +54,10 @@ Quotes: send power requirement, application and quantity via WhatsApp or the con
 - [SIGMA (10–500 kVA)](https://turkeyups.com/product/sigma-industrial/): عاكسات صناعية ثلاثية المستويات (DC/AC)
 - [HETA (10–2000 A)](https://turkeyups.com/product/heta/): مقوّمات شحن بطاريات أحادية وثلاثية الطور (نمط التبديل / ثايرستور)
 - [Cabinets & Spare Parts](https://turkeyups.com/product/cabinets-spare-parts/): خزائن وقطع غيار وملحقات
-- [Transformers & Batteries](https://turkeyups.com/product/transformers-batteries/): محوّلات وبطاريات لتطبيقات متنوعة
+- [PENTA 3000 (≤ 4000 kVA)](https://turkeyups.com/product/penta-3000/): مجموعات مولدات ديزل ثلاثية الطور حتى 4000 ك.ف.أ
+- [Transformers](https://turkeyups.com/product/transformers/): محوّلات متنوعة: ذاتية وعزل وجهد متوسط وتحكم
+- [Reactors](https://turkeyups.com/product/reactors/): مفاعلات متنوعة: تحويلية وخطية ولمحركات ومرشحات توافقيات
+- [Batteries](https://turkeyups.com/product/batteries/): بطاريات VRLA جافة وبطاريات جر صناعية
 
 ## Русский (Russian)
 
@@ -103,7 +106,10 @@ Quotes: send power requirement, application and quantity via WhatsApp or the con
 - [SIGMA (10–500 kVA)](https://turkeyups.com/ru/product/sigma-industrial/): Трёхуровневые промышленные инверторы DC/AC
 - [HETA (10–2000 A)](https://turkeyups.com/ru/product/heta/): Импульсные и тиристорные выпрямители-зарядные устройства для аккумуляторов, одно- и трёхфазные
 - [Cabinets & Spare Parts](https://turkeyups.com/ru/product/cabinets-spare-parts/): Шкафы, запасные части и аксессуары
-- [Transformers & Batteries](https://turkeyups.com/ru/product/transformers-batteries/): Трансформаторы и аккумуляторы для различных применений
+- [PENTA 3000 (≤ 4000 kVA)](https://turkeyups.com/ru/product/penta-3000/): Трёхфазные дизель-генераторные установки до 4000 кВА
+- [Transformers](https://turkeyups.com/ru/product/transformers/): Трансформаторы различного назначения: авто-, разделительные, средневольтные и управления
+- [Reactors](https://turkeyups.com/ru/product/reactors/): Реакторы различного назначения: шунтирующие, сетевые, для приводов и фильтров гармоник
+- [Batteries](https://turkeyups.com/ru/product/batteries/): Сухие аккумуляторы VRLA и тяговые промышленные аккумуляторы
 
 ## Français (French)
 
@@ -152,4 +158,7 @@ Version française du site.
 - [SIGMA (10–500 kVA)](https://turkeyups.com/fr/product/sigma-industrial/): Onduleurs industriels DC/AC à 3 niveaux
 - [HETA (10–2000 A)](https://turkeyups.com/fr/product/heta/): Redresseurs-chargeurs de batterie mono et triphasés (découpage / thyristors)
 - [Cabinets & Spare Parts](https://turkeyups.com/fr/product/cabinets-spare-parts/): Armoires, pièces de rechange et accessoires
-- [Transformers & Batteries](https://turkeyups.com/fr/product/transformers-batteries/): Transformateurs et batteries pour applications variées
+- [PENTA 3000 (≤ 4000 kVA)](https://turkeyups.com/fr/product/penta-3000/): Groupes électrogènes diesel triphasés jusqu'à 4000 kVA
+- [Transformers](https://turkeyups.com/fr/product/transformers/): Transformateurs variés : auto, isolement, moyenne tension et commande
+- [Reactors](https://turkeyups.com/fr/product/reactors/): Réactances variées : shunt, de ligne, pour variateurs et filtres d'harmoniques
+- [Batteries](https://turkeyups.com/fr/product/batteries/): Batteries VRLA sèches et batteries de traction industrielles

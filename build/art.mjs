@@ -69,6 +69,16 @@ ${Array.from({ length: 6 }, (_, i) => `<rect x="74" y="${56 + i * 21}" width="92
 <rect x="62" y="14" width="116" height="172" rx="5" fill="url(#g-metal)"/><path d="M178 18l12 6v162l-12 2z" fill="url(#g-side)"/>
 <path d="M120 20v160" stroke="#7c867b" stroke-width="2"/><rect x="108" y="92" width="5" height="26" rx="2" fill="#6d776c"/><rect x="127" y="92" width="5" height="26" rx="2" fill="#6d776c"/>
 <g stroke="#8d968a" stroke-width="1.5">${vents(72, 34, 40, 5, 8)}${vents(128, 34, 40, 5, 8)}${vents(72, 140, 40, 5, 8)}${vents(128, 140, 40, 5, 8)}</g>`,
+  gen: `<ellipse cx="120" cy="186" rx="96" ry="6" fill="#000" opacity=".18"/>
+<rect x="24" y="150" width="192" height="26" rx="3" fill="#1b232b"/><rect x="26" y="64" width="40" height="86" rx="3" fill="#2b2f34"/>
+<rect x="70" y="80" width="80" height="62" rx="8" fill="#2f5fa8"/><rect x="104" y="52" width="14" height="30" rx="3" fill="#3a6fbd"/><rect x="128" y="56" width="14" height="26" rx="3" fill="#3a6fbd"/>
+<rect x="150" y="74" width="50" height="68" rx="8" fill="#2a5593"/><path d="M200 82h12v52h-12z" fill="#244a82"/>${led(176, 96)}`,
+  react: `<ellipse cx="120" cy="184" rx="86" ry="6" fill="#000" opacity=".18"/>
+<rect x="40" y="46" width="160" height="14" rx="2" fill="#8d968a"/><rect x="40" y="150" width="160" height="14" rx="2" fill="#8d968a"/>
+<g>${[0, 1, 2].map((i) => `<rect x="${52 + i * 50}" y="60" width="36" height="90" rx="10" fill="#c98a4a"/><rect x="${52 + i * 50}" y="60" width="36" height="90" rx="10" fill="none" stroke="#9a6431" stroke-width="2"/>`).join('')}</g>`,
+  batt: `<ellipse cx="120" cy="184" rx="86" ry="6" fill="#000" opacity=".18"/>
+<rect x="34" y="80" width="172" height="84" rx="6" fill="#2b2f34"/><rect x="34" y="80" width="172" height="16" rx="4" fill="#3a3f45"/>
+<rect x="56" y="68" width="18" height="14" rx="2" fill="#8d968a"/><rect x="166" y="68" width="18" height="14" rx="2" fill="#c8102e"/><rect x="70" y="108" width="100" height="36" rx="3" fill="#dfe3dc"/>`,
   trafo: `<ellipse cx="120" cy="184" rx="80" ry="6" fill="#000" opacity=".18"/>
 <rect x="52" y="30" width="136" height="150" rx="5" fill="url(#g-metal)"/><path d="M188 34l12 6v140l-12 2z" fill="url(#g-side)"/>
 <g fill="none" stroke="#4d6178" stroke-width="3">${[0, 1, 2].map((i) => `<ellipse cx="${88 + i * 32}" cy="96" rx="14" ry="44"/><ellipse cx="${88 + i * 32}" cy="96" rx="8" ry="44" stroke="#8a9bb0"/>`).join('')}</g>
@@ -81,7 +91,7 @@ const MAP = {
   'alfa-100-rack': 'rack', 'stigma-10-90': 'rack', 'stigma-25-200': 'modular', 'stigma-30-900': 'modular', 'stigma-40-1500': 'modular',
   'eta-100': 'stab', 'eta-30000': 'stab', 'omega-1000': 'stab', 'omega-30000': 'stab',
   zeta: 'conv', 'sigma-solar': 'inv', 'sigma-industrial': 'inv', heta: 'chg',
-  'cabinets-spare-parts': 'cab', 'transformers-batteries': 'trafo',
+  'cabinets-spare-parts': 'cab', 'penta-3000': 'gen', transformers: 'trafo', reactors: 'react', batteries: 'batt',
 };
 
 export function art(p, large = false) {

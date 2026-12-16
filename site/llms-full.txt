@@ -39,8 +39,8 @@ SONCAP
 مقوّمات شحن بطاريات أحادية وثلاثية الطور بنمط التبديل أو الثايرستور، تيار من 10 حتى 2000 أمبير.
 1 سلسلة ←
 منتجات أخرى
-خزائن وأرفف بطاريات، قطع غيار وملحقات، محولات وبطاريات لتطبيقات متنوعة.
-2 سلسلة ←
+مولدات ديزل، محوّلات، مفاعلات، بطاريات، خزائن وأرفف بطاريات، وقطع غيار مثل البطاقات الإلكترونية والمكثفات.
+5 سلسلة ←
 سلاسل مميّزة
 سلاسلنا الأكثر طلبًا.
 جميع المنتجات ↖
@@ -80,7 +80,7 @@ UPS أونلاين 3/3 طور بمقوّم IGBT بدون محوّل
 OGS Enerji تخدم السوق المحلي، بينما OGS Power تخدم الأسواق الدولية.
 30 + سنة خبرة
 50 + دولة نصدّر إليها
-26 سلسلة منتجات
+29 سلسلة منتجات
 24/7 دعم فني
 30 سنة من الطاقة
 مصنع إسطنبول
@@ -143,7 +143,7 @@ SIEMENS ABB Riyadh Metro ARAMCO PAR Hospital Jazan Turki Yamama Sadaf
 الاسم
 البريد الإلكتروني
 الهاتف / واتساب
-المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries أخرى / لا أعرف بعد
+المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries أخرى / لا أعرف بعد
 رسالتك
 إرسال عبر واتساب ↖
 أو أرسل بالبريد الإلكتروني
@@ -298,12 +298,22 @@ UPS معياري 3/3 طور لمراكز البيانات الكبيرة
 10–2000 A
 اقرأ المزيد ←
 منتجات أخرى
-خزائن وأرفف بطاريات، قطع غيار وملحقات، محولات وبطاريات لتطبيقات متنوعة.
+مولدات ديزل، محوّلات، مفاعلات، بطاريات، خزائن وأرفف بطاريات، وقطع غيار مثل البطاقات الإلكترونية والمكثفات.
 أخرى Cabinets & Spare Parts
 خزائن وقطع غيار وملحقات
 اقرأ المزيد ←
-أخرى Transformers & Batteries
-محوّلات وبطاريات لتطبيقات متنوعة
+أخرى PENTA 3000
+مجموعات مولدات ديزل ثلاثية الطور حتى 4000 ك.ف.أ
+≤ 4000 kVA
+اقرأ المزيد ←
+أخرى Transformers
+محوّلات متنوعة: ذاتية وعزل وجهد متوسط وتحكم
+اقرأ المزيد ←
+أخرى Reactors
+مفاعلات متنوعة: تحويلية وخطية ولمحركات ومرشحات توافقيات
+اقرأ المزيد ←
+أخرى Batteries
+بطاريات VRLA جافة وبطاريات جر صناعية
 اقرأ المزيد ←
 
 ---
@@ -396,7 +406,10 @@ SIGMA Solar عاكسات/شواحن شمسية بموجة جيبية نقية، 
 SIGMA عاكسات صناعية ثلاثية المستويات (DC/AC) 10–500 kVA PDF ↓ تنزيل
 HETA مقوّمات شحن بطاريات أحادية وثلاثية الطور (نمط التبديل / ثايرستور) 10–2000 A PDF ↓ تنزيل
 Cabinets & Spare Parts خزائن وقطع غيار وملحقات — PDF ↓ تنزيل
-Transformers & Batteries محوّلات وبطاريات لتطبيقات متنوعة — PDF ↓ تنزيل
+PENTA 3000 مجموعات مولدات ديزل ثلاثية الطور حتى 4000 ك.ف.أ ≤ 4000 kVA PDF ↓ تنزيل
+Transformers محوّلات متنوعة: ذاتية وعزل وجهد متوسط وتحكم — PDF ↓ تنزيل
+Reactors مفاعلات متنوعة: تحويلية وخطية ولمحركات ومرشحات توافقيات — PDF ↓ تنزيل
+Batteries بطاريات VRLA جافة وبطاريات جر صناعية — PDF ↓ تنزيل
 
 ---
 
@@ -417,7 +430,7 @@ Transformers & Batteries محوّلات وبطاريات لتطبيقات متن
 الاسم
 البريد الإلكتروني
 الهاتف / واتساب
-المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries أخرى / لا أعرف بعد
+المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries أخرى / لا أعرف بعد
 رسالتك
 إرسال عبر واتساب ↖
 أو أرسل بالبريد الإلكتروني
@@ -586,12 +599,22 @@ UPS معياري 3/3 طور لمراكز البيانات الكبيرة
 ## https://turkeyups.com/products/other/
 
 الرئيسية / المنتجات / منتجات أخرى منتجات أخرى
-خزائن وأرفف بطاريات، قطع غيار وملحقات، محولات وبطاريات لتطبيقات متنوعة.
+مولدات ديزل، محوّلات، مفاعلات، بطاريات، خزائن وأرفف بطاريات، وقطع غيار مثل البطاقات الإلكترونية والمكثفات.
 أخرى Cabinets & Spare Parts
 خزائن وقطع غيار وملحقات
 اقرأ المزيد ←
-أخرى Transformers & Batteries
-محوّلات وبطاريات لتطبيقات متنوعة
+أخرى PENTA 3000
+مجموعات مولدات ديزل ثلاثية الطور حتى 4000 ك.ف.أ
+≤ 4000 kVA
+اقرأ المزيد ←
+أخرى Transformers
+محوّلات متنوعة: ذاتية وعزل وجهد متوسط وتحكم
+اقرأ المزيد ←
+أخرى Reactors
+مفاعلات متنوعة: تحويلية وخطية ولمحركات ومرشحات توافقيات
+اقرأ المزيد ←
+أخرى Batteries
+بطاريات VRLA جافة وبطاريات جر صناعية
 اقرأ المزيد ←
 
 ---
@@ -655,7 +678,7 @@ UPS أونلاين 1/1 طور
 الاسم
 البريد الإلكتروني
 الهاتف / واتساب
-المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries أخرى / لا أعرف بعد
+المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries أخرى / لا أعرف بعد
 رسالتك
 إرسال عبر واتساب ↖
 أو أرسل بالبريد الإلكتروني
@@ -714,7 +737,7 @@ UPS أونلاين 1/1 طور
 الاسم
 البريد الإلكتروني
 الهاتف / واتساب
-المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries أخرى / لا أعرف بعد
+المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries أخرى / لا أعرف بعد
 رسالتك
 إرسال عبر واتساب ↖
 أو أرسل بالبريد الإلكتروني
@@ -779,7 +802,7 @@ UPS أونلاين 1/1 طور
 الاسم
 البريد الإلكتروني
 الهاتف / واتساب
-المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries أخرى / لا أعرف بعد
+المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries أخرى / لا أعرف بعد
 رسالتك
 إرسال عبر واتساب ↖
 أو أرسل بالبريد الإلكتروني
@@ -854,7 +877,7 @@ UPS تفاعلي مع الشبكة حتى 2000 فولت أمبير
 الاسم
 البريد الإلكتروني
 الهاتف / واتساب
-المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries أخرى / لا أعرف بعد
+المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries أخرى / لا أعرف بعد
 رسالتك
 إرسال عبر واتساب ↖
 أو أرسل بالبريد الإلكتروني
@@ -928,7 +951,7 @@ UPS تفاعلي مع الشبكة حتى 2000 فولت أمبير
 الاسم
 البريد الإلكتروني
 الهاتف / واتساب
-المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries أخرى / لا أعرف بعد
+المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries أخرى / لا أعرف بعد
 رسالتك
 إرسال عبر واتساب ↖
 أو أرسل بالبريد الإلكتروني
@@ -1001,7 +1024,7 @@ UPS تفاعلي مع الشبكة حتى 2000 فولت أمبير
 الاسم
 البريد الإلكتروني
 الهاتف / واتساب
-المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries أخرى / لا أعرف بعد
+المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries أخرى / لا أعرف بعد
 رسالتك
 إرسال عبر واتساب ↖
 أو أرسل بالبريد الإلكتروني
@@ -1074,7 +1097,7 @@ UPS تفاعلي مع الشبكة حتى 2000 فولت أمبير
 الاسم
 البريد الإلكتروني
 الهاتف / واتساب
-المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries أخرى / لا أعرف بعد
+المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries أخرى / لا أعرف بعد
 رسالتك
 إرسال عبر واتساب ↖
 أو أرسل بالبريد الإلكتروني
@@ -1143,7 +1166,7 @@ UPS تفاعلي مع الشبكة حتى 2000 فولت أمبير
 الاسم
 البريد الإلكتروني
 الهاتف / واتساب
-المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries أخرى / لا أعرف بعد
+المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries أخرى / لا أعرف بعد
 رسالتك
 إرسال عبر واتساب ↖
 أو أرسل بالبريد الإلكتروني
@@ -1214,7 +1237,7 @@ UPS تفاعلي مع الشبكة حتى 2000 فولت أمبير
 الاسم
 البريد الإلكتروني
 الهاتف / واتساب
-المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries أخرى / لا أعرف بعد
+المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries أخرى / لا أعرف بعد
 رسالتك
 إرسال عبر واتساب ↖
 أو أرسل بالبريد الإلكتروني
@@ -1284,7 +1307,7 @@ UPS تفاعلي مع الشبكة حتى 2000 فولت أمبير
 الاسم
 البريد الإلكتروني
 الهاتف / واتساب
-المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries أخرى / لا أعرف بعد
+المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries أخرى / لا أعرف بعد
 رسالتك
 إرسال عبر واتساب ↖
 أو أرسل بالبريد الإلكتروني
@@ -1356,7 +1379,7 @@ UPS تفاعلي مع الشبكة حتى 2000 فولت أمبير
 الاسم
 البريد الإلكتروني
 الهاتف / واتساب
-المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries أخرى / لا أعرف بعد
+المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries أخرى / لا أعرف بعد
 رسالتك
 إرسال عبر واتساب ↖
 أو أرسل بالبريد الإلكتروني
@@ -1427,7 +1450,7 @@ UPS تفاعلي مع الشبكة حتى 2000 فولت أمبير
 الاسم
 البريد الإلكتروني
 الهاتف / واتساب
-المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries أخرى / لا أعرف بعد
+المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries أخرى / لا أعرف بعد
 رسالتك
 إرسال عبر واتساب ↖
 أو أرسل بالبريد الإلكتروني
@@ -1500,7 +1523,7 @@ UPS تفاعلي مع الشبكة حتى 2000 فولت أمبير
 الاسم
 البريد الإلكتروني
 الهاتف / واتساب
-المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries أخرى / لا أعرف بعد
+المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries أخرى / لا أعرف بعد
 رسالتك
 إرسال عبر واتساب ↖
 أو أرسل بالبريد الإلكتروني
@@ -1573,7 +1596,7 @@ UPS تفاعلي مع الشبكة حتى 2000 فولت أمبير
 الاسم
 البريد الإلكتروني
 الهاتف / واتساب
-المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries أخرى / لا أعرف بعد
+المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries أخرى / لا أعرف بعد
 رسالتك
 إرسال عبر واتساب ↖
 أو أرسل بالبريد الإلكتروني
@@ -1644,7 +1667,7 @@ UPS تفاعلي مع الشبكة حتى 2000 فولت أمبير
 الاسم
 البريد الإلكتروني
 الهاتف / واتساب
-المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries أخرى / لا أعرف بعد
+المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries أخرى / لا أعرف بعد
 رسالتك
 إرسال عبر واتساب ↖
 أو أرسل بالبريد الإلكتروني
@@ -1716,7 +1739,7 @@ UPS تفاعلي مع الشبكة حتى 2000 فولت أمبير
 الاسم
 البريد الإلكتروني
 الهاتف / واتساب
-المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries أخرى / لا أعرف بعد
+المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries أخرى / لا أعرف بعد
 رسالتك
 إرسال عبر واتساب ↖
 أو أرسل بالبريد الإلكتروني
@@ -1781,7 +1804,7 @@ ETA100 — Single phase servo voltage stabilizer
 الاسم
 البريد الإلكتروني
 الهاتف / واتساب
-المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries أخرى / لا أعرف بعد
+المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries أخرى / لا أعرف بعد
 رسالتك
 إرسال عبر واتساب ↖
 أو أرسل بالبريد الإلكتروني
@@ -1848,7 +1871,7 @@ ETA30000 — Three phase servo voltage stabilizer
 الاسم
 البريد الإلكتروني
 الهاتف / واتساب
-المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries أخرى / لا أعرف بعد
+المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries أخرى / لا أعرف بعد
 رسالتك
 إرسال عبر واتساب ↖
 أو أرسل بالبريد الإلكتروني
@@ -1916,7 +1939,7 @@ OMEGA1000 — Single phase static voltage stabilizer
 الاسم
 البريد الإلكتروني
 الهاتف / واتساب
-المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries أخرى / لا أعرف بعد
+المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries أخرى / لا أعرف بعد
 رسالتك
 إرسال عبر واتساب ↖
 أو أرسل بالبريد الإلكتروني
@@ -1984,7 +2007,7 @@ OMEGA30000 — Three phase static voltage stabilizer
 الاسم
 البريد الإلكتروني
 الهاتف / واتساب
-المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries أخرى / لا أعرف بعد
+المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries أخرى / لا أعرف بعد
 رسالتك
 إرسال عبر واتساب ↖
 أو أرسل بالبريد الإلكتروني
@@ -2039,7 +2062,7 @@ ZETA — 3 phase 10-1000kVA frequency converters
 الاسم
 البريد الإلكتروني
 الهاتف / واتساب
-المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries أخرى / لا أعرف بعد
+المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries أخرى / لا أعرف بعد
 رسالتك
 إرسال عبر واتساب ↖
 أو أرسل بالبريد الإلكتروني
@@ -2092,7 +2115,7 @@ SIGMA — Single and three phase inverters
 الاسم
 البريد الإلكتروني
 الهاتف / واتساب
-المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries أخرى / لا أعرف بعد
+المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries أخرى / لا أعرف بعد
 رسالتك
 إرسال عبر واتساب ↖
 أو أرسل بالبريد الإلكتروني
@@ -2147,7 +2170,7 @@ SIGMA — Single and three phase inverters
 الاسم
 البريد الإلكتروني
 الهاتف / واتساب
-المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries أخرى / لا أعرف بعد
+المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries أخرى / لا أعرف بعد
 رسالتك
 إرسال عبر واتساب ↖
 أو أرسل بالبريد الإلكتروني
@@ -2194,7 +2217,7 @@ HETA — Battery charging rectifiers
 الاسم
 البريد الإلكتروني
 الهاتف / واتساب
-المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries أخرى / لا أعرف بعد
+المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries أخرى / لا أعرف بعد
 رسالتك
 إرسال عبر واتساب ↖
 أو أرسل بالبريد الإلكتروني
@@ -2212,12 +2235,20 @@ HETA — Battery charging rectifiers
 خزائن وأرفف بطاريات بأنواع وقياسات متعددة
 خزائن معدنية حسب الطلب لتطبيقات مختلفة
 قطع غيار وملحقات لأجهزة UPS ومصادر الطاقة الأخرى
+بطاقات إلكترونية ومكثفات لأجهزة UPS
 اطلب سعر هذا المنتج ↖ الورقة الفنية (PDF) ↗
 معاينة الورقة الفنية
 Spare parts & accessories
 منتجات ذات صلة
-أخرى Transformers & Batteries
-محوّلات وبطاريات لتطبيقات متنوعة
+أخرى PENTA 3000
+مجموعات مولدات ديزل ثلاثية الطور حتى 4000 ك.ف.أ
+≤ 4000 kVA
+اقرأ المزيد ←
+أخرى Transformers
+محوّلات متنوعة: ذاتية وعزل وجهد متوسط وتحكم
+اقرأ المزيد ←
+أخرى Reactors
+مفاعلات متنوعة: تحويلية وخطية ولمحركات ومرشحات توافقيات
 اقرأ المزيد ←
 اطلب عرض سعر
 اكتبوا لنا بشأن الطلبات والمنتجات والأسئلة والاقتراحات. سنرد على استفساركم خلال اليوم.
@@ -2225,7 +2256,7 @@ Spare parts & accessories
 الاسم
 البريد الإلكتروني
 الهاتف / واتساب
-المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries أخرى / لا أعرف بعد
+المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries أخرى / لا أعرف بعد
 رسالتك
 إرسال عبر واتساب ↖
 أو أرسل بالبريد الإلكتروني
@@ -2233,31 +2264,30 @@ Spare parts & accessories
 
 ---
 
-## https://turkeyups.com/product/transformers-batteries/
+## https://turkeyups.com/product/penta-3000/
 
-الرئيسية / المنتجات / منتجات أخرى / Transformers & Batteries Transformers & Batteries
-محوّلات وبطاريات لتطبيقات متنوعة
+الرئيسية / المنتجات / منتجات أخرى / PENTA 3000 PENTA 3000
+مجموعات مولدات ديزل ثلاثية الطور حتى 4000 ك.ف.أ
 الفئة
 منتجات أخرى
+نطاق القدرة
+≤ 4000 kVA
 الميزات
-بطاريات VRLA جافة بدون صيانة (12 فولت، 4.5–200 أمبير ساعة)
-بطاريات جر صناعية (جل/VRLA أو سائلة)
-محوّلات ذاتية وعزل ومتوسطة وتحكم
+محرك ديزل ثقيل مبرد بالماء، 4 أشواط، 1500 دورة/د
+مولد متزامن بدون فرش، 4 أقطاب، بمحمل واحد
+هيكل فولاذي ملحوم مطلي كهروستاتيكياً مع خزان وقود مدمج وكاتم صوت صناعي
+لوحة تحكم بشاشة LCD رسومية 128×64، سجل 400 حدث، اختبار تلقائي وثلاثة مستويات لكلمات المرور
+اختياري: غلاف عازل للصوت، مفتاح تحويل تلقائي (ATS)، قاطع، مقطورة، خزان وقود خارجي، مراقبة عن بُعد
 اطلب سعر هذا المنتج ↖ الورقة الفنية (PDF) ↗
-المواصفات الفنية
-النوع الاستخدام
-بطاريات جافة (VRLA) 12 فولت DC · من 4.5 إلى 200 أمبير ساعة
-بطاريات الجر رافعات شوكية، منصات، مركبات كهربائية، قاطرات مناجم
-محوّلات ذاتية (Auto) حتى 3000 فولت · حتى 1000 ك.ف.أ
-محوّلات العزل ثلاثية الطور حتى 5000 فولت · حتى 600 ك.ف.أ
-محوّلات الجهد المتوسط حتى 12 ك.ف · حتى 250 ك.ف.أ
-محوّلات التحكم حتى 1000 فولت · حتى 10 ك.ف.أ
-المواصفات قابلة للتغيير دون إشعار مسبق. للحصول على الورقة الفنية الكاملة يُرجى التواصل معنا.
-معاينة الورقة الفنية
-Transformers & batteries
 منتجات ذات صلة
 أخرى Cabinets & Spare Parts
 خزائن وقطع غيار وملحقات
+اقرأ المزيد ←
+أخرى Transformers
+محوّلات متنوعة: ذاتية وعزل وجهد متوسط وتحكم
+اقرأ المزيد ←
+أخرى Reactors
+مفاعلات متنوعة: تحويلية وخطية ولمحركات ومرشحات توافقيات
 اقرأ المزيد ←
 اطلب عرض سعر
 اكتبوا لنا بشأن الطلبات والمنتجات والأسئلة والاقتراحات. سنرد على استفساركم خلال اليوم.
@@ -2265,7 +2295,128 @@ Transformers & batteries
 الاسم
 البريد الإلكتروني
 الهاتف / واتساب
-المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries أخرى / لا أعرف بعد
+المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries أخرى / لا أعرف بعد
+رسالتك
+إرسال عبر واتساب ↖
+أو أرسل بالبريد الإلكتروني
+عند الضغط على الزر يُفتح واتساب برسالة جاهزة؛ لا يتم حفظ بياناتك على هذا الموقع.
+
+---
+
+## https://turkeyups.com/product/transformers/
+
+الرئيسية / المنتجات / منتجات أخرى / Transformers Transformers
+محوّلات متنوعة: ذاتية وعزل وجهد متوسط وتحكم
+الفئة
+منتجات أخرى
+الميزات
+محوّلات ذاتية وعزل ومتوسطة وتحكم
+ضمان سنتين
+اطلب سعر هذا المنتج ↖ الورقة الفنية (PDF) ↗
+المواصفات الفنية
+النوع الاستخدام
+محوّلات ذاتية (Auto) حتى 3000 فولت · حتى 1000 ك.ف.أ
+محوّلات العزل ثلاثية الطور حتى 5000 فولت · حتى 600 ك.ف.أ
+محوّلات الجهد المتوسط حتى 12 ك.ف · حتى 250 ك.ف.أ
+محوّلات التحكم حتى 1000 فولت · حتى 10 ك.ف.أ
+المواصفات قابلة للتغيير دون إشعار مسبق. للحصول على الورقة الفنية الكاملة يُرجى التواصل معنا.
+منتجات ذات صلة
+أخرى Cabinets & Spare Parts
+خزائن وقطع غيار وملحقات
+اقرأ المزيد ←
+أخرى PENTA 3000
+مجموعات مولدات ديزل ثلاثية الطور حتى 4000 ك.ف.أ
+≤ 4000 kVA
+اقرأ المزيد ←
+أخرى Reactors
+مفاعلات متنوعة: تحويلية وخطية ولمحركات ومرشحات توافقيات
+اقرأ المزيد ←
+اطلب عرض سعر
+اكتبوا لنا بشأن الطلبات والمنتجات والأسئلة والاقتراحات. سنرد على استفساركم خلال اليوم.
+طلب عرض سعر
+الاسم
+البريد الإلكتروني
+الهاتف / واتساب
+المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries أخرى / لا أعرف بعد
+رسالتك
+إرسال عبر واتساب ↖
+أو أرسل بالبريد الإلكتروني
+عند الضغط على الزر يُفتح واتساب برسالة جاهزة؛ لا يتم حفظ بياناتك على هذا الموقع.
+
+---
+
+## https://turkeyups.com/product/reactors/
+
+الرئيسية / المنتجات / منتجات أخرى / Reactors Reactors
+مفاعلات متنوعة: تحويلية وخطية ولمحركات ومرشحات توافقيات
+الفئة
+منتجات أخرى
+الميزات
+مفاعلات تحويلية (Shunt) وخطية ولمحركات التشغيل ومرشحات التوافقيات
+قلب من صفائح معدنية بنفاذية مغناطيسية مثلى؛ ملفات نحاس أو ألمنيوم اختيارياً
+نسب هبوط الجهد UK = 2% و4%
+طلاء مفرّغ للحماية من الرطوبة وتشغيل هادئ
+مطابقة لمعايير CE وإنتاج وفق نظام الجودة ISO 9001
+اطلب سعر هذا المنتج ↖ الورقة الفنية (PDF) ↗
+منتجات ذات صلة
+أخرى Cabinets & Spare Parts
+خزائن وقطع غيار وملحقات
+اقرأ المزيد ←
+أخرى PENTA 3000
+مجموعات مولدات ديزل ثلاثية الطور حتى 4000 ك.ف.أ
+≤ 4000 kVA
+اقرأ المزيد ←
+أخرى Transformers
+محوّلات متنوعة: ذاتية وعزل وجهد متوسط وتحكم
+اقرأ المزيد ←
+اطلب عرض سعر
+اكتبوا لنا بشأن الطلبات والمنتجات والأسئلة والاقتراحات. سنرد على استفساركم خلال اليوم.
+طلب عرض سعر
+الاسم
+البريد الإلكتروني
+الهاتف / واتساب
+المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries أخرى / لا أعرف بعد
+رسالتك
+إرسال عبر واتساب ↖
+أو أرسل بالبريد الإلكتروني
+عند الضغط على الزر يُفتح واتساب برسالة جاهزة؛ لا يتم حفظ بياناتك على هذا الموقع.
+
+---
+
+## https://turkeyups.com/product/batteries/
+
+الرئيسية / المنتجات / منتجات أخرى / Batteries Batteries
+بطاريات VRLA جافة وبطاريات جر صناعية
+الفئة
+منتجات أخرى
+الميزات
+بطاريات VRLA جافة بدون صيانة (12 فولت، 4.5–200 أمبير ساعة)
+بطاريات جر صناعية (جل/VRLA أو سائلة)
+ضمان سنتين
+اطلب سعر هذا المنتج ↖ الورقة الفنية (PDF) ↗
+المواصفات الفنية
+النوع الاستخدام
+بطاريات جافة (VRLA) 12 فولت DC · من 4.5 إلى 200 أمبير ساعة
+بطاريات الجر رافعات شوكية، منصات، مركبات كهربائية، قاطرات مناجم
+المواصفات قابلة للتغيير دون إشعار مسبق. للحصول على الورقة الفنية الكاملة يُرجى التواصل معنا.
+منتجات ذات صلة
+أخرى Cabinets & Spare Parts
+خزائن وقطع غيار وملحقات
+اقرأ المزيد ←
+أخرى PENTA 3000
+مجموعات مولدات ديزل ثلاثية الطور حتى 4000 ك.ف.أ
+≤ 4000 kVA
+اقرأ المزيد ←
+أخرى Transformers
+محوّلات متنوعة: ذاتية وعزل وجهد متوسط وتحكم
+اقرأ المزيد ←
+اطلب عرض سعر
+اكتبوا لنا بشأن الطلبات والمنتجات والأسئلة والاقتراحات. سنرد على استفساركم خلال اليوم.
+طلب عرض سعر
+الاسم
+البريد الإلكتروني
+الهاتف / واتساب
+المنتج المطلوب اختر المنتج LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries أخرى / لا أعرف بعد
 رسالتك
 إرسال عبر واتساب ↖
 أو أرسل بالبريد الإلكتروني
@@ -2308,8 +2459,8 @@ Chargeurs de batterie (redresseurs)
 Redresseurs-chargeurs mono et triphasés à découpage ou à thyristors, de 10 à 2000 A.
 1 séries →
 Autres produits
-Armoires et étagères de batteries, pièces de rechange et accessoires, transformateurs et batteries pour applications variées.
-2 séries →
+Groupes électrogènes diesel, transformateurs, réactances, batteries, armoires et étagères de batteries, et pièces de rechange (cartes électroniques, condensateurs).
+5 séries →
 SÉRIES PHARES
 Nos séries les plus demandées.
 Tous les produits ↗
@@ -2349,7 +2500,7 @@ Assistance technique directe pour nos clients dans le monde entier.
 OGS Enerji sert le marché local, OGS Power les marchés internationaux.
 30 + ans d'expérience
 50 + pays desservis
-26 séries de produits
+29 séries de produits
 24/7 assistance technique
 30 ANS D'ÉNERGIE
 SITE DE PRODUCTION · ISTANBUL
@@ -2412,7 +2563,7 @@ Demande de devis
 Nom et prénom
 E-mail
 Téléphone / WhatsApp
-Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries Autre / je ne sais pas encore
+Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries Autre / je ne sais pas encore
 Votre message
 Envoyer via WhatsApp ↗
 ou envoyer par e-mail
@@ -2567,12 +2718,22 @@ Redresseurs-chargeurs de batterie mono et triphasés (découpage / thyristors)
 10–2000 A
 En savoir plus →
 Autres produits
-Armoires et étagères de batteries, pièces de rechange et accessoires, transformateurs et batteries pour applications variées.
+Groupes électrogènes diesel, transformateurs, réactances, batteries, armoires et étagères de batteries, et pièces de rechange (cartes électroniques, condensateurs).
 Autres Cabinets & Spare Parts
 Armoires, pièces de rechange et accessoires
 En savoir plus →
-Autres Transformers & Batteries
-Transformateurs et batteries pour applications variées
+Autres PENTA 3000
+Groupes électrogènes diesel triphasés jusqu'à 4000 kVA
+≤ 4000 kVA
+En savoir plus →
+Autres Transformers
+Transformateurs variés : auto, isolement, moyenne tension et commande
+En savoir plus →
+Autres Reactors
+Réactances variées : shunt, de ligne, pour variateurs et filtres d'harmoniques
+En savoir plus →
+Autres Batteries
+Batteries VRLA sèches et batteries de traction industrielles
 En savoir plus →
 
 ---
@@ -2665,7 +2826,10 @@ SIGMA Solar Onduleurs/chargeurs solaires monophasés à onde sinusoïdale pure 1
 SIGMA Onduleurs industriels DC/AC à 3 niveaux 10–500 kVA PDF ↓ Télécharger
 HETA Redresseurs-chargeurs de batterie mono et triphasés (découpage / thyristors) 10–2000 A PDF ↓ Télécharger
 Cabinets & Spare Parts Armoires, pièces de rechange et accessoires — PDF ↓ Télécharger
-Transformers & Batteries Transformateurs et batteries pour applications variées — PDF ↓ Télécharger
+PENTA 3000 Groupes électrogènes diesel triphasés jusqu'à 4000 kVA ≤ 4000 kVA PDF ↓ Télécharger
+Transformers Transformateurs variés : auto, isolement, moyenne tension et commande — PDF ↓ Télécharger
+Reactors Réactances variées : shunt, de ligne, pour variateurs et filtres d'harmoniques — PDF ↓ Télécharger
+Batteries Batteries VRLA sèches et batteries de traction industrielles — PDF ↓ Télécharger
 
 ---
 
@@ -2686,7 +2850,7 @@ Demande de devis
 Nom et prénom
 E-mail
 Téléphone / WhatsApp
-Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries Autre / je ne sais pas encore
+Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries Autre / je ne sais pas encore
 Votre message
 Envoyer via WhatsApp ↗
 ou envoyer par e-mail
@@ -2855,12 +3019,22 @@ Questions fréquentes
 ## https://turkeyups.com/fr/products/other/
 
 Accueil / Produits / Autres produits Autres produits
-Armoires et étagères de batteries, pièces de rechange et accessoires, transformateurs et batteries pour applications variées.
+Groupes électrogènes diesel, transformateurs, réactances, batteries, armoires et étagères de batteries, et pièces de rechange (cartes électroniques, condensateurs).
 Autres Cabinets & Spare Parts
 Armoires, pièces de rechange et accessoires
 En savoir plus →
-Autres Transformers & Batteries
-Transformateurs et batteries pour applications variées
+Autres PENTA 3000
+Groupes électrogènes diesel triphasés jusqu'à 4000 kVA
+≤ 4000 kVA
+En savoir plus →
+Autres Transformers
+Transformateurs variés : auto, isolement, moyenne tension et commande
+En savoir plus →
+Autres Reactors
+Réactances variées : shunt, de ligne, pour variateurs et filtres d'harmoniques
+En savoir plus →
+Autres Batteries
+Batteries VRLA sèches et batteries de traction industrielles
 En savoir plus →
 
 ---
@@ -2924,7 +3098,7 @@ Demande de devis
 Nom et prénom
 E-mail
 Téléphone / WhatsApp
-Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries Autre / je ne sais pas encore
+Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries Autre / je ne sais pas encore
 Votre message
 Envoyer via WhatsApp ↗
 ou envoyer par e-mail
@@ -2983,7 +3157,7 @@ Demande de devis
 Nom et prénom
 E-mail
 Téléphone / WhatsApp
-Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries Autre / je ne sais pas encore
+Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries Autre / je ne sais pas encore
 Votre message
 Envoyer via WhatsApp ↗
 ou envoyer par e-mail
@@ -3048,7 +3222,7 @@ Demande de devis
 Nom et prénom
 E-mail
 Téléphone / WhatsApp
-Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries Autre / je ne sais pas encore
+Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries Autre / je ne sais pas encore
 Votre message
 Envoyer via WhatsApp ↗
 ou envoyer par e-mail
@@ -3123,7 +3297,7 @@ Demande de devis
 Nom et prénom
 E-mail
 Téléphone / WhatsApp
-Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries Autre / je ne sais pas encore
+Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries Autre / je ne sais pas encore
 Votre message
 Envoyer via WhatsApp ↗
 ou envoyer par e-mail
@@ -3197,7 +3371,7 @@ Demande de devis
 Nom et prénom
 E-mail
 Téléphone / WhatsApp
-Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries Autre / je ne sais pas encore
+Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries Autre / je ne sais pas encore
 Votre message
 Envoyer via WhatsApp ↗
 ou envoyer par e-mail
@@ -3270,7 +3444,7 @@ Demande de devis
 Nom et prénom
 E-mail
 Téléphone / WhatsApp
-Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries Autre / je ne sais pas encore
+Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries Autre / je ne sais pas encore
 Votre message
 Envoyer via WhatsApp ↗
 ou envoyer par e-mail
@@ -3343,7 +3517,7 @@ Demande de devis
 Nom et prénom
 E-mail
 Téléphone / WhatsApp
-Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries Autre / je ne sais pas encore
+Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries Autre / je ne sais pas encore
 Votre message
 Envoyer via WhatsApp ↗
 ou envoyer par e-mail
@@ -3412,7 +3586,7 @@ Demande de devis
 Nom et prénom
 E-mail
 Téléphone / WhatsApp
-Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries Autre / je ne sais pas encore
+Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries Autre / je ne sais pas encore
 Votre message
 Envoyer via WhatsApp ↗
 ou envoyer par e-mail
@@ -3483,7 +3657,7 @@ Demande de devis
 Nom et prénom
 E-mail
 Téléphone / WhatsApp
-Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries Autre / je ne sais pas encore
+Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries Autre / je ne sais pas encore
 Votre message
 Envoyer via WhatsApp ↗
 ou envoyer par e-mail
@@ -3553,7 +3727,7 @@ Demande de devis
 Nom et prénom
 E-mail
 Téléphone / WhatsApp
-Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries Autre / je ne sais pas encore
+Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries Autre / je ne sais pas encore
 Votre message
 Envoyer via WhatsApp ↗
 ou envoyer par e-mail
@@ -3625,7 +3799,7 @@ Demande de devis
 Nom et prénom
 E-mail
 Téléphone / WhatsApp
-Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries Autre / je ne sais pas encore
+Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries Autre / je ne sais pas encore
 Votre message
 Envoyer via WhatsApp ↗
 ou envoyer par e-mail
@@ -3696,7 +3870,7 @@ Demande de devis
 Nom et prénom
 E-mail
 Téléphone / WhatsApp
-Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries Autre / je ne sais pas encore
+Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries Autre / je ne sais pas encore
 Votre message
 Envoyer via WhatsApp ↗
 ou envoyer par e-mail
@@ -3769,7 +3943,7 @@ Demande de devis
 Nom et prénom
 E-mail
 Téléphone / WhatsApp
-Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries Autre / je ne sais pas encore
+Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries Autre / je ne sais pas encore
 Votre message
 Envoyer via WhatsApp ↗
 ou envoyer par e-mail
@@ -3842,7 +4016,7 @@ Demande de devis
 Nom et prénom
 E-mail
 Téléphone / WhatsApp
-Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries Autre / je ne sais pas encore
+Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries Autre / je ne sais pas encore
 Votre message
 Envoyer via WhatsApp ↗
 ou envoyer par e-mail
@@ -3913,7 +4087,7 @@ Demande de devis
 Nom et prénom
 E-mail
 Téléphone / WhatsApp
-Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries Autre / je ne sais pas encore
+Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries Autre / je ne sais pas encore
 Votre message
 Envoyer via WhatsApp ↗
 ou envoyer par e-mail
@@ -3985,7 +4159,7 @@ Demande de devis
 Nom et prénom
 E-mail
 Téléphone / WhatsApp
-Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries Autre / je ne sais pas encore
+Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries Autre / je ne sais pas encore
 Votre message
 Envoyer via WhatsApp ↗
 ou envoyer par e-mail
@@ -4050,7 +4224,7 @@ Demande de devis
 Nom et prénom
 E-mail
 Téléphone / WhatsApp
-Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries Autre / je ne sais pas encore
+Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries Autre / je ne sais pas encore
 Votre message
 Envoyer via WhatsApp ↗
 ou envoyer par e-mail
@@ -4117,7 +4291,7 @@ Demande de devis
 Nom et prénom
 E-mail
 Téléphone / WhatsApp
-Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries Autre / je ne sais pas encore
+Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries Autre / je ne sais pas encore
 Votre message
 Envoyer via WhatsApp ↗
 ou envoyer par e-mail
@@ -4185,7 +4359,7 @@ Demande de devis
 Nom et prénom
 E-mail
 Téléphone / WhatsApp
-Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries Autre / je ne sais pas encore
+Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries Autre / je ne sais pas encore
 Votre message
 Envoyer via WhatsApp ↗
 ou envoyer par e-mail
@@ -4253,7 +4427,7 @@ Demande de devis
 Nom et prénom
 E-mail
 Téléphone / WhatsApp
-Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries Autre / je ne sais pas encore
+Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries Autre / je ne sais pas encore
 Votre message
 Envoyer via WhatsApp ↗
 ou envoyer par e-mail
@@ -4308,7 +4482,7 @@ Demande de devis
 Nom et prénom
 E-mail
 Téléphone / WhatsApp
-Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries Autre / je ne sais pas encore
+Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries Autre / je ne sais pas encore
 Votre message
 Envoyer via WhatsApp ↗
 ou envoyer par e-mail
@@ -4361,7 +4535,7 @@ Demande de devis
 Nom et prénom
 E-mail
 Téléphone / WhatsApp
-Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries Autre / je ne sais pas encore
+Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries Autre / je ne sais pas encore
 Votre message
 Envoyer via WhatsApp ↗
 ou envoyer par e-mail
@@ -4416,7 +4590,7 @@ Demande de devis
 Nom et prénom
 E-mail
 Téléphone / WhatsApp
-Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries Autre / je ne sais pas encore
+Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries Autre / je ne sais pas encore
 Votre message
 Envoyer via WhatsApp ↗
 ou envoyer par e-mail
@@ -4463,7 +4637,7 @@ Demande de devis
 Nom et prénom
 E-mail
 Téléphone / WhatsApp
-Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries Autre / je ne sais pas encore
+Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries Autre / je ne sais pas encore
 Votre message
 Envoyer via WhatsApp ↗
 ou envoyer par e-mail
@@ -4481,12 +4655,20 @@ Caractéristiques
 Armoires et étagères de batteries de types et dimensions variés
 Armoires métalliques sur mesure pour diverses applications
 Pièces de rechange et accessoires pour UPS et autres alimentations
+Cartes électroniques et condensateurs pour UPS
 Demander le prix de ce produit ↗ Fiche technique (PDF) ↗
 Aperçu de la fiche technique
 Spare parts & accessories
 Produits associés
-Autres Transformers & Batteries
-Transformateurs et batteries pour applications variées
+Autres PENTA 3000
+Groupes électrogènes diesel triphasés jusqu'à 4000 kVA
+≤ 4000 kVA
+En savoir plus →
+Autres Transformers
+Transformateurs variés : auto, isolement, moyenne tension et commande
+En savoir plus →
+Autres Reactors
+Réactances variées : shunt, de ligne, pour variateurs et filtres d'harmoniques
 En savoir plus →
 Demander un devis
 Écrivez-nous pour vos commandes, produits, questions et suggestions. Nous répondons dans la journée.
@@ -4494,7 +4676,7 @@ Demande de devis
 Nom et prénom
 E-mail
 Téléphone / WhatsApp
-Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries Autre / je ne sais pas encore
+Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries Autre / je ne sais pas encore
 Votre message
 Envoyer via WhatsApp ↗
 ou envoyer par e-mail
@@ -4502,31 +4684,30 @@ Le bouton ouvre WhatsApp avec un message prérempli ; vos données ne sont pas e
 
 ---
 
-## https://turkeyups.com/fr/product/transformers-batteries/
+## https://turkeyups.com/fr/product/penta-3000/
 
-Accueil / Produits / Autres produits / Transformers & Batteries Transformers & Batteries
-Transformateurs et batteries pour applications variées
+Accueil / Produits / Autres produits / PENTA 3000 PENTA 3000
+Groupes électrogènes diesel triphasés jusqu'à 4000 kVA
 Catégorie
 Autres produits
+Plage de puissance
+≤ 4000 kVA
 Caractéristiques
-Batteries VRLA sans entretien (12 V, 4,5–200 Ah)
-Batteries de traction industrielles (gel/VRLA ou à électrolyte liquide)
-Autotransformateurs, transformateurs d'isolement, MT et de commande
+Moteur diesel industriel 4 temps, refroidi par eau, 1500 tr/min
+Alternateur synchrone sans balais, 4 pôles, monopalier
+Châssis en acier soudé peint par poudre électrostatique, réservoir de carburant intégré et silencieux industriel
+Tableau de commande avec écran LCD graphique 128×64, journal de 400 événements, tests automatiques et 3 niveaux de mots de passe
+En option : capot insonorisé, inverseur automatique (ATS), disjoncteur, remorque, réservoir externe, supervision à distance
 Demander le prix de ce produit ↗ Fiche technique (PDF) ↗
-Caractéristiques techniques
-Type Usage
-Batteries sèches (VRLA) 12 V DC · de 4,5 à 200 Ah
-Batteries de traction Chariots élévateurs, plateformes, véhicules électriques, locomotives de mine
-Autotransformateurs Jusqu'à 3000 V · jusqu'à 1000 kVA
-Transformateurs d'isolement triphasés Jusqu'à 5000 V · jusqu'à 600 kVA
-Transformateurs moyenne tension Jusqu'à 12 kV · jusqu'à 250 kVA
-Transformateurs de commande Jusqu'à 1000 V · jusqu'à 10 kVA
-Les caractéristiques peuvent être modifiées sans préavis. Contactez-nous pour la fiche technique complète.
-Aperçu de la fiche technique
-Transformers & batteries
 Produits associés
 Autres Cabinets & Spare Parts
 Armoires, pièces de rechange et accessoires
+En savoir plus →
+Autres Transformers
+Transformateurs variés : auto, isolement, moyenne tension et commande
+En savoir plus →
+Autres Reactors
+Réactances variées : shunt, de ligne, pour variateurs et filtres d'harmoniques
 En savoir plus →
 Demander un devis
 Écrivez-nous pour vos commandes, produits, questions et suggestions. Nous répondons dans la journée.
@@ -4534,7 +4715,128 @@ Demande de devis
 Nom et prénom
 E-mail
 Téléphone / WhatsApp
-Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts Transformers & Batteries Autre / je ne sais pas encore
+Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries Autre / je ne sais pas encore
+Votre message
+Envoyer via WhatsApp ↗
+ou envoyer par e-mail
+Le bouton ouvre WhatsApp avec un message prérempli ; vos données ne sont pas enregistrées sur ce site.
+
+---
+
+## https://turkeyups.com/fr/product/transformers/
+
+Accueil / Produits / Autres produits / Transformers Transformers
+Transformateurs variés : auto, isolement, moyenne tension et commande
+Catégorie
+Autres produits
+Caractéristiques
+Autotransformateurs, transformateurs d'isolement, MT et de commande
+Garantie 2 ans
+Demander le prix de ce produit ↗ Fiche technique (PDF) ↗
+Caractéristiques techniques
+Type Usage
+Autotransformateurs Jusqu'à 3000 V · jusqu'à 1000 kVA
+Transformateurs d'isolement triphasés Jusqu'à 5000 V · jusqu'à 600 kVA
+Transformateurs moyenne tension Jusqu'à 12 kV · jusqu'à 250 kVA
+Transformateurs de commande Jusqu'à 1000 V · jusqu'à 10 kVA
+Les caractéristiques peuvent être modifiées sans préavis. Contactez-nous pour la fiche technique complète.
+Produits associés
+Autres Cabinets & Spare Parts
+Armoires, pièces de rechange et accessoires
+En savoir plus →
+Autres PENTA 3000
+Groupes électrogènes diesel triphasés jusqu'à 4000 kVA
+≤ 4000 kVA
+En savoir plus →
+Autres Reactors
+Réactances variées : shunt, de ligne, pour variateurs et filtres d'harmoniques
+En savoir plus →
+Demander un devis
+Écrivez-nous pour vos commandes, produits, questions et suggestions. Nous répondons dans la journée.
+Demande de devis
+Nom et prénom
+E-mail
+Téléphone / WhatsApp
+Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries Autre / je ne sais pas encore
+Votre message
+Envoyer via WhatsApp ↗
+ou envoyer par e-mail
+Le bouton ouvre WhatsApp avec un message prérempli ; vos données ne sont pas enregistrées sur ce site.
+
+---
+
+## https://turkeyups.com/fr/product/reactors/
+
+Accueil / Produits / Autres produits / Reactors Reactors
+Réactances variées : shunt, de ligne, pour variateurs et filtres d'harmoniques
+Catégorie
+Autres produits
+Caractéristiques
+Réactances shunt, de ligne, de variateur de moteur et de filtre d'harmoniques
+Noyau en tôle magnétique à perméabilité optimale ; bobinage cuivre ou aluminium en option
+Tension de court-circuit UK = 2 % et 4 %
+Vernissage sous vide contre l'humidité, fonctionnement silencieux
+Conforme CE, fabriqué selon un système qualité ISO 9001
+Demander le prix de ce produit ↗ Fiche technique (PDF) ↗
+Produits associés
+Autres Cabinets & Spare Parts
+Armoires, pièces de rechange et accessoires
+En savoir plus →
+Autres PENTA 3000
+Groupes électrogènes diesel triphasés jusqu'à 4000 kVA
+≤ 4000 kVA
+En savoir plus →
+Autres Transformers
+Transformateurs variés : auto, isolement, moyenne tension et commande
+En savoir plus →
+Demander un devis
+Écrivez-nous pour vos commandes, produits, questions et suggestions. Nous répondons dans la journée.
+Demande de devis
+Nom et prénom
+E-mail
+Téléphone / WhatsApp
+Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries Autre / je ne sais pas encore
+Votre message
+Envoyer via WhatsApp ↗
+ou envoyer par e-mail
+Le bouton ouvre WhatsApp avec un message prérempli ; vos données ne sont pas enregistrées sur ce site.
+
+---
+
+## https://turkeyups.com/fr/product/batteries/
+
+Accueil / Produits / Autres produits / Batteries Batteries
+Batteries VRLA sèches et batteries de traction industrielles
+Catégorie
+Autres produits
+Caractéristiques
+Batteries VRLA sans entretien (12 V, 4,5–200 Ah)
+Batteries de traction industrielles (gel/VRLA ou à électrolyte liquide)
+Garantie 2 ans
+Demander le prix de ce produit ↗ Fiche technique (PDF) ↗
+Caractéristiques techniques
+Type Usage
+Batteries sèches (VRLA) 12 V DC · de 4,5 à 200 Ah
+Batteries de traction Chariots élévateurs, plateformes, véhicules électriques, locomotives de mine
+Les caractéristiques peuvent être modifiées sans préavis. Contactez-nous pour la fiche technique complète.
+Produits associés
+Autres Cabinets & Spare Parts
+Armoires, pièces de rechange et accessoires
+En savoir plus →
+Autres PENTA 3000
+Groupes électrogènes diesel triphasés jusqu'à 4000 kVA
+≤ 4000 kVA
+En savoir plus →
+Autres Transformers
+Transformateurs variés : auto, isolement, moyenne tension et commande
+En savoir plus →
+Demander un devis
+Écrivez-nous pour vos commandes, produits, questions et suggestions. Nous répondons dans la journée.
+Demande de devis
+Nom et prénom
+E-mail
+Téléphone / WhatsApp
+Produit concerné Choisir un produit LAMBDA — 500–1000 VA LOTA — 1000 / 1500 W KAPPA — 650–2000 VA ALFA 100 — 1–10 kVA ALFA 100-R — 1–10 kVA ALFA 200 — 10–20 kVA BETA 100 — 5–15 kVA BETA 200 — 6–40 kVA GAMA 3000 — 10–80 kVA GAMA 3000 — 100–300 kVA ALFA 3000 — 10–160 kVA ALFA 3000 — 200–650 kVA STIGMA 10–90 — 10–90 kVA STIGMA 3000 — 30–900 kVA STIGMA 250 — 25–200 kVA STIGMA 500 — 40–1500 kVA ETA 100 — 1–50 kVA ETA 30000 — 10–4000 kVA OMEGA 1000 — 5–50 kVA OMEGA 30000 — 8–4000 kVA ZETA — 10–1000 kVA SIGMA Solar — 1–5 kVA SIGMA — 10–500 kVA HETA — 10–2000 A Cabinets & Spare Parts PENTA 3000 — ≤ 4000 kVA Transformers Reactors Batteries Autre / je ne sais pas encore
 Votre message
 Envoyer via WhatsApp ↗
 ou envoyer par e-mail
@@ -4577,8 +4879,8 @@ SONCAP
 Выпрямители-зарядные устройства для аккумуляторов 10–2000 А: импульсные или тиристорные, одно- и трёхфазные.
 1 серий →
 Прочая продукция
-Аккумуляторные шкафы и стеллажи, запасные части и аксессуары, трансформаторы и аккумуляторы для различных применений.
-2 серий →
+Дизель-генераторы, трансформаторы, реакторы, аккумуляторы, шкафы и стеллажи для АКБ, запасные части: электронные платы и конденсаторы.
+5 серий →
 ВЫДАЮЩИЕСЯ СЕРИИ
 Наши самые востребованные серии.
 Вся продукция ↗
@@ -4618,7 +4920,7 @@ SONCAP
 OGS Enerji обслуживает местный рынок, OGS Power — международные рынки.
 30 + лет опыта
 50 + стран экспорта
-26 серий продукции
+29 серий продукции
 24/7 техподдержка
 30 ЛЕТ МЫ ДАЁМ ЭНЕРГИЮ
 ПРОИЗВОДСТВЕННАЯ ПЛОЩАДКА · СТАМБУЛ
@@ -4681,7 +4983,7 @@ E-MAIL export@ogspower.com info@ogspower.com
 Имя и фамилия
 E-mail
 Телефон / WhatsApp
-Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts Transformers & Batteries Другое / ещё не знаю
+Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts PENTA 3000 — ≤ 4000 кВА Transformers Reactors Batteries Другое / ещё не знаю
 Ваше сообщение
 Отправить через WhatsApp ↗
 или отправить по e-mail
@@ -4836,12 +5138,22 @@ SONCAP
 10–2000 А
 Подробнее →
 Прочая продукция
-Аккумуляторные шкафы и стеллажи, запасные части и аксессуары, трансформаторы и аккумуляторы для различных применений.
+Дизель-генераторы, трансформаторы, реакторы, аккумуляторы, шкафы и стеллажи для АКБ, запасные части: электронные платы и конденсаторы.
 Прочее Cabinets & Spare Parts
 Шкафы, запасные части и аксессуары
 Подробнее →
-Прочее Transformers & Batteries
-Трансформаторы и аккумуляторы для различных применений
+Прочее PENTA 3000
+Трёхфазные дизель-генераторные установки до 4000 кВА
+≤ 4000 кВА
+Подробнее →
+Прочее Transformers
+Трансформаторы различного назначения: авто-, разделительные, средневольтные и управления
+Подробнее →
+Прочее Reactors
+Реакторы различного назначения: шунтирующие, сетевые, для приводов и фильтров гармоник
+Подробнее →
+Прочее Batteries
+Сухие аккумуляторы VRLA и тяговые промышленные аккумуляторы
 Подробнее →
 
 ---
@@ -4934,7 +5246,10 @@ SIGMA Solar Однофазные солнечные инверторы/заря�
 SIGMA Трёхуровневые промышленные инверторы DC/AC 10–500 кВА PDF ↓ Скачать
 HETA Импульсные и тиристорные выпрямители-зарядные устройства для аккумуляторов, одно- и трёхфазные 10–2000 А PDF ↓ Скачать
 Cabinets & Spare Parts Шкафы, запасные части и аксессуары — PDF ↓ Скачать
-Transformers & Batteries Трансформаторы и аккумуляторы для различных применений — PDF ↓ Скачать
+PENTA 3000 Трёхфазные дизель-генераторные установки до 4000 кВА ≤ 4000 кВА PDF ↓ Скачать
+Transformers Трансформаторы различного назначения: авто-, разделительные, средневольтные и управления — PDF ↓ Скачать
+Reactors Реакторы различного назначения: шунтирующие, сетевые, для приводов и фильтров гармоник — PDF ↓ Скачать
+Batteries Сухие аккумуляторы VRLA и тяговые промышленные аккумуляторы — PDF ↓ Скачать
 
 ---
 
@@ -4955,7 +5270,7 @@ E-MAIL export@ogspower.com info@ogspower.com
 Имя и фамилия
 E-mail
 Телефон / WhatsApp
-Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts Transformers & Batteries Другое / ещё не знаю
+Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts PENTA 3000 — ≤ 4000 кВА Transformers Reactors Batteries Другое / ещё не знаю
 Ваше сообщение
 Отправить через WhatsApp ↗
 или отправить по e-mail
@@ -5124,12 +5439,22 @@ E-mail
 ## https://turkeyups.com/ru/products/other/
 
 Главная / Продукция / Прочая продукция Прочая продукция
-Аккумуляторные шкафы и стеллажи, запасные части и аксессуары, трансформаторы и аккумуляторы для различных применений.
+Дизель-генераторы, трансформаторы, реакторы, аккумуляторы, шкафы и стеллажи для АКБ, запасные части: электронные платы и конденсаторы.
 Прочее Cabinets & Spare Parts
 Шкафы, запасные части и аксессуары
 Подробнее →
-Прочее Transformers & Batteries
-Трансформаторы и аккумуляторы для различных применений
+Прочее PENTA 3000
+Трёхфазные дизель-генераторные установки до 4000 кВА
+≤ 4000 кВА
+Подробнее →
+Прочее Transformers
+Трансформаторы различного назначения: авто-, разделительные, средневольтные и управления
+Подробнее →
+Прочее Reactors
+Реакторы различного назначения: шунтирующие, сетевые, для приводов и фильтров гармоник
+Подробнее →
+Прочее Batteries
+Сухие аккумуляторы VRLA и тяговые промышленные аккумуляторы
 Подробнее →
 
 ---
@@ -5193,7 +5518,7 @@ LAMBDA — Single phase 500-1000VA boiler UPS
 Имя и фамилия
 E-mail
 Телефон / WhatsApp
-Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts Transformers & Batteries Другое / ещё не знаю
+Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts PENTA 3000 — ≤ 4000 кВА Transformers Reactors Batteries Другое / ещё не знаю
 Ваше сообщение
 Отправить через WhatsApp ↗
 или отправить по e-mail
@@ -5252,7 +5577,7 @@ LOTA — Single phase 1000/1500W rolling shutter UPS
 Имя и фамилия
 E-mail
 Телефон / WhatsApp
-Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts Transformers & Batteries Другое / ещё не знаю
+Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts PENTA 3000 — ≤ 4000 кВА Transformers Reactors Batteries Другое / ещё не знаю
 Ваше сообщение
 Отправить через WhatsApp ↗
 или отправить по e-mail
@@ -5317,7 +5642,7 @@ KAPPA — Line-interactive UPS up to 2000VA
 Имя и фамилия
 E-mail
 Телефон / WhatsApp
-Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts Transformers & Batteries Другое / ещё не знаю
+Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts PENTA 3000 — ≤ 4000 кВА Transformers Reactors Batteries Другое / ещё не знаю
 Ваше сообщение
 Отправить через WhatsApp ↗
 или отправить по e-mail
@@ -5392,7 +5717,7 @@ ALFA100 — 1/1 phase 1-10kVA online UPS
 Имя и фамилия
 E-mail
 Телефон / WhatsApp
-Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts Transformers & Batteries Другое / ещё не знаю
+Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts PENTA 3000 — ≤ 4000 кВА Transformers Reactors Batteries Другое / ещё не знаю
 Ваше сообщение
 Отправить через WhatsApp ↗
 или отправить по e-mail
@@ -5466,7 +5791,7 @@ ALFA100-R — 1/1 phase 1-10kVA rack/tower online UPS (2/2)
 Имя и фамилия
 E-mail
 Телефон / WhatsApp
-Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts Transformers & Batteries Другое / ещё не знаю
+Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts PENTA 3000 — ≤ 4000 кВА Transformers Reactors Batteries Другое / ещё не знаю
 Ваше сообщение
 Отправить через WhatsApp ↗
 или отправить по e-mail
@@ -5539,7 +5864,7 @@ ALFA200 — 3/1 phase 10-20kVA online UPS
 Имя и фамилия
 E-mail
 Телефон / WhatsApp
-Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts Transformers & Batteries Другое / ещё не знаю
+Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts PENTA 3000 — ≤ 4000 кВА Transformers Reactors Batteries Другое / ещё не знаю
 Ваше сообщение
 Отправить через WhatsApp ↗
 или отправить по e-mail
@@ -5612,7 +5937,7 @@ BETA100 — 1/1 phase 5-15kVA transformer-based online UPS
 Имя и фамилия
 E-mail
 Телефон / WhatsApp
-Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts Transformers & Batteries Другое / ещё не знаю
+Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts PENTA 3000 — ≤ 4000 кВА Transformers Reactors Batteries Другое / ещё не знаю
 Ваше сообщение
 Отправить через WhatsApp ↗
 или отправить по e-mail
@@ -5681,7 +6006,7 @@ BETA200 — 3/1 phase 6-40kVA transformer-based online UPS
 Имя и фамилия
 E-mail
 Телефон / WhatsApp
-Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts Transformers & Batteries Другое / ещё не знаю
+Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts PENTA 3000 — ≤ 4000 кВА Transformers Reactors Batteries Другое / ещё не знаю
 Ваше сообщение
 Отправить через WhatsApp ↗
 или отправить по e-mail
@@ -5752,7 +6077,7 @@ GAMA3000 — 3/3 phase 10-80kVA transformer-based online UPS
 Имя и фамилия
 E-mail
 Телефон / WhatsApp
-Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts Transformers & Batteries Другое / ещё не знаю
+Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts PENTA 3000 — ≤ 4000 кВА Transformers Reactors Batteries Другое / ещё не знаю
 Ваше сообщение
 Отправить через WhatsApp ↗
 или отправить по e-mail
@@ -5822,7 +6147,7 @@ GAMA3000 — 3/3 phase 100-300kVA transformer-based online UPS
 Имя и фамилия
 E-mail
 Телефон / WhatsApp
-Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts Transformers & Batteries Другое / ещё не знаю
+Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts PENTA 3000 — ≤ 4000 кВА Transformers Reactors Batteries Другое / ещё не знаю
 Ваше сообщение
 Отправить через WhatsApp ↗
 или отправить по e-mail
@@ -5894,7 +6219,7 @@ ALFA3000 — 3/3 phase 10-160kVA IGBT online UPS
 Имя и фамилия
 E-mail
 Телефон / WhatsApp
-Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts Transformers & Batteries Другое / ещё не знаю
+Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts PENTA 3000 — ≤ 4000 кВА Transformers Reactors Batteries Другое / ещё не знаю
 Ваше сообщение
 Отправить через WhatsApp ↗
 или отправить по e-mail
@@ -5965,7 +6290,7 @@ ALFA3000 — 3/3 phase 200-650kVA IGBT online UPS
 Имя и фамилия
 E-mail
 Телефон / WhatsApp
-Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts Transformers & Batteries Другое / ещё не знаю
+Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts PENTA 3000 — ≤ 4000 кВА Transformers Reactors Batteries Другое / ещё не знаю
 Ваше сообщение
 Отправить через WhatsApp ↗
 или отправить по e-mail
@@ -6038,7 +6363,7 @@ STIGMA — 3/3 phase 10-90kVA modular online UPS (2/2)
 Имя и фамилия
 E-mail
 Телефон / WhatsApp
-Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts Transformers & Batteries Другое / ещё не знаю
+Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts PENTA 3000 — ≤ 4000 кВА Transformers Reactors Batteries Другое / ещё не знаю
 Ваше сообщение
 Отправить через WhatsApp ↗
 или отправить по e-mail
@@ -6111,7 +6436,7 @@ STIGMA3000 — 3/3 phase 30-900kVA modular online UPS
 Имя и фамилия
 E-mail
 Телефон / WhatsApp
-Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts Transformers & Batteries Другое / ещё не знаю
+Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts PENTA 3000 — ≤ 4000 кВА Transformers Reactors Batteries Другое / ещё не знаю
 Ваше сообщение
 Отправить через WhatsApp ↗
 или отправить по e-mail
@@ -6182,7 +6507,7 @@ STIGMA250 — 3/3 phase 25-200kVA rack mounted modular UPS (2/2)
 Имя и фамилия
 E-mail
 Телефон / WhatsApp
-Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts Transformers & Batteries Другое / ещё не знаю
+Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts PENTA 3000 — ≤ 4000 кВА Transformers Reactors Batteries Другое / ещё не знаю
 Ваше сообщение
 Отправить через WhatsApp ↗
 или отправить по e-mail
@@ -6254,7 +6579,7 @@ STIGMA500 — 3/3 phase 40-1500kVA modular online UPS (2/2)
 Имя и фамилия
 E-mail
 Телефон / WhatsApp
-Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts Transformers & Batteries Другое / ещё не знаю
+Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts PENTA 3000 — ≤ 4000 кВА Transformers Reactors Batteries Другое / ещё не знаю
 Ваше сообщение
 Отправить через WhatsApp ↗
 или отправить по e-mail
@@ -6319,7 +6644,7 @@ ETA100 — Single phase servo voltage stabilizer
 Имя и фамилия
 E-mail
 Телефон / WhatsApp
-Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts Transformers & Batteries Другое / ещё не знаю
+Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts PENTA 3000 — ≤ 4000 кВА Transformers Reactors Batteries Другое / ещё не знаю
 Ваше сообщение
 Отправить через WhatsApp ↗
 или отправить по e-mail
@@ -6386,7 +6711,7 @@ ETA30000 — Three phase servo voltage stabilizer
 Имя и фамилия
 E-mail
 Телефон / WhatsApp
-Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts Transformers & Batteries Другое / ещё не знаю
+Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts PENTA 3000 — ≤ 4000 кВА Transformers Reactors Batteries Другое / ещё не знаю
 Ваше сообщение
 Отправить через WhatsApp ↗
 или отправить по e-mail
@@ -6454,7 +6779,7 @@ OMEGA1000 — Single phase static voltage stabilizer
 Имя и фамилия
 E-mail
 Телефон / WhatsApp
-Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts Transformers & Batteries Другое / ещё не знаю
+Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts PENTA 3000 — ≤ 4000 кВА Transformers Reactors Batteries Другое / ещё не знаю
 Ваше сообщение
 Отправить через WhatsApp ↗
 или отправить по e-mail
@@ -6522,7 +6847,7 @@ OMEGA30000 — Three phase static voltage stabilizer
 Имя и фамилия
 E-mail
 Телефон / WhatsApp
-Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts Transformers & Batteries Другое / ещё не знаю
+Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts PENTA 3000 — ≤ 4000 кВА Transformers Reactors Batteries Другое / ещё не знаю
 Ваше сообщение
 Отправить через WhatsApp ↗
 или отправить по e-mail
@@ -6577,7 +6902,7 @@ ZETA — 3 phase 10-1000kVA frequency converters
 Имя и фамилия
 E-mail
 Телефон / WhatsApp
-Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts Transformers & Batteries Другое / ещё не знаю
+Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts PENTA 3000 — ≤ 4000 кВА Transformers Reactors Batteries Другое / ещё не знаю
 Ваше сообщение
 Отправить через WhatsApp ↗
 или отправить по e-mail
@@ -6630,7 +6955,7 @@ SIGMA — Single and three phase inverters
 Имя и фамилия
 E-mail
 Телефон / WhatsApp
-Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts Transformers & Batteries Другое / ещё не знаю
+Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts PENTA 3000 — ≤ 4000 кВА Transformers Reactors Batteries Другое / ещё не знаю
 Ваше сообщение
 Отправить через WhatsApp ↗
 или отправить по e-mail
@@ -6685,7 +7010,7 @@ SIGMA — Single and three phase inverters
 Имя и фамилия
 E-mail
 Телефон / WhatsApp
-Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts Transformers & Batteries Другое / ещё не знаю
+Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts PENTA 3000 — ≤ 4000 кВА Transformers Reactors Batteries Другое / ещё не знаю
 Ваше сообщение
 Отправить через WhatsApp ↗
 или отправить по e-mail
@@ -6732,7 +7057,7 @@ HETA — Battery charging rectifiers
 Имя и фамилия
 E-mail
 Телефон / WhatsApp
-Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts Transformers & Batteries Другое / ещё не знаю
+Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts PENTA 3000 — ≤ 4000 кВА Transformers Reactors Batteries Другое / ещё не знаю
 Ваше сообщение
 Отправить через WhatsApp ↗
 или отправить по e-mail
@@ -6750,12 +7075,20 @@ E-mail
 Шкафы и стеллажи для различных типов аккумуляторов
 Специальные металлические шкафы для различных применений
 Запасные части и аксессуары для ИБП и других источников питания
+Электронные платы и конденсаторы для ИБП
 Запросить цену на этот продукт ↗ Техническое описание (PDF) ↗
 Предпросмотр технического описания
 Spare parts & accessories
 Связанная продукция
-Прочее Transformers & Batteries
-Трансформаторы и аккумуляторы для различных применений
+Прочее PENTA 3000
+Трёхфазные дизель-генераторные установки до 4000 кВА
+≤ 4000 кВА
+Подробнее →
+Прочее Transformers
+Трансформаторы различного назначения: авто-, разделительные, средневольтные и управления
+Подробнее →
+Прочее Reactors
+Реакторы различного назначения: шунтирующие, сетевые, для приводов и фильтров гармоник
 Подробнее →
 Запросить предложение
 Пишите нам по вопросам заказов, продукции, а также со своими вопросами и предложениями. Мы отвечаем на запросы в течение дня.
@@ -6763,7 +7096,7 @@ Spare parts & accessories
 Имя и фамилия
 E-mail
 Телефон / WhatsApp
-Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts Transformers & Batteries Другое / ещё не знаю
+Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts PENTA 3000 — ≤ 4000 кВА Transformers Reactors Batteries Другое / ещё не знаю
 Ваше сообщение
 Отправить через WhatsApp ↗
 или отправить по e-mail
@@ -6771,31 +7104,30 @@ E-mail
 
 ---
 
-## https://turkeyups.com/ru/product/transformers-batteries/
+## https://turkeyups.com/ru/product/penta-3000/
 
-Главная / Продукция / Прочая продукция / Transformers & Batteries Transformers & Batteries
-Трансформаторы и аккумуляторы для различных применений
+Главная / Продукция / Прочая продукция / PENTA 3000 PENTA 3000
+Трёхфазные дизель-генераторные установки до 4000 кВА
 Категория
 Прочая продукция
+Диапазон мощности
+≤ 4000 кВА
 Особенности
-Необслуживаемые сухие аккумуляторы VRLA (12 В, 4,5–200 А·ч)
-Промышленные тяговые аккумуляторы (гелевые/VRLA или жидкостные)
-Автотрансформаторы, изолирующие, среднего напряжения и управляющие трансформаторы
+4-тактный водоохлаждаемый дизельный двигатель для тяжёлых режимов, 1500 об/мин
+4-полюсный бесщёточный синхронный генератор на одном подшипнике
+Сварная стальная рама с электростатической покраской, топливный бак в раме и промышленный глушитель
+Панель управления с графическим ЖК-дисплеем 128×64, журнал на 400 событий, автоматические тесты, 3 уровня паролей
+Опции: шумозащитный кожух, АВР (ATS), автомат, прицеп, внешний топливный бак, дистанционный мониторинг
 Запросить цену на этот продукт ↗ Техническое описание (PDF) ↗
-Технические характеристики
-Тип Применение
-Сухие аккумуляторы (VRLA) 12 В DC · 4,5 – 200 А·ч
-Тяговые аккумуляторы Вилочные погрузчики, платформы, электромобили, шахтные локомотивы
-Автотрансформаторы До 3000 В · до 1000 кВА
-Трёхфазные изолирующие трансформаторы До 5000 В · до 600 кВА
-Трансформаторы среднего напряжения До 12 кВ · до 250 кВА
-Управляющие трансформаторы До 1000 В · до 10 кВА
-Характеристики могут быть изменены без предварительного уведомления. Для получения полного технического описания свяжитесь с нами.
-Предпросмотр технического описания
-Transformers & batteries
 Связанная продукция
 Прочее Cabinets & Spare Parts
 Шкафы, запасные части и аксессуары
+Подробнее →
+Прочее Transformers
+Трансформаторы различного назначения: авто-, разделительные, средневольтные и управления
+Подробнее →
+Прочее Reactors
+Реакторы различного назначения: шунтирующие, сетевые, для приводов и фильтров гармоник
 Подробнее →
 Запросить предложение
 Пишите нам по вопросам заказов, продукции, а также со своими вопросами и предложениями. Мы отвечаем на запросы в течение дня.
@@ -6803,7 +7135,128 @@ Transformers & batteries
 Имя и фамилия
 E-mail
 Телефон / WhatsApp
-Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts Transformers & Batteries Другое / ещё не знаю
+Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts PENTA 3000 — ≤ 4000 кВА Transformers Reactors Batteries Другое / ещё не знаю
+Ваше сообщение
+Отправить через WhatsApp ↗
+или отправить по e-mail
+Кнопка открывает WhatsApp с готовым сообщением; ваши данные на этом сайте не сохраняются.
+
+---
+
+## https://turkeyups.com/ru/product/transformers/
+
+Главная / Продукция / Прочая продукция / Transformers Transformers
+Трансформаторы различного назначения: авто-, разделительные, средневольтные и управления
+Категория
+Прочая продукция
+Особенности
+Автотрансформаторы, изолирующие, среднего напряжения и управляющие трансформаторы
+Гарантия 2 года
+Запросить цену на этот продукт ↗ Техническое описание (PDF) ↗
+Технические характеристики
+Тип Применение
+Автотрансформаторы До 3000 В · до 1000 кВА
+Трёхфазные изолирующие трансформаторы До 5000 В · до 600 кВА
+Трансформаторы среднего напряжения До 12 кВ · до 250 кВА
+Управляющие трансформаторы До 1000 В · до 10 кВА
+Характеристики могут быть изменены без предварительного уведомления. Для получения полного технического описания свяжитесь с нами.
+Связанная продукция
+Прочее Cabinets & Spare Parts
+Шкафы, запасные части и аксессуары
+Подробнее →
+Прочее PENTA 3000
+Трёхфазные дизель-генераторные установки до 4000 кВА
+≤ 4000 кВА
+Подробнее →
+Прочее Reactors
+Реакторы различного назначения: шунтирующие, сетевые, для приводов и фильтров гармоник
+Подробнее →
+Запросить предложение
+Пишите нам по вопросам заказов, продукции, а также со своими вопросами и предложениями. Мы отвечаем на запросы в течение дня.
+Запрос предложения
+Имя и фамилия
+E-mail
+Телефон / WhatsApp
+Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts PENTA 3000 — ≤ 4000 кВА Transformers Reactors Batteries Другое / ещё не знаю
+Ваше сообщение
+Отправить через WhatsApp ↗
+или отправить по e-mail
+Кнопка открывает WhatsApp с готовым сообщением; ваши данные на этом сайте не сохраняются.
+
+---
+
+## https://turkeyups.com/ru/product/reactors/
+
+Главная / Продукция / Прочая продукция / Reactors Reactors
+Реакторы различного назначения: шунтирующие, сетевые, для приводов и фильтров гармоник
+Категория
+Прочая продукция
+Особенности
+Шунтирующие, сетевые, моторные и фильтровые реакторы гармоник
+Сердечник из листовой стали с оптимальной магнитной проницаемостью; обмотка медь или алюминий — опция
+Исполнения с падением напряжения UK = 2 % и 4 %
+Вакуумная пропитка лаком от влаги, бесшумная работа
+Соответствие CE; производство по системе качества ISO 9001
+Запросить цену на этот продукт ↗ Техническое описание (PDF) ↗
+Связанная продукция
+Прочее Cabinets & Spare Parts
+Шкафы, запасные части и аксессуары
+Подробнее →
+Прочее PENTA 3000
+Трёхфазные дизель-генераторные установки до 4000 кВА
+≤ 4000 кВА
+Подробнее →
+Прочее Transformers
+Трансформаторы различного назначения: авто-, разделительные, средневольтные и управления
+Подробнее →
+Запросить предложение
+Пишите нам по вопросам заказов, продукции, а также со своими вопросами и предложениями. Мы отвечаем на запросы в течение дня.
+Запрос предложения
+Имя и фамилия
+E-mail
+Телефон / WhatsApp
+Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts PENTA 3000 — ≤ 4000 кВА Transformers Reactors Batteries Другое / ещё не знаю
+Ваше сообщение
+Отправить через WhatsApp ↗
+или отправить по e-mail
+Кнопка открывает WhatsApp с готовым сообщением; ваши данные на этом сайте не сохраняются.
+
+---
+
+## https://turkeyups.com/ru/product/batteries/
+
+Главная / Продукция / Прочая продукция / Batteries Batteries
+Сухие аккумуляторы VRLA и тяговые промышленные аккумуляторы
+Категория
+Прочая продукция
+Особенности
+Необслуживаемые сухие аккумуляторы VRLA (12 В, 4,5–200 А·ч)
+Промышленные тяговые аккумуляторы (гелевые/VRLA или жидкостные)
+Гарантия 2 года
+Запросить цену на этот продукт ↗ Техническое описание (PDF) ↗
+Технические характеристики
+Тип Применение
+Сухие аккумуляторы (VRLA) 12 В DC · 4,5 – 200 А·ч
+Тяговые аккумуляторы Вилочные погрузчики, платформы, электромобили, шахтные локомотивы
+Характеристики могут быть изменены без предварительного уведомления. Для получения полного технического описания свяжитесь с нами.
+Связанная продукция
+Прочее Cabinets & Spare Parts
+Шкафы, запасные части и аксессуары
+Подробнее →
+Прочее PENTA 3000
+Трёхфазные дизель-генераторные установки до 4000 кВА
+≤ 4000 кВА
+Подробнее →
+Прочее Transformers
+Трансформаторы различного назначения: авто-, разделительные, средневольтные и управления
+Подробнее →
+Запросить предложение
+Пишите нам по вопросам заказов, продукции, а также со своими вопросами и предложениями. Мы отвечаем на запросы в течение дня.
+Запрос предложения
+Имя и фамилия
+E-mail
+Телефон / WhatsApp
+Интересующий продукт Выберите продукт LAMBDA — 500–1000 ВА LOTA — 1000 / 1500 Вт KAPPA — 650–2000 ВА ALFA 100 — 1–10 кВА ALFA 100-R — 1–10 кВА ALFA 200 — 10–20 кВА BETA 100 — 5–15 кВА BETA 200 — 6–40 кВА GAMA 3000 — 10–80 кВА GAMA 3000 — 100–300 кВА ALFA 3000 — 10–160 кВА ALFA 3000 — 200–650 кВА STIGMA 10–90 — 10–90 кВА STIGMA 3000 — 30–900 кВА STIGMA 250 — 25–200 кВА STIGMA 500 — 40–1500 кВА ETA 100 — 1–50 кВА ETA 30000 — 10–4000 кВА OMEGA 1000 — 5–50 кВА OMEGA 30000 — 8–4000 кВА ZETA — 10–1000 кВА SIGMA Solar — 1–5 кВА SIGMA — 10–500 кВА HETA — 10–2000 А Cabinets & Spare Parts PENTA 3000 — ≤ 4000 кВА Transformers Reactors Batteries Другое / ещё не знаю
 Ваше сообщение
 Отправить через WhatsApp ↗
 или отправить по e-mail

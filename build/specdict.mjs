@@ -117,6 +117,18 @@ export const F = {
   vrla: ['بطاريات VRLA جافة بدون صيانة (12 فولت، 4.5–200 أمبير ساعة)', 'Batteries VRLA sans entretien (12 V, 4,5–200 Ah)', 'Bakımsız VRLA kuru aküler (12 V, 4,5–200 Ah)'],
   traction: ['بطاريات جر صناعية (جل/VRLA أو سائلة)', 'Batteries de traction industrielles (gel/VRLA ou à électrolyte liquide)', 'Endüstriyel çekiş aküleri (jel/VRLA veya sulu)'],
   trafos: ['محوّلات ذاتية وعزل ومتوسطة وتحكم', 'Autotransformateurs, transformateurs d\'isolement, MT et de commande', 'Oto, izolasyon, orta gerilim ve kontrol trafoları'],
+  pg_engine: ['محرك ديزل ثقيل مبرد بالماء، 4 أشواط، 1500 دورة/د', 'Moteur diesel industriel 4 temps, refroidi par eau, 1500 tr/min', '4 zamanlı, 1500 d/d, su soğutmalı ağır hizmet dizel motor'],
+  pg_alt: ['مولد متزامن بدون فرش، 4 أقطاب، بمحمل واحد', 'Alternateur synchrone sans balais, 4 pôles, monopalier', '4 kutuplu, tek yataklı, fırçasız senkron alternatör'],
+  pg_chassis: ['هيكل فولاذي ملحوم مطلي كهروستاتيكياً مع خزان وقود مدمج وكاتم صوت صناعي', 'Châssis en acier soudé peint par poudre électrostatique, réservoir de carburant intégré et silencieux industriel', 'Elektrostatik boyalı, kaynaklı çelik şase; şase içinde yakıt deposu ve endüstriyel susturucu'],
+  pg_panel: ['لوحة تحكم بشاشة LCD رسومية 128×64، سجل 400 حدث، اختبار تلقائي وثلاثة مستويات لكلمات المرور', 'Tableau de commande avec écran LCD graphique 128×64, journal de 400 événements, tests automatiques et 3 niveaux de mots de passe', '128×64 grafik LCD ekranlı kontrol paneli; 400 olay kaydı, otomatik test programları, 3 seviyeli şifre'],
+  pg_opt: ['اختياري: غلاف عازل للصوت، مفتاح تحويل تلقائي (ATS)، قاطع، مقطورة، خزان وقود خارجي، مراقبة عن بُعد', 'En option : capot insonorisé, inverseur automatique (ATS), disjoncteur, remorque, réservoir externe, supervision à distance', 'Opsiyonel: ses yalıtımlı kabin, otomatik transfer anahtarı (ATS), kesici, römork, harici yakıt deposu, uzaktan izleme'],
+  warr2: ['ضمان سنتين', 'Garantie 2 ans', '2 yıl garanti'],
+  rc_types: ['مفاعلات تحويلية (Shunt) وخطية ولمحركات التشغيل ومرشحات التوافقيات', 'Réactances shunt, de ligne, de variateur de moteur et de filtre d\'harmoniques', 'Şönt, hat, motor sürücü ve harmonik filtre reaktörleri'],
+  rc_core: ['قلب من صفائح معدنية بنفاذية مغناطيسية مثلى؛ ملفات نحاس أو ألمنيوم اختيارياً', 'Noyau en tôle magnétique à perméabilité optimale ; bobinage cuivre ou aluminium en option', 'Optimum manyetik geçirgenlikli sac nüve; opsiyonel bakır veya alüminyum sargı'],
+  rc_uk: ['نسب هبوط الجهد UK = 2% و4%', 'Tension de court-circuit UK = 2 % et 4 %', 'UK = %2 ve %4 gerilim düşümlü tipler'],
+  rc_var: ['طلاء مفرّغ للحماية من الرطوبة وتشغيل هادئ', 'Vernissage sous vide contre l\'humidité, fonctionnement silencieux', 'Neme karşı vakumlu verniklenme, sessiz çalışma'],
+  rc_cert: ['مطابقة لمعايير CE وإنتاج وفق نظام الجودة ISO 9001', 'Conforme CE, fabriqué selon un système qualité ISO 9001', 'CE uyumlu; ISO 9001 kalite yönetim sistemiyle üretim'],
+  boards: ['بطاقات إلكترونية ومكثفات لأجهزة UPS', 'Cartes électroniques et condensateurs pour UPS', 'UPS için elektronik kartlar ve kondansatörler'],
   sector: ['حلول للقطاعات البحرية والطبية والنقل والصناعة والاتصالات', 'Solutions pour les secteurs maritime, médical, transport, industrie et télécoms', 'Denizcilik, medikal, ulaşım, sanayi ve telekom sektörleri için çözümler'],
 };
 
