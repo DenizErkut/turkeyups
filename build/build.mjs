@@ -151,7 +151,6 @@ function footer(lang) {
   const nav = [['/', 'nav.home'], ['/about/', 'nav.about'], ['/products/', 'nav.products'], ['/services/', 'nav.services'], ['/catalog/', 'nav.catalog'], ['/contact/', 'nav.contact'], ['/privacy/', 'footer.privacy']]
     .map(([h, k]) => `<li><a href="${url(lang, h)}">${esc(u(k, lang))}</a></li>`)
     .join('');
-  const social = CONFIG.social.map((s) => `<a href="${s.url}" target="_blank" rel="noopener me">${esc(s.name)} <span dir="ltr">${esc(s.handle)}</span></a>`).join('');
   return `<footer class="foot"><div class="wrap">
 <div class="foot-grid">
 <div class="foot-brand"><a class="brand light" href="${url(lang, '/')}">${logoSvg()}<span class="bn">${esc(CONFIG.brand)}<small>${esc(CONFIG.brandSub)}</small></span></a><p>${esc(u('footer.about', lang))}</p><p class="foot-ogs">${esc(u('brand.ogs', lang))}</p></div>
@@ -163,7 +162,7 @@ function footer(lang) {
 <li><a href="mailto:${CONFIG.emailExport}" dir="ltr" class="mail-x">${esc(CONFIG.emailExport)}</a></li>
 <li><a href="mailto:${CONFIG.emailInfo}" dir="ltr" class="mail-i">${esc(CONFIG.emailInfo)}</a></li></ul></div>
 </div>
-<div class="foot-bottom"><span>© ${new Date().getFullYear()} <bdi dir="ltr">${esc(CONFIG.legalName)}</bdi> · ${esc(u('footer.rights', lang))}</span><span class="soc">${social}</span><a href="#top">${esc(u('footer.top', lang))} ↑</a></div>
+<div class="foot-bottom"><span>© ${new Date().getFullYear()} <bdi dir="ltr">${esc(CONFIG.legalName)}</bdi> · ${esc(u('footer.rights', lang))}</span><span class="soc">${socialBoxes()}</span><a href="#top">${esc(u('footer.top', lang))} ↑</a></div>
 </div></footer>
 <a class="fab" href="${wa(lang)}" target="_blank" rel="noopener" aria-label="${esc(u('cta.price', lang))} — WhatsApp"><span class="fab-t">${esc(u('cta.price', lang))}</span><span class="fab-i">${icon('wa')}</span></a>`;
 }
@@ -202,9 +201,19 @@ function quoteForm(lang, selected = '') {
 <p class="hint">${esc(u('form.note', lang))}</p><div class="notice" role="alert" aria-live="polite"></div></form>`;
 }
 
-function contactBlock(lang) {
+
+const SOC_SVG = {
+  Facebook: '<path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/>',
+  Instagram: '<rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.1" cy="6.9" r="1.2"/>',
+  'X (Twitter)': '<path d="M17.7 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.2-8.3L1.8 3h6.4l4.4 5.8L17.7 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.1 14.5z"/>',
+  YouTube: '<path fill-rule="evenodd" d="M7.5 5h9A4.5 4.5 0 0 1 21 9.5v5a4.5 4.5 0 0 1-4.5 4.5h-9A4.5 4.5 0 0 1 3 14.5v-5A4.5 4.5 0 0 1 7.5 5zM10 9v6l5.2-3z"/>',
+  LinkedIn: '<path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.84-2 3.8-2 4.06 0 4.8 2.67 4.8 6.14V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/>',
+};
+const socialBoxes = () => `<ul class="sboxes">${CONFIG.social.map((s) => `<li><a class="sbox" href="${s.url}" target="_blank" rel="noopener me" aria-label="${esc(s.name + ' — ' + s.handle)}" title="${esc(s.name)}"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true" focusable="false">${SOC_SVG[s.name] || ''}</svg></a></li>`).join('')}</ul>`;
+const socialBar = (lang) => (CONFIG.social.length ? `<section class="socbar"><div class="wrap"><span class="socbar-t">${esc(u('contact.social', lang))}</span>${socialBoxes()}</div></section>` : '');
+
+function contactBlock(lang, withSocial = false) {
   const addr = CONFIG.addressLines[lang].map(esc).join('<br>');
-  const social = CONFIG.social.map((s) => `<a href="${s.url}" target="_blank" rel="noopener me">${esc(s.name)} <span dir="ltr">${esc(s.handle)}</span></a>`).join(' · ');
   const item = (k, v) => `<div class="contact-item"><span>${esc(u(k, lang))}</span><b>${v}</b></div>`;
   return `${item('contact.tel', `<a href="${telHref(CONFIG.phone)}" dir="ltr">${esc(CONFIG.phone)}</a>`)}
 ${item('contact.mobile', `<a href="${telHref(CONFIG.mobile)}" dir="ltr">${esc(CONFIG.mobile)}</a> · <a href="${wa(lang)}" target="_blank" rel="noopener">${esc(u('cta.whatsapp', lang))}</a>`)}
@@ -212,7 +221,7 @@ ${item('contact.fax', `<span dir="ltr">${esc(CONFIG.fax)}</span>`)}
 ${item('contact.email', `<a href="mailto:${CONFIG.emailExport}" dir="ltr" class="mail-x">${esc(CONFIG.emailExport)}</a><br><a href="mailto:${CONFIG.emailInfo}" dir="ltr" class="mail-i">${esc(CONFIG.emailInfo)}</a>`)}
 ${item('contact.address', `<address><bdi dir="ltr">${esc(CONFIG.legalName)}</bdi><br>${addr}</address>`)}
 ${item('contact.hours', esc(u('contact.hours.v', lang)))}
-${social ? item('contact.social', social) : ''}`;
+${withSocial && CONFIG.social.length ? item('contact.social', socialBoxes()) : ''}`;
 }
 
 // ───────── sayfalar ─────────
@@ -249,7 +258,7 @@ ${SHOW_PHOTOS ? `<div class="hero-visual" aria-hidden="true"><div class="hero-ar
 <section class="section refs"><div class="wrap"><div class="section-head"><div>${eyebrow(esc(u('sec.refs.eyebrow', lang)), true)}<h2>${u('sec.refs.h', lang)}</h2></div><p>${esc(u('sec.refs.p', lang))}</p></div><div class="logos">${refs}</div><p class="hint">${esc(u('sec.refs.note', lang))}</p>
 <h3 class="mini">${esc(u('sec.test.h', lang))}</h3><div class="tests">${tests}</div></div></section>
 ${faqSection(lang, 'home')}
-<section class="contact" id="contact"><div class="wrap contact-grid"><div class="contact-left">${eyebrow(esc(u('contact.eyebrow', lang)))}<h2>${u('contact.h', lang)}</h2><p>${esc(u('contact.p', lang))}</p>${contactBlock(lang)}</div>${quoteForm(lang)}</div></section>`;
+<section class="contact" id="contact"><div class="wrap contact-grid"><div class="contact-left">${eyebrow(esc(u('contact.eyebrow', lang)))}<h2>${u('contact.h', lang)}</h2><p>${esc(u('contact.p', lang))}</p>${contactBlock(lang, true)}</div>${quoteForm(lang)}</div></section>`;
   return { title: PAGE_SEO.home.t[IDX[lang]], desc: PAGE_SEO.home.d[IDX[lang]], body, faq: FAQ.home, schema: [organizationSchema(), websiteSchema(lang)] };
 }
 
@@ -353,7 +362,8 @@ ${catalogPreview(lang)}
 function contactPage(lang) {
   const map = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent('Yelken Plaza Kurtköy Pendik İstanbul')}`;
   const body = `${pageHead(esc(u('contact.h1', lang)), esc(u('contact.lead', lang)), lang, [crumbHome(lang), [null, u('contact.h1', lang)]])}
-<section class="contact flat"><div class="wrap contact-grid"><div class="contact-left"><h2>${esc(u('contact.write', lang))}</h2><p>${esc(u('contact.writep', lang))}</p>${contactBlock(lang)}<p><a class="textlink" href="${map}" target="_blank" rel="noopener">${esc(u('contact.address', lang))} — Google Maps <span>${arrow(lang)}</span></a></p></div>${quoteForm(lang)}</div></section>`;
+<section class="contact flat"><div class="wrap contact-grid"><div class="contact-left"><h2>${esc(u('contact.write', lang))}</h2><p>${esc(u('contact.writep', lang))}</p>${contactBlock(lang)}<p><a class="textlink" href="${map}" target="_blank" rel="noopener">${esc(u('contact.address', lang))} — Google Maps <span>${arrow(lang)}</span></a></p></div>${quoteForm(lang)}</div></section>
+${socialBar(lang)}`;
   return { title: PAGE_SEO.contact.t[IDX[lang]], desc: PAGE_SEO.contact.d[IDX[lang]], body };
 }
 

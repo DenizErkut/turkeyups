@@ -207,3 +207,15 @@ table.spec{border-collapse:collapse;width:100%;font-size:14px;min-width:560px}
 .mail-x{font-weight:700;color:#fff}.mail-i{font-weight:400;opacity:.72}.util .mail-x{font-size:13px}.contact-info .mail-x,.info-item .mail-x{font-size:1.12em}
 @media(max-width:700px){.util .mail-i{display:none}.util .wrap{padding-block:6px}}
 .aliases{margin:28px 0 0;font-size:14px;color:#566474}.aliases b{color:#0b1b2e}
+
+.sboxes{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:0;padding:0}
+.sbox{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:4px;background:#12263b;color:#fff;border:1px solid #27425f;transition:background .15s,transform .15s,border-color .15s}
+.sbox:hover,.sbox:focus-visible{background:var(--red,#c8102e);border-color:var(--red,#c8102e);transform:translateY(-2px)}
+.socbar{background:#f1f4f7;border-top:1px solid #dfe5eb;padding-block:34px}
+.socbar .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:16px 28px}
+.socbar-t{font-weight:800;letter-spacing:1.4px;font-size:13px;color:#0b1b2e}
+.socbar .sbox{background:#0b1b2e;border-color:#0b1b2e}
+.socbar .sbox:hover,.socbar .sbox:focus-visible{background:var(--red,#c8102e);border-color:var(--red,#c8102e)}
+.foot-bottom .soc .sbox{width:38px;height:38px}
+.contact-item .sboxes{margin-top:6px}
+.foot .sboxes,.foot-bottom .soc .sboxes{display:flex;flex-direction:row;flex-wrap:wrap;gap:8px}.foot .sboxes li{display:block;margin:0;padding:0}
