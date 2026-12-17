@@ -25,6 +25,8 @@ export const CONFIG = {
     { name: 'Facebook', handle: 'OGS Power', url: 'https://www.facebook.com/profile.php?id=100072373441630' },
     { name: 'Instagram', handle: '@ogspower', url: 'https://www.instagram.com/ogspower/' },
     { name: 'X (Twitter)', handle: '@OgsPower', url: 'https://twitter.com/OgsPower' },
+    { name: 'YouTube', handle: '@turgaykiziltepe6917', url: 'https://www.youtube.com/@turgaykiziltepe6917' },
+    { name: 'LinkedIn', handle: 'Turgay Kızıltepe', url: 'https://www.linkedin.com/in/turgay-kiziltepe-883203129/' },
   ],
   productPhotos: true, // Ürün fotoğrafları: Innovasis tabanlı (markasız, OGS logolu); lambda/lota/kappa kullanıcı görselinden (marka temizlenmiş), cabinets-spare-parts kod render
   publicLangs: ['ar', 'fr', 'ru'], // herkese açık diller (ilk = varsayılan)
