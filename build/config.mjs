@@ -20,7 +20,12 @@ export const CONFIG = {
     ru: ['Yelken Plaza, Kurtköy Mah., Ankara Cad. No:289/21', 'Блок B, 2 этаж, Пендик, Стамбул, Турция'],
     tr: ['Yelken Plaza, Kurtköy Mah., Ankara Cad. No:289/21', 'B Blok Kat:2, Pendik, İstanbul, Türkiye'],
   },
-  social: [], // şimdilik gösterilmiyor (hesaplar doğrulanınca doldurulur)
+  // OGS Power'ın resmî hesapları (kaynak: ogspower.com/contact/, 17 Aralık 2026)
+  social: [
+    { name: 'Facebook', handle: 'OGS Power', url: 'https://www.facebook.com/profile.php?id=100072373441630' },
+    { name: 'Instagram', handle: '@ogspower', url: 'https://www.instagram.com/ogspower/' },
+    { name: 'X (Twitter)', handle: '@OgsPower', url: 'https://twitter.com/OgsPower' },
+  ],
   productPhotos: true, // Ürün fotoğrafları: Innovasis tabanlı (markasız, OGS logolu); lambda/lota/kappa kullanıcı görselinden (marka temizlenmiş), cabinets-spare-parts kod render
   publicLangs: ['ar', 'fr', 'ru'], // herkese açık diller (ilk = varsayılan)
   hiddenLangs: ['tr'], // yalnızca /tr/ adresinden, indekslenmez
