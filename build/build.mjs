@@ -401,7 +401,7 @@ function layout(lang, p, page) {
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}">${robots}
 <link rel="canonical" href="${canonical}">${alts}${lang === DEFAULT_LANG ? LANG_REDIRECT : ''}
 <meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${canonical}"><meta property="og:locale" content="${meta.locale}"><meta property="og:site_name" content="${esc(CONFIG.brand)}"><meta property="og:image" content="${ogImg}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="${esc(title)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${ogImg}">
-<meta name="theme-color" content="#0a1a2c"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0a1a2c"><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 ${fontPreload}
 <link rel="stylesheet" href="/assets/styles.css?v=${v}">${schema}</head>
 <body class="lang-${lang}">${sprite()}${banner}${header(lang, p)}<main id="main">${page.body}</main>${footer(lang)}<script src="/assets/app.js?v=${v}" defer></script></body></html>`;
@@ -457,6 +457,7 @@ export function buildAll() {
   fs.mkdirSync(path.join(OUT, 'assets'), { recursive: true });
   fs.cpSync(path.join(ROOT, 'assets'), path.join(OUT, 'assets'), { recursive: true });
   write('assets/favicon.svg', faviconSvg);
+  fs.copyFileSync(path.join(ROOT, 'assets/favicon.ico'), path.join(OUT, 'favicon.ico'));
 
   write('404.html', `<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>404 — ${esc(CONFIG.brand)}</title><meta name="robots" content="noindex"><link rel="stylesheet" href="/assets/styles.css?v=${CSS_HASH()}"></head>
 <body class="lang-ar nf"><main class="nf-box"><h1>404</h1><p>${esc(u('notfound.p', 'ar'))}</p><p dir="ltr">${esc(u('notfound.p', 'fr'))}</p><p dir="ltr">${esc(u('notfound.p', 'ru'))}</p><p><a class="btn" href="/">العربية</a> <a class="btn dark" href="/fr/">Français</a> <a class="btn dark" href="/ru/">Русский</a></p></main></body></html>`);
